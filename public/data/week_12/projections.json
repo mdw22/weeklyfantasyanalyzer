@@ -9717,7 +9717,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0034251": {
     "player_name": "Daniel Ekuale",
@@ -17498,7 +17499,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0035689": {
     "player_name": "Dawson Knox",
@@ -21880,7 +21882,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0036413": {
     "player_name": "Darrell Taylor",
@@ -24245,7 +24248,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0036866": {
     "player_name": "James Hudson",
@@ -27053,7 +27057,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0037034": {
     "player_name": "Dee Alford",
@@ -38408,7 +38413,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0039052": {
     "player_name": "Trey Palmer",
@@ -42708,7 +42714,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0039829": {
     "player_name": "Darius Muasau",
@@ -64670,7 +64677,7 @@
   },
   "00-0036922": {
     "player_name": "Patrick Johnson",
-    "position": "DE",
+    "position": "LB",
     "team": "LV",
     "games_used": 8,
     "projected_stats": {
@@ -94394,7 +94401,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0040748": {
     "player_name": "Omarr Norman-Lott",
@@ -97453,7 +97461,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0040449": {
     "player_name": "Karene Reid",
