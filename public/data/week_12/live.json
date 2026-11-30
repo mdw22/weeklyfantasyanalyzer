@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:38:19Z",
+  "updatedAt": "2026-11-30T03:43:22Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -270,13 +270,13 @@
   "teams": {
     "CLE": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25
+      "clock": "Q4 14:14",
+      "fraction_remaining": 0.2372
     },
     "LV": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25
+      "clock": "Q4 14:14",
+      "fraction_remaining": 0.2372
     },
     "CIN": {
       "status": "final",
