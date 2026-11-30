@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:18:46Z",
+  "updatedAt": "2026-11-30T04:23:50Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -269,14 +269,12 @@
   },
   "teams": {
     "CLE": {
-      "status": "in_progress",
-      "clock": "Q4 1:15",
-      "fraction_remaining": 0.0208
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "LV": {
-      "status": "in_progress",
-      "clock": "Q4 1:15",
-      "fraction_remaining": 0.0208
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "CIN": {
       "status": "final",
@@ -420,6 +418,7 @@
     "00-0039391": "QUESTIONABLE",
     "00-0041040": "QUESTIONABLE",
     "00-0038797": "OUT",
+    "00-0033537": "QUESTIONABLE",
     "00-0033885": "ACTIVE",
     "00-0033555": "QUESTIONABLE"
   },
