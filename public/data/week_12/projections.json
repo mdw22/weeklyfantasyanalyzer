@@ -7,12 +7,12 @@
     "projected_stats": {
       "completions": 21.3195,
       "attempts": 31.2523,
-      "passing_yards": 222.4103,
+      "passing_yards": 222.4104,
       "passing_tds": 1.7013,
-      "passing_interceptions": 0.6975,
+      "passing_interceptions": 0.6974,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.4648,
-      "rushing_yards": 5.0965,
+      "rushing_yards": 5.0964,
       "rushing_tds": -0.009,
       "rushing_2pt_conversions": 0.0739,
       "receptions": -0.0038,
@@ -94,12 +94,12 @@
     "projected_stats": {
       "completions": 25.2491,
       "attempts": 33.0977,
-      "passing_yards": 267.7675,
+      "passing_yards": 267.7682,
       "passing_tds": 1.7664,
       "passing_interceptions": 0.819,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.2477,
-      "rushing_yards": 2.3523,
+      "rushing_yards": 2.3522,
       "rushing_tds": -0.0047,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -355,14 +355,14 @@
     "team": "PHI",
     "games_used": 8,
     "projected_stats": {
-      "completions": 10.6814,
-      "attempts": 22.4596,
-      "passing_yards": 110.1244,
+      "completions": 10.6813,
+      "attempts": 22.4595,
+      "passing_yards": 110.1233,
       "passing_tds": 0.5333,
       "passing_interceptions": 0.5976,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.2477,
-      "rushing_yards": 3.4292,
+      "rushing_yards": 3.429,
       "rushing_tds": -0.009,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -399,9 +399,9 @@
     "team": "GB",
     "games_used": 8,
     "projected_stats": {
-      "completions": 10.9767,
+      "completions": 10.9765,
       "attempts": 23.328,
-      "passing_yards": 114.1755,
+      "passing_yards": 114.1745,
       "passing_tds": 0.6722,
       "passing_interceptions": 0.5368,
       "passing_2pt_conversions": 0.0447,
@@ -658,14 +658,14 @@
     "team": "MIN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 22.6569,
+      "completions": 22.6568,
       "attempts": 31.7951,
-      "passing_yards": 257.6288,
+      "passing_yards": 257.6293,
       "passing_tds": 1.5493,
       "passing_interceptions": 0.8538,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.4084,
-      "rushing_yards": 2.7561,
+      "rushing_yards": 2.756,
       "rushing_tds": 0.1907,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -976,9 +976,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.986,
-      "targets": 3.8402,
-      "receiving_yards": 34.7177,
+      "receptions": 2.9859,
+      "targets": 3.8401,
+      "receiving_yards": 34.7167,
       "receiving_tds": 0.1015,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -1411,10 +1411,10 @@
       "rushing_yards": 0.0764,
       "rushing_tds": 0.0851,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.3267,
-      "targets": 3.8933,
-      "receiving_yards": 43.1017,
-      "receiving_tds": 0.2696,
+      "receptions": 3.3266,
+      "targets": 3.8932,
+      "receiving_yards": 43.1001,
+      "receiving_tds": 0.2697,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -1531,14 +1531,14 @@
     "team": "NYJ",
     "games_used": 8,
     "projected_stats": {
-      "completions": 16.947,
+      "completions": 16.9469,
       "attempts": 27.4009,
-      "passing_yards": 190.6046,
+      "passing_yards": 190.6044,
       "passing_tds": 1.3192,
       "passing_interceptions": 0.489,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.2998,
-      "rushing_yards": 2.9081,
+      "rushing_yards": 2.908,
       "rushing_tds": -0.0047,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -1828,7 +1828,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0031279": {
@@ -1883,12 +1882,12 @@
     "projected_stats": {
       "completions": 19.6,
       "attempts": 28.9727,
-      "passing_yards": 214.5294,
+      "passing_yards": 214.5295,
       "passing_tds": 1.1933,
       "passing_interceptions": 0.5411,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.4084,
-      "rushing_yards": 6.1473,
+      "rushing_yards": 6.1472,
       "rushing_tds": 0.0604,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -2020,9 +2019,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.5182,
-      "targets": 1.4577,
-      "receiving_yards": 7.8387,
+      "receptions": 0.5183,
+      "targets": 1.4578,
+      "receiving_yards": 7.8394,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -2654,7 +2653,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0031576": {
@@ -2761,9 +2759,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.0526,
+      "receptions": 1.0527,
       "targets": 2.2607,
-      "receiving_yards": 8.9285,
+      "receiving_yards": 8.9293,
       "receiving_tds": 0.1148,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -2978,10 +2976,10 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.609,
-      "targets": 1.7227,
-      "receiving_yards": 5.3467,
-      "receiving_tds": 0.0813,
+      "receptions": 0.6091,
+      "targets": 1.7228,
+      "receiving_yards": 5.3478,
+      "receiving_tds": 0.0814,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
     },
@@ -3396,7 +3394,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0032103": {
@@ -3939,9 +3936,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.4198,
+      "receptions": 1.4199,
       "targets": 2.4598,
-      "receiving_yards": 12.2246,
+      "receiving_yards": 12.2252,
       "receiving_tds": 0.0883,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -3983,10 +3980,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.0924,
+      "receptions": 1.0925,
       "targets": 2.2386,
-      "receiving_yards": 10.0301,
-      "receiving_tds": 0.1767,
+      "receiving_yards": 10.0309,
+      "receiving_tds": 0.1768,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -4008,7 +4005,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032395": {
     "player_name": "Graham Glasgow",
@@ -4232,14 +4230,14 @@
     "team": "TEN",
     "games_used": 4,
     "projected_stats": {
-      "completions": 10.5497,
-      "attempts": 21.5605,
-      "passing_yards": 100.458,
+      "completions": 10.5495,
+      "attempts": 21.5604,
+      "passing_yards": 100.4569,
       "passing_tds": 0.3233,
       "passing_interceptions": 0.5966,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.0069,
-      "rushing_yards": 4.2519,
+      "rushing_yards": 4.2518,
       "rushing_tds": -0.0321,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -5440,8 +5438,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0033072": {
     "player_name": "Leonard Floyd",
@@ -5537,12 +5534,12 @@
     "projected_stats": {
       "completions": 24.5891,
       "attempts": 33.0456,
-      "passing_yards": 286.547,
+      "passing_yards": 286.5478,
       "passing_tds": 2.1833,
       "passing_interceptions": 0.6931,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.899,
-      "rushing_yards": 7.806,
+      "rushing_yards": 7.8059,
       "rushing_tds": 0.2037,
       "rushing_2pt_conversions": 0.1304,
       "receptions": -0.0038,
@@ -5634,7 +5631,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.9727,
       "targets": 3.3977,
-      "receiving_yards": 32.1693,
+      "receiving_yards": 32.1685,
       "receiving_tds": 0.2077,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -5709,14 +5706,14 @@
     "team": "DET",
     "games_used": 8,
     "projected_stats": {
-      "completions": 21.1328,
+      "completions": 21.1327,
       "attempts": 29.789,
-      "passing_yards": 257.5116,
+      "passing_yards": 257.5121,
       "passing_tds": 1.8272,
       "passing_interceptions": 0.5498,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.734,
-      "rushing_yards": 3.0731,
+      "rushing_yards": 3.073,
       "rushing_tds": 0.0778,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -5798,13 +5795,13 @@
     "games_used": 8,
     "projected_stats": {
       "completions": 24.7888,
-      "attempts": 33.6404,
-      "passing_yards": 253.3171,
+      "attempts": 33.6405,
+      "passing_yards": 253.3176,
       "passing_tds": 1.6318,
       "passing_interceptions": 0.9189,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.0597,
-      "rushing_yards": 8.7569,
+      "rushing_yards": 8.7568,
       "rushing_tds": 0.1516,
       "rushing_2pt_conversions": 0.0218,
       "receptions": 0.0873,
@@ -6026,9 +6023,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.4994,
+      "receptions": 1.4995,
       "targets": 2.566,
-      "receiving_yards": 11.9458,
+      "receiving_yards": 11.9464,
       "receiving_tds": 0.1989,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -6070,9 +6067,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.026,
+      "receptions": 1.0261,
       "targets": 2.1811,
-      "receiving_yards": 8.6586,
+      "receiving_yards": 8.6594,
       "receiving_tds": 0.0175,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -6245,9 +6242,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 4.6363,
-      "targets": 4.725,
-      "receiving_yards": 55.4809,
+      "receptions": 4.6361,
+      "targets": 4.7249,
+      "receiving_yards": 55.4784,
       "receiving_tds": 0.5661,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -6501,17 +6498,17 @@
     "projected_stats": {
       "completions": 0.1814,
       "attempts": 0.2212,
-      "passing_yards": 3.0262,
+      "passing_yards": 3.026,
       "passing_tds": 0.1327,
       "passing_interceptions": 0.0044,
       "passing_2pt_conversions": 0.0,
-      "carries": 2.0797,
-      "rushing_yards": 12.0884,
+      "carries": 2.0796,
+      "rushing_yards": 12.0875,
       "rushing_tds": 0.0851,
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.1234,
       "targets": 2.3448,
-      "receiving_yards": 9.8222,
+      "receiving_yards": 9.8229,
       "receiving_tds": 0.0352,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -6578,7 +6575,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0033393": {
@@ -6805,14 +6801,14 @@
     "team": "CLE",
     "games_used": 8,
     "projected_stats": {
-      "completions": 20.8289,
-      "attempts": 30.4403,
-      "passing_yards": 220.7212,
+      "completions": 20.8288,
+      "attempts": 30.4404,
+      "passing_yards": 220.717,
       "passing_tds": 0.8763,
       "passing_interceptions": 0.5802,
       "passing_2pt_conversions": 0.0968,
       "carries": 4.523,
-      "rushing_yards": 25.9949,
+      "rushing_yards": 25.995,
       "rushing_tds": 0.1777,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -7166,9 +7162,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.7473,
-      "targets": 1.9598,
-      "receiving_yards": 5.973,
+      "receptions": 0.7474,
+      "targets": 1.9599,
+      "receiving_yards": 5.9741,
       "receiving_tds": 0.1015,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -7286,14 +7282,14 @@
     "team": "ATL",
     "games_used": 8,
     "projected_stats": {
-      "completions": 13.0088,
-      "attempts": 24.305,
-      "passing_yards": 134.0231,
+      "completions": 13.0086,
+      "attempts": 24.3049,
+      "passing_yards": 134.0223,
       "passing_tds": 0.4204,
       "passing_interceptions": 0.793,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.1913,
-      "rushing_yards": 1.3276,
+      "rushing_yards": 1.3274,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -7596,12 +7592,12 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.31,
-      "rushing_yards": 3.7442,
+      "rushing_yards": 3.7439,
       "rushing_tds": 0.0055,
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.6587,
       "targets": 2.681,
-      "receiving_yards": 15.2862,
+      "receiving_yards": 15.2866,
       "receiving_tds": 0.0529,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -7767,12 +7763,12 @@
     "projected_stats": {
       "completions": 21.5366,
       "attempts": 30.2232,
-      "passing_yards": 243.6473,
+      "passing_yards": 243.6477,
       "passing_tds": 1.7534,
       "passing_interceptions": 0.4977,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.5169,
-      "rushing_yards": 7.8581,
+      "rushing_yards": 7.858,
       "rushing_tds": 0.0214,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -7888,7 +7884,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0033877": {
@@ -7994,9 +7989,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.4153,
+      "receptions": 2.4152,
       "targets": 3.3977,
-      "receiving_yards": 24.1746,
+      "receiving_yards": 24.1743,
       "receiving_tds": 0.0573,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -8126,7 +8121,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.0967,
       "targets": 2.9553,
-      "receiving_yards": 17.9054,
+      "receiving_yards": 17.9055,
       "receiving_tds": 0.2475,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -8343,10 +8338,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.9066,
-      "targets": 2.1235,
-      "receiving_yards": 7.4375,
-      "receiving_tds": 0.0484,
+      "receptions": 0.9067,
+      "targets": 2.1236,
+      "receiving_yards": 7.4384,
+      "receiving_tds": 0.0485,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -8934,7 +8929,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033943": {
     "player_name": "Josh Reynolds",
@@ -9388,8 +9384,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.411,
       "targets": 2.5129,
-      "receiving_yards": 12.959,
-      "receiving_tds": 0.013,
+      "receiving_yards": 12.9595,
+      "receiving_tds": 0.0131,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -9717,7 +9713,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0034251": {
@@ -9822,9 +9817,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.0039,
+      "receptions": 1.004,
       "targets": 2.1811,
-      "receiving_yards": 9.9018,
+      "receiving_yards": 9.9026,
       "receiving_tds": 0.0352,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -10303,9 +10298,9 @@
       "rushing_yards": 0.2799,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.5479,
-      "targets": 3.9508,
-      "receiving_yards": 37.0493,
+      "receptions": 3.5478,
+      "targets": 3.9507,
+      "receiving_yards": 37.0481,
       "receiving_tds": 0.1502,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -10522,8 +10517,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.4197,
       "targets": 3.3977,
-      "receiving_yards": 24.9002,
-      "receiving_tds": 0.1236,
+      "receiving_yards": 24.8999,
+      "receiving_tds": 0.1237,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -10914,7 +10909,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.371,
       "targets": 3.1765,
-      "receiving_yards": 24.3914,
+      "receiving_yards": 24.3911,
       "receiving_tds": 0.1546,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -11505,7 +11500,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0034613": {
@@ -11526,7 +11520,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.5924,
       "targets": 2.5129,
-      "receiving_yards": 12.114,
+      "receiving_yards": 12.1146,
       "receiving_tds": 0.1148,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -11960,8 +11954,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 3.0081,
-      "targets": 3.619,
-      "receiving_yards": 26.2363,
+      "targets": 3.6189,
+      "receiving_yards": 26.2359,
       "receiving_tds": 0.19,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -12072,8 +12066,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0034773": {
     "player_name": "Vita Vea",
@@ -12205,7 +12198,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0034780": {
@@ -12433,9 +12425,9 @@
     "team": "BAL",
     "games_used": 8,
     "projected_stats": {
-      "completions": 11.8842,
+      "completions": 11.884,
       "attempts": 23.3801,
-      "passing_yards": 166.7015,
+      "passing_yards": 166.7011,
       "passing_tds": 1.0804,
       "passing_interceptions": 0.4022,
       "passing_2pt_conversions": 0.0447,
@@ -12530,9 +12522,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8314,
-      "targets": 1.9598,
-      "receiving_yards": 7.5879,
+      "receptions": 0.8315,
+      "targets": 1.9599,
+      "receiving_yards": 7.5888,
       "receiving_tds": 0.0396,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -12884,7 +12876,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.1896,
       "targets": 3.1234,
-      "receiving_yards": 28.621,
+      "receiving_yards": 28.6204,
       "receiving_tds": 0.4333,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -12926,9 +12918,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.2251,
-      "targets": 2.4509,
-      "receiving_yards": 11.2158,
+      "receptions": 1.2252,
+      "targets": 2.451,
+      "receiving_yards": 11.2165,
       "receiving_tds": 0.1015,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -13177,9 +13169,9 @@
     "team": "TB",
     "games_used": 8,
     "projected_stats": {
-      "completions": 15.6618,
+      "completions": 15.6617,
       "attempts": 26.6367,
-      "passing_yards": 173.0931,
+      "passing_yards": 173.0927,
       "passing_tds": 0.9892,
       "passing_interceptions": 0.5672,
       "passing_2pt_conversions": 0.0447,
@@ -13265,9 +13257,9 @@
     "team": "BUF",
     "games_used": 8,
     "projected_stats": {
-      "completions": 19.3135,
+      "completions": 19.3134,
       "attempts": 29.0813,
-      "passing_yards": 234.7418,
+      "passing_yards": 234.742,
       "passing_tds": 1.4278,
       "passing_interceptions": 0.806,
       "passing_2pt_conversions": 0.0968,
@@ -13309,14 +13301,14 @@
     "team": "SEA",
     "games_used": 8,
     "projected_stats": {
-      "completions": 18.7273,
+      "completions": 18.7272,
       "attempts": 29.459,
       "passing_yards": 208.7371,
       "passing_tds": 1.3105,
       "passing_interceptions": 0.8451,
       "passing_2pt_conversions": 0.1532,
       "carries": 2.3519,
-      "rushing_yards": 8.4616,
+      "rushing_yards": 8.4615,
       "rushing_tds": -0.009,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -13800,9 +13792,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.4773,
+      "receptions": 1.4774,
       "targets": 2.5129,
-      "receiving_yards": 11.3707,
+      "receiving_yards": 11.3713,
       "receiving_tds": 0.3095,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -14835,9 +14827,9 @@
     "team": "MIN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 18.5189,
+      "completions": 18.5188,
       "attempts": 28.2128,
-      "passing_yards": 192.2286,
+      "passing_yards": 192.2284,
       "passing_tds": 0.9892,
       "passing_interceptions": 0.5542,
       "passing_2pt_conversions": 0.0968,
@@ -15238,9 +15230,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.3844,
+      "receptions": 1.3845,
       "targets": 2.4598,
-      "receiving_yards": 15.2596,
+      "receiving_yards": 15.26,
       "receiving_tds": 0.1635,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -15570,8 +15562,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0035277": {
     "player_name": "Mike Jackson",
@@ -15710,14 +15701,14 @@
     "team": "ARI",
     "games_used": 8,
     "projected_stats": {
-      "completions": 12.8481,
+      "completions": 12.848,
       "attempts": 24.1443,
-      "passing_yards": 121.3139,
+      "passing_yards": 121.3129,
       "passing_tds": 0.8155,
-      "passing_interceptions": 0.3979,
+      "passing_interceptions": 0.3978,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.2477,
-      "rushing_yards": 2.4175,
+      "rushing_yards": 2.4173,
       "rushing_tds": 0.004,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -16858,7 +16849,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.6189,
       "targets": 2.5129,
-      "receiving_yards": 14.1536,
+      "receiving_yards": 14.154,
       "receiving_tds": 0.2431,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -17233,7 +17224,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0035676": {
@@ -17278,8 +17268,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
-    "injury_status": "OUT"
+    "injury_status": "IR"
   },
   "00-0035678": {
     "player_name": "Dre'Mont Jones",
@@ -17520,7 +17509,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.6897,
       "targets": 2.7341,
-      "receiving_yards": 14.6756,
+      "receiving_yards": 14.676,
       "receiving_tds": 0.1104,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -17816,12 +17805,12 @@
     "projected_stats": {
       "completions": 18.6491,
       "attempts": 29.6761,
-      "passing_yards": 195.4243,
+      "passing_yards": 195.4242,
       "passing_tds": 0.707,
       "passing_interceptions": 0.9536,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.1161,
-      "rushing_yards": 9.291,
+      "rushing_yards": 9.2909,
       "rushing_tds": 0.0995,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -18155,7 +18144,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035859": {
     "player_name": "Blake Gillikin",
@@ -18436,10 +18426,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.6896,
+      "receptions": 2.6895,
       "targets": 3.3977,
-      "receiving_yards": 23.4977,
-      "receiving_tds": 0.2696,
+      "receiving_yards": 23.4975,
+      "receiving_tds": 0.2697,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
     },
@@ -18462,7 +18452,6 @@
       "fumbles_lost_total": 0.12
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036081": {
@@ -18638,7 +18627,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036139": {
@@ -19083,14 +19071,14 @@
     "team": "ATL",
     "games_used": 8,
     "projected_stats": {
-      "completions": 15.4621,
+      "completions": 15.4619,
       "attempts": 25.8247,
-      "passing_yards": 171.9598,
+      "passing_yards": 171.9594,
       "passing_tds": 1.0283,
       "passing_interceptions": 0.5802,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.1348,
-      "rushing_yards": 1.7097,
+      "rushing_yards": 1.7096,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -19118,8 +19106,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036213": {
     "player_name": "Raekwon Davis",
@@ -19400,9 +19387,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.3578,
+      "receptions": 2.3577,
       "targets": 3.0084,
-      "receiving_yards": 17.3833,
+      "receiving_yards": 17.3835,
       "receiving_tds": 0.1856,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -19786,12 +19773,12 @@
     "projected_stats": {
       "completions": 23.1562,
       "attempts": 32.0643,
-      "passing_yards": 274.932,
+      "passing_yards": 274.9544,
       "passing_tds": 2.0443,
       "passing_interceptions": 0.7973,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.2998,
-      "rushing_yards": 2.361,
+      "rushing_yards": 2.3609,
       "rushing_tds": 0.1386,
       "rushing_2pt_conversions": 0.0739,
       "receptions": -0.0038,
@@ -20125,8 +20112,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036290": {
     "player_name": "Cole Kmet",
@@ -20144,9 +20130,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.495,
+      "receptions": 1.4951,
       "targets": 2.566,
-      "receiving_yards": 14.9676,
+      "receiving_yards": 14.968,
       "receiving_tds": 0.1812,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -20432,7 +20418,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036309": {
@@ -21142,14 +21127,14 @@
     "team": "LAC",
     "games_used": 8,
     "projected_stats": {
-      "completions": 17.4681,
+      "completions": 17.468,
       "attempts": 27.8872,
-      "passing_yards": 183.3621,
+      "passing_yards": 183.3618,
       "passing_tds": 0.8329,
       "passing_interceptions": 0.7626,
       "passing_2pt_conversions": 0.0447,
-      "carries": 3.8716,
-      "rushing_yards": 26.694,
+      "carries": 3.8717,
+      "rushing_yards": 26.6941,
       "rushing_tds": 0.1777,
       "rushing_2pt_conversions": 0.0218,
       "receptions": 0.0092,
@@ -21178,7 +21163,6 @@
       "fumbles_lost_total": 0.25
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036358": {
@@ -21443,7 +21427,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036376": {
@@ -21627,14 +21610,14 @@
     "team": "PHI",
     "games_used": 8,
     "projected_stats": {
-      "completions": 18.5797,
+      "completions": 18.5796,
       "attempts": 29.2984,
-      "passing_yards": 194.8903,
+      "passing_yards": 194.8901,
       "passing_tds": 1.3062,
       "passing_interceptions": 0.5194,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.711,
-      "rushing_yards": 19.3298,
+      "rushing_yards": 19.3299,
       "rushing_tds": 0.1733,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -22076,9 +22059,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.2384,
+      "receptions": 1.2385,
       "targets": 2.4598,
-      "receiving_yards": 11.7821,
+      "receiving_yards": 11.7828,
       "receiving_tds": 0.1369,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -22251,9 +22234,9 @@
       "rushing_yards": 0.4215,
       "rushing_tds": 0.0276,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.7694,
+      "receptions": 0.7695,
       "targets": 2.0705,
-      "receiving_yards": 7.0968,
+      "receiving_yards": 7.0978,
       "receiving_tds": 0.1148,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -22415,13 +22398,13 @@
     "games_used": 8,
     "projected_stats": {
       "completions": 26.352,
-      "attempts": 32.9891,
-      "passing_yards": 290.8283,
+      "attempts": 32.9892,
+      "passing_yards": 290.8292,
       "passing_tds": 2.535,
       "passing_interceptions": 0.654,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.734,
-      "rushing_yards": 7.4065,
+      "rushing_yards": 7.4064,
       "rushing_tds": 0.2602,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -22712,8 +22695,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036527": {
     "player_name": "DJ Turner",
@@ -22949,10 +22931,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8579,
-      "targets": 1.9421,
-      "receiving_yards": 6.6013,
-      "receiving_tds": 0.013,
+      "receptions": 0.858,
+      "targets": 1.9422,
+      "receiving_yards": 6.6023,
+      "receiving_tds": 0.0131,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -22975,7 +22957,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036563": {
@@ -23170,8 +23151,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.8845,
-      "targets": 1.7961,
-      "receiving_yards": 7.7959,
+      "targets": 1.7962,
+      "receiving_yards": 7.7968,
       "receiving_tds": 0.1104,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -23369,7 +23350,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036617": {
@@ -23564,9 +23544,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.026,
+      "receptions": 1.0261,
       "targets": 2.0705,
-      "receiving_yards": 7.6012,
+      "receiving_yards": 7.6021,
       "receiving_tds": 0.1104,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -23698,7 +23678,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.0746,
       "targets": 2.9022,
-      "receiving_yards": 22.1306,
+      "receiving_yards": 22.1304,
       "receiving_tds": 0.1192,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -24137,8 +24117,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.7428,
       "targets": 2.4023,
-      "receiving_yards": 16.0826,
-      "receiving_tds": 0.0307,
+      "receiving_yards": 16.0829,
+      "receiving_tds": 0.0308,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -24222,9 +24202,9 @@
       "rushing_yards": 0.5498,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.3137,
-      "targets": 1.628,
-      "receiving_yards": 5.1015,
+      "receptions": 0.3139,
+      "targets": 1.6281,
+      "receiving_yards": 5.1026,
       "receiving_tds": 0.0086,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -24443,9 +24423,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.1897,
+      "receptions": 1.1898,
       "targets": 2.0705,
-      "receiving_yards": 11.8839,
+      "receiving_yards": 11.8845,
       "receiving_tds": 0.0396,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -24661,8 +24641,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.681,
-      "targets": 1.9023,
-      "receiving_yards": 7.2915,
+      "targets": 1.9024,
+      "receiving_yards": 7.2924,
       "receiving_tds": 0.0219,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -24791,9 +24771,9 @@
       "rushing_yards": 0.7002,
       "rushing_tds": 0.0851,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.6365,
+      "receptions": 2.6364,
       "targets": 3.4508,
-      "receiving_yards": 27.5105,
+      "receiving_yards": 27.51,
       "receiving_tds": 0.3449,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -25397,14 +25377,14 @@
     "team": "TB",
     "games_used": 3,
     "projected_stats": {
-      "completions": 5.8668,
-      "attempts": 18.4387,
-      "passing_yards": 60.8431,
-      "passing_tds": 0.3012,
+      "completions": 5.8666,
+      "attempts": 18.4386,
+      "passing_yards": 60.8416,
+      "passing_tds": 0.3011,
       "passing_interceptions": 0.2432,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.5684,
-      "rushing_yards": 1.7873,
+      "rushing_yards": 1.7872,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -25793,14 +25773,14 @@
     "team": "KC",
     "games_used": 8,
     "projected_stats": {
-      "completions": 8.5842,
-      "attempts": 21.322,
-      "passing_yards": 85.0012,
+      "completions": 8.584,
+      "attempts": 21.3219,
+      "passing_yards": 84.9998,
       "passing_tds": 0.4508,
       "passing_interceptions": 0.2242,
       "passing_2pt_conversions": 0.0968,
-      "carries": 4.0887,
-      "rushing_yards": 21.7657,
+      "carries": 4.0888,
+      "rushing_yards": 21.7658,
       "rushing_tds": 0.0908,
       "rushing_2pt_conversions": 0.0739,
       "receptions": 0.0309,
@@ -26283,9 +26263,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.2559,
-      "targets": 3.7296,
-      "receiving_yards": 29.7713,
+      "receptions": 3.2558,
+      "targets": 3.7295,
+      "receiving_yards": 29.7707,
       "receiving_tds": 0.3493,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -26317,14 +26297,14 @@
     "team": "JAX",
     "games_used": 8,
     "projected_stats": {
-      "completions": 19.5132,
+      "completions": 19.5131,
       "attempts": 29.7326,
-      "passing_yards": 244.0816,
-      "passing_tds": 2.1181,
+      "passing_yards": 244.0819,
+      "passing_tds": 2.1182,
       "passing_interceptions": 0.7061,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.9511,
-      "rushing_yards": 11.2536,
+      "rushing_yards": 11.2535,
       "rushing_tds": 0.0083,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -27296,9 +27276,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.0349,
+      "receptions": 1.035,
       "targets": 2.2917,
-      "receiving_yards": 9.4594,
+      "receiving_yards": 9.4602,
       "receiving_tds": 0.1104,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -28879,8 +28859,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.9196,
-      "targets": 3.7871,
-      "receiving_yards": 30.9659,
+      "targets": 3.787,
+      "receiving_yards": 30.9651,
       "receiving_tds": 0.0838,
       "receiving_2pt_conversions": 0.0618,
       "fumbles_lost_total": 0.0158
@@ -29737,8 +29717,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0037307": {
     "player_name": "Ja'Sir Taylor",
@@ -29974,9 +29953,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.2915,
+      "receptions": 1.2916,
       "targets": 2.4598,
-      "receiving_yards": 13.7509,
+      "receiving_yards": 13.7514,
       "receiving_tds": 0.0396,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -31745,7 +31724,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0037742": {
@@ -31849,12 +31827,12 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.0888,
-      "rushing_yards": 0.4658,
+      "rushing_yards": 0.4657,
       "rushing_tds": 0.0099,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 6.5741,
-      "targets": 5.9992,
-      "receiving_yards": 56.4807,
+      "receptions": 6.5738,
+      "targets": 5.999,
+      "receiving_yards": 56.4782,
       "receiving_tds": 0.3537,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -31921,7 +31899,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037746": {
     "player_name": "Brian Robinson",
@@ -32009,7 +31988,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true
   },
   "00-0037754": {
     "player_name": "Nicholas Petit-Frere",
@@ -32140,7 +32119,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0037759": {
@@ -32334,9 +32312,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.5833,
-      "targets": 4.0614,
-      "receiving_yards": 36.9431,
+      "receptions": 3.5832,
+      "targets": 4.0613,
+      "receiving_yards": 36.9419,
       "receiving_tds": 0.075,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -32630,9 +32608,9 @@
     "team": "SF",
     "games_used": 8,
     "projected_stats": {
-      "completions": 19.3656,
+      "completions": 19.3655,
       "attempts": 28.6471,
-      "passing_yards": 248.098,
+      "passing_yards": 248.0984,
       "passing_tds": 1.7664,
       "passing_interceptions": 0.5194,
       "passing_2pt_conversions": 0.1532,
@@ -32666,7 +32644,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0037835": {
@@ -32773,9 +32750,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 4.9548,
-      "targets": 5.2205,
-      "receiving_yards": 55.1667,
+      "receptions": 4.9546,
+      "targets": 5.2204,
+      "receiving_yards": 55.1643,
       "receiving_tds": 0.4289,
       "receiving_2pt_conversions": 0.0618,
       "fumbles_lost_total": 0.0158
@@ -33168,7 +33145,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.2693,
       "targets": 3.1234,
-      "receiving_yards": 19.33,
+      "receiving_yards": 19.3301,
       "receiving_tds": 0.3847,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -33605,7 +33582,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.4464,
       "targets": 2.566,
-      "receiving_yards": 11.1362,
+      "receiving_yards": 11.1324,
       "receiving_tds": 0.1015,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -33988,14 +33965,14 @@
     "team": "MIA",
     "games_used": 8,
     "projected_stats": {
-      "completions": 15.7269,
+      "completions": 15.7268,
       "attempts": 27.2359,
-      "passing_yards": 183.4489,
+      "passing_yards": 183.4486,
       "passing_tds": 0.7895,
       "passing_interceptions": 0.7322,
       "passing_2pt_conversions": 0.0968,
       "carries": 3.711,
-      "rushing_yards": 24.4361,
+      "rushing_yards": 24.4362,
       "rushing_tds": 0.2775,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -34043,8 +34020,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.6276,
-      "targets": 3.619,
-      "receiving_yards": 26.4531,
+      "targets": 3.6189,
+      "receiving_yards": 26.4527,
       "receiving_tds": 0.1015,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -35121,7 +35098,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0038554": {
@@ -35319,7 +35295,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.3622,
       "targets": 3.2871,
-      "receiving_yards": 26.0947,
+      "receiving_yards": 26.0943,
       "receiving_tds": 0.3183,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -36132,7 +36108,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0038610": {
@@ -36351,7 +36326,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0038621": {
     "player_name": "DeMario Douglas",
@@ -36612,8 +36588,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038678": {
     "player_name": "Jordan Mims",
@@ -36743,8 +36718,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038720": {
     "player_name": "Julian Hill",
@@ -36764,7 +36738,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.5658,
       "targets": 2.566,
-      "receiving_yards": 14.1137,
+      "receiving_yards": 14.1142,
       "receiving_tds": 0.0352,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -36962,8 +36936,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038797": {
     "player_name": "Emanuel Wilson",
@@ -37006,8 +36979,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038807": {
     "player_name": "Ivan Pace Jr.",
@@ -37244,9 +37216,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.0347,
-      "targets": 3.5659,
-      "receiving_yards": 37.8899,
+      "receptions": 3.0346,
+      "targets": 3.5658,
+      "receiving_yards": 37.8887,
       "receiving_tds": 0.2343,
       "receiving_2pt_conversions": 0.0618,
       "fumbles_lost_total": 0.0689
@@ -37753,7 +37725,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0038996": {
@@ -37769,12 +37740,12 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.2569,
-      "rushing_yards": 1.417,
+      "rushing_yards": 1.4169,
       "rushing_tds": 0.0055,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.7514,
-      "targets": 4.2295,
-      "receiving_yards": 35.2176,
+      "receptions": 3.7513,
+      "targets": 4.2294,
+      "receiving_yards": 35.2166,
       "receiving_tds": 0.3847,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -37806,14 +37777,14 @@
     "team": "NO",
     "games_used": 8,
     "projected_stats": {
-      "completions": 4.2552,
-      "attempts": 18.0654,
-      "passing_yards": 50.8334,
+      "completions": 4.2549,
+      "attempts": 18.0653,
+      "passing_yards": 50.8317,
       "passing_tds": 0.2424,
-      "passing_interceptions": 0.1808,
+      "passing_interceptions": 0.1807,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.2477,
-      "rushing_yards": 3.1556,
+      "rushing_yards": 3.1555,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -38301,7 +38272,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.1144,
       "targets": 2.7872,
-      "receiving_yards": 17.7549,
+      "receiving_yards": 17.7551,
       "receiving_tds": 0.1104,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -38607,9 +38578,9 @@
       "rushing_yards": 0.2799,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.3798,
-      "targets": 4.0614,
-      "receiving_yards": 43.4158,
+      "receptions": 3.3797,
+      "targets": 4.0613,
+      "receiving_yards": 43.4142,
       "receiving_tds": 0.2918,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -38648,12 +38619,12 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.0888,
-      "rushing_yards": 0.3552,
+      "rushing_yards": 0.3551,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.3709,
-      "targets": 3.7871,
-      "receiving_yards": 35.0141,
+      "receptions": 3.3708,
+      "targets": 3.787,
+      "receiving_yards": 35.0131,
       "receiving_tds": 0.0529,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -38873,7 +38844,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.4375,
       "targets": 2.5129,
-      "receiving_yards": 13.0519,
+      "receiving_yards": 13.0524,
       "receiving_tds": 0.3006,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -39487,7 +39458,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.8844,
       "targets": 2.9022,
-      "receiving_yards": 21.551,
+      "receiving_yards": 21.5509,
       "receiving_tds": 0.0352,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -39697,12 +39668,12 @@
     "projected_stats": {
       "completions": 22.4875,
       "attempts": 31.9601,
-      "passing_yards": 250.5686,
+      "passing_yards": 250.5647,
       "passing_tds": 1.5537,
       "passing_interceptions": 0.7539,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.2477,
-      "rushing_yards": 3.1079,
+      "rushing_yards": 3.1077,
       "rushing_tds": -0.0003,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -39783,14 +39754,14 @@
     "team": "TEN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 15.5749,
+      "completions": 15.5748,
       "attempts": 26.9667,
-      "passing_yards": 181.7859,
+      "passing_yards": 181.7856,
       "passing_tds": 0.9371,
       "passing_interceptions": 0.7409,
       "passing_2pt_conversions": 0.0968,
       "carries": 3.3853,
-      "rushing_yards": 12.1611,
+      "rushing_yards": 12.161,
       "rushing_tds": 0.004,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -39862,7 +39833,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0039163": {
@@ -39871,9 +39841,9 @@
     "team": "HOU",
     "games_used": 8,
     "projected_stats": {
-      "completions": 19.8649,
+      "completions": 19.8648,
       "attempts": 29.7326,
-      "passing_yards": 241.3243,
+      "passing_yards": 241.3247,
       "passing_tds": 1.9575,
       "passing_interceptions": 0.6106,
       "passing_2pt_conversions": 0.0968,
@@ -39915,19 +39885,19 @@
     "team": "IND",
     "games_used": 8,
     "projected_stats": {
-      "completions": 8.1761,
-      "attempts": 21.7562,
-      "passing_yards": 102.9643,
+      "completions": 8.1759,
+      "attempts": 21.7561,
+      "passing_yards": 102.9632,
       "passing_tds": 0.4855,
       "passing_interceptions": 0.5151,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.9281,
-      "rushing_yards": 23.2941,
+      "rushing_yards": 23.2942,
       "rushing_tds": 0.2906,
       "rushing_2pt_conversions": 0.0739,
       "receptions": 0.1959,
       "targets": 0.112,
-      "receiving_yards": 0.9012,
+      "receiving_yards": 0.9013,
       "receiving_tds": -0.0017,
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0373
@@ -40494,9 +40464,9 @@
       "rushing_yards": 0.4348,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 5.4061,
-      "targets": 5.5568,
-      "receiving_yards": 71.6826,
+      "receptions": 5.4059,
+      "targets": 5.5566,
+      "receiving_yards": 71.679,
       "receiving_tds": 0.6059,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.1264
@@ -40520,7 +40490,6 @@
       "fumbles_lost_total": 0.25
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0039339": {
@@ -40565,7 +40534,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0039341": {
@@ -40828,8 +40796,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039352": {
     "player_name": "Marist Liufau",
@@ -40981,7 +40948,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.9507,
       "targets": 2.6235,
-      "receiving_yards": 13.1315,
+      "receiving_yards": 13.1321,
       "receiving_tds": 0.1192,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -41268,8 +41235,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039373": {
     "player_name": "Audric Estime",
@@ -42151,14 +42117,14 @@
     "team": "DEN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 20.234,
+      "completions": 20.2339,
       "attempts": 30.2232,
       "passing_yards": 204.5383,
       "passing_tds": 1.4321,
-      "passing_interceptions": 0.5021,
+      "passing_interceptions": 0.502,
       "passing_2pt_conversions": 0.2097,
       "carries": 3.5503,
-      "rushing_yards": 12.0178,
+      "rushing_yards": 12.0177,
       "rushing_tds": 0.2645,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -42714,7 +42680,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0039829": {
@@ -42953,9 +42918,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.3092,
+      "receptions": 1.3093,
       "targets": 2.681,
-      "receiving_yards": 18.0514,
+      "receiving_yards": 18.0515,
       "receiving_tds": 0.1192,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -42978,8 +42943,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039849": {
     "player_name": "Marvin Harrison Jr.",
@@ -43819,14 +43783,14 @@
     "team": "WAS",
     "games_used": 8,
     "projected_stats": {
-      "completions": 19.4698,
+      "completions": 19.4697,
       "attempts": 29.4069,
       "passing_yards": 216.7005,
       "passing_tds": 1.4321,
       "passing_interceptions": 0.4847,
       "passing_2pt_conversions": 0.0968,
-      "carries": 4.2537,
-      "rushing_yards": 32.2345,
+      "carries": 4.2538,
+      "rushing_yards": 32.2346,
       "rushing_tds": 0.1777,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -43953,7 +43917,7 @@
     "projected_stats": {
       "completions": 20.9895,
       "attempts": 30.0582,
-      "passing_yards": 247.7202,
+      "passing_yards": 247.7206,
       "passing_tds": 1.558,
       "passing_interceptions": 0.8668,
       "passing_2pt_conversions": 0.0447,
@@ -44180,9 +44144,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6135,
-      "targets": 1.444,
-      "receiving_yards": 5.5369,
+      "receptions": 0.6136,
+      "targets": 1.4441,
+      "receiving_yards": 5.538,
       "receiving_tds": 0.0194,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -44611,9 +44575,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.5084,
-      "targets": 1.7961,
-      "receiving_yards": 4.9687,
+      "receptions": 0.5085,
+      "targets": 1.7962,
+      "receiving_yards": 4.9698,
       "receiving_tds": 0.0529,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -44645,14 +44609,14 @@
     "team": "NYG",
     "games_used": 8,
     "projected_stats": {
-      "completions": 11.4717,
+      "completions": 11.4715,
       "attempts": 23.5451,
-      "passing_yards": 127.0758,
+      "passing_yards": 127.0749,
       "passing_tds": 0.9024,
       "passing_interceptions": 0.4673,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.7861,
-      "rushing_yards": 6.5381,
+      "rushing_yards": 6.538,
       "rushing_tds": 0.2254,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -44855,7 +44819,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0032424": {
@@ -45428,14 +45391,14 @@
     "team": "BUF",
     "games_used": 8,
     "projected_stats": {
-      "completions": 6.3524,
-      "attempts": 19.0945,
-      "passing_yards": 71.8447,
-      "passing_tds": 0.7157,
+      "completions": 6.3522,
+      "attempts": 19.0944,
+      "passing_yards": 71.8432,
+      "passing_tds": 0.7156,
       "passing_interceptions": 0.1156,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.8426,
-      "rushing_yards": 1.675,
+      "rushing_yards": 1.6748,
       "rushing_tds": 0.004,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -45726,7 +45689,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0034346": {
@@ -47008,7 +46970,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.7074,
       "targets": 2.5129,
-      "receiving_yards": 12.49,
+      "receiving_yards": 12.4906,
       "receiving_tds": 0.1679,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -47313,7 +47275,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.4508,
       "targets": 2.5129,
-      "receiving_yards": 13.0209,
+      "receiving_yards": 13.0215,
       "receiving_tds": 0.0219,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -48166,7 +48128,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036705": {
     "player_name": "Sam Kamara",
@@ -48709,9 +48672,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.1455,
+      "receptions": 1.1456,
       "targets": 2.2386,
-      "receiving_yards": 10.4327,
+      "receiving_yards": 10.4334,
       "receiving_tds": 0.0263,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -48754,9 +48717,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.5746,
+      "receptions": 2.5745,
       "targets": 3.2296,
-      "receiving_yards": 23.4888,
+      "receiving_yards": 23.493,
       "receiving_tds": 0.3095,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -49018,9 +48981,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.393,
-      "targets": 3.7871,
-      "receiving_yards": 32.8064,
+      "receptions": 3.3929,
+      "targets": 3.787,
+      "receiving_yards": 32.8055,
       "receiving_tds": 0.305,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -49323,9 +49286,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8535,
+      "receptions": 0.8536,
       "targets": 2.0174,
-      "receiving_yards": 7.2649,
+      "receiving_yards": 7.2659,
       "receiving_tds": 0.0396,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -49456,9 +49419,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.15,
-      "targets": 1.628,
-      "receiving_yards": 1.6328,
+      "receptions": 0.1502,
+      "targets": 1.6281,
+      "receiving_yards": 1.6342,
       "receiving_tds": 0.0086,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -49577,14 +49540,14 @@
     "team": "MIA",
     "games_used": 2,
     "projected_stats": {
-      "completions": 12.2081,
+      "completions": 12.208,
       "attempts": 23.5656,
-      "passing_yards": 122.731,
+      "passing_yards": 122.7302,
       "passing_tds": 0.6372,
       "passing_interceptions": 0.3922,
       "passing_2pt_conversions": 0.0369,
-      "carries": 2.1975,
-      "rushing_yards": 4.8026,
+      "carries": 2.1974,
+      "rushing_yards": 4.8025,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -49763,9 +49726,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.0205,
-      "targets": 1.8112,
-      "receiving_yards": 10.4833,
+      "receptions": 1.0206,
+      "targets": 1.8113,
+      "receiving_yards": 10.484,
       "receiving_tds": 0.0725,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -49940,7 +49903,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.7207,
       "targets": 2.5129,
-      "receiving_yards": 11.9989,
+      "receiving_yards": 11.9995,
       "receiving_tds": 0.1104,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -50027,7 +49990,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.0436,
       "targets": 2.9553,
-      "receiving_yards": 19.56,
+      "receiving_yards": 19.5601,
       "receiving_tds": 0.0263,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -50465,8 +50428,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.0305,
       "targets": 2.1811,
-      "receiving_yards": 11.2645,
-      "receiving_tds": 0.0307,
+      "receiving_yards": 11.2652,
+      "receiving_tds": 0.0308,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -50497,14 +50460,14 @@
     "team": "GB",
     "games_used": 7,
     "projected_stats": {
-      "completions": 3.2825,
-      "attempts": 17.0016,
-      "passing_yards": 33.0223,
+      "completions": 3.2823,
+      "attempts": 17.0015,
+      "passing_yards": 33.0203,
       "passing_tds": 0.1164,
       "passing_interceptions": 0.1373,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.391,
-      "rushing_yards": 3.2598,
+      "rushing_yards": 3.2597,
       "rushing_tds": -0.009,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -50596,7 +50559,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.3048,
       "targets": 2.4023,
-      "receiving_yards": 10.0699,
+      "receiving_yards": 10.0707,
       "receiving_tds": 0.0971,
       "receiving_2pt_conversions": 0.0618,
       "fumbles_lost_total": 0.0158
@@ -50941,9 +50904,9 @@
       "rushing_yards": 0.6604,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.1809,
+      "receptions": 1.181,
       "targets": 2.1811,
-      "receiving_yards": 8.8488,
+      "receiving_yards": 8.8497,
       "receiving_tds": 0.2829,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -51072,10 +51035,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.3753,
-      "targets": 3.7296,
-      "receiving_yards": 38.1022,
-      "receiving_tds": 0.1236,
+      "receptions": 3.3752,
+      "targets": 3.7295,
+      "receiving_yards": 38.101,
+      "receiving_tds": 0.1237,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -51597,12 +51560,12 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.3675,
-      "rushing_yards": 1.6559,
+      "rushing_yards": 1.6558,
       "rushing_tds": 0.0055,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.026,
+      "receptions": 1.0261,
       "targets": 2.0705,
-      "receiving_yards": 7.1765,
+      "receiving_yards": 7.1774,
       "receiving_tds": 0.0352,
       "receiving_2pt_conversions": 0.0618,
       "fumbles_lost_total": 0.0158
@@ -51950,7 +51913,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.0082,
       "targets": 2.9022,
-      "receiving_yards": 18.7548,
+      "receiving_yards": 18.7549,
       "receiving_tds": 0.1148,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -52080,10 +52043,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6633,
-      "targets": 1.9023,
-      "receiving_yards": 6.3137,
-      "receiving_tds": 0.013,
+      "receptions": 0.6634,
+      "targets": 1.9024,
+      "receiving_yards": 6.3147,
+      "receiving_tds": 0.0131,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -52296,13 +52259,13 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.3675,
-      "rushing_yards": 0.9834,
+      "rushing_yards": 0.9833,
       "rushing_tds": 0.1072,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.9462,
-      "targets": 3.7296,
-      "receiving_yards": 25.0152,
-      "receiving_tds": 0.1767,
+      "receptions": 2.9461,
+      "targets": 3.7295,
+      "receiving_yards": 25.0149,
+      "receiving_tds": 0.1768,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -52520,7 +52483,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.8667,
       "targets": 2.681,
-      "receiving_yards": 15.9365,
+      "receiving_yards": 15.9369,
       "receiving_tds": 0.0175,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -52608,7 +52571,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.8275,
       "targets": 1.5196,
-      "receiving_yards": 6.6306,
+      "receiving_yards": 6.6314,
       "receiving_tds": 0.0179,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -52914,9 +52877,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.4065,
+      "receptions": 1.4066,
       "targets": 2.4598,
-      "receiving_yards": 14.9455,
+      "receiving_yards": 14.9459,
       "receiving_tds": 0.0883,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -53253,14 +53216,14 @@
     "team": "LAC",
     "games_used": 4,
     "projected_stats": {
-      "completions": 3.6016,
-      "attempts": 15.9506,
-      "passing_yards": 38.3781,
+      "completions": 3.6014,
+      "attempts": 15.9505,
+      "passing_yards": 38.3763,
       "passing_tds": 0.0948,
       "passing_interceptions": 0.1519,
       "passing_2pt_conversions": 0.0365,
       "carries": 1.9049,
-      "rushing_yards": 6.6631,
+      "rushing_yards": 6.663,
       "rushing_tds": -0.0321,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -53461,7 +53424,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032437": {
     "player_name": "Kamu Grugier-Hill",
@@ -53643,14 +53607,14 @@
     "team": "JAX",
     "games_used": 8,
     "projected_stats": {
-      "completions": 2.4489,
-      "attempts": 16.2157,
-      "passing_yards": 29.0493,
+      "completions": 2.4486,
+      "attempts": 16.2156,
+      "passing_yards": 29.0473,
       "passing_tds": 0.1208,
-      "passing_interceptions": 0.0592,
+      "passing_interceptions": 0.0591,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.569,
-      "rushing_yards": -1.6467,
+      "rushing_yards": -1.6469,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -53696,9 +53660,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8712,
-      "targets": 1.9023,
-      "receiving_yards": 7.0437,
+      "receptions": 0.8713,
+      "targets": 1.9024,
+      "receiving_yards": 7.0447,
       "receiving_tds": 0.0706,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -53915,8 +53879,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.8093,
-      "targets": 1.9598,
-      "receiving_yards": 5.243,
+      "targets": 1.9599,
+      "receiving_yards": 5.2441,
       "receiving_tds": 0.1281,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -53990,14 +53954,14 @@
     "team": "NYG",
     "games_used": 3,
     "projected_stats": {
-      "completions": 11.9037,
+      "completions": 11.9036,
       "attempts": 23.6195,
-      "passing_yards": 120.0201,
+      "passing_yards": 120.0193,
       "passing_tds": 0.7133,
       "passing_interceptions": 0.5127,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.356,
-      "rushing_yards": 5.145,
+      "rushing_yards": 5.1449,
       "rushing_tds": 0.0206,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -55044,9 +55008,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6721,
-      "targets": 1.9023,
-      "receiving_yards": 5.4687,
+      "receptions": 0.6722,
+      "targets": 1.9024,
+      "receiving_yards": 5.4697,
       "receiving_tds": 0.0971,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -55245,7 +55209,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0036564": {
@@ -55526,9 +55489,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.9066,
+      "receptions": 0.9067,
       "targets": 2.2386,
-      "receiving_yards": 7.5171,
+      "receiving_yards": 7.518,
       "receiving_tds": 0.0838,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -55603,14 +55566,14 @@
     "team": "HOU",
     "games_used": 8,
     "projected_stats": {
-      "completions": 13.951,
-      "attempts": 25.8812,
-      "passing_yards": 150.7054,
+      "completions": 13.9509,
+      "attempts": 25.8811,
+      "passing_yards": 150.7047,
       "passing_tds": 0.9197,
       "passing_interceptions": 0.3457,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.6255,
-      "rushing_yards": 6.6466,
+      "rushing_yards": 6.6465,
       "rushing_tds": 0.0908,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -55690,14 +55653,14 @@
     "team": "SF",
     "games_used": 8,
     "projected_stats": {
-      "completions": 5.6316,
-      "attempts": 18.3346,
-      "passing_yards": 60.1906,
+      "completions": 5.6314,
+      "attempts": 18.3345,
+      "passing_yards": 60.189,
       "passing_tds": 0.3726,
       "passing_interceptions": 0.1677,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.6255,
-      "rushing_yards": -0.2182,
+      "rushing_yards": -0.2183,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -56222,9 +56185,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -56267,7 +56230,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.7693,
       "targets": 2.4023,
-      "receiving_yards": 18.2947,
+      "receiving_yards": 18.2949,
       "receiving_tds": 0.0263,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -56776,14 +56739,14 @@
     "team": "LV",
     "games_used": 8,
     "projected_stats": {
-      "completions": 18.2323,
+      "completions": 18.2322,
       "attempts": 28.5906,
-      "passing_yards": 196.5402,
+      "passing_yards": 196.5401,
       "passing_tds": 0.9067,
       "passing_interceptions": 0.5064,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.8426,
-      "rushing_yards": 4.2411,
+      "rushing_yards": 4.241,
       "rushing_tds": 0.0822,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -56900,7 +56863,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0038616": {
@@ -57572,9 +57534,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6544,
-      "targets": 1.9023,
-      "receiving_yards": 6.6323,
+      "receptions": 0.6545,
+      "targets": 1.9024,
+      "receiving_yards": 6.6332,
       "receiving_tds": 0.0927,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -58057,8 +58019,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.0659,
       "targets": 2.1811,
-      "receiving_yards": 8.6807,
-      "receiving_tds": 0.013,
+      "receiving_yards": 8.6815,
+      "receiving_tds": 0.0131,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -58265,9 +58227,9 @@
     "team": "NE",
     "games_used": 8,
     "projected_stats": {
-      "completions": 17.4334,
+      "completions": 17.4333,
       "attempts": 27.9393,
-      "passing_yards": 220.3695,
+      "passing_yards": 220.3696,
       "passing_tds": 1.7317,
       "passing_interceptions": 0.7192,
       "passing_2pt_conversions": 0.0968,
@@ -58301,7 +58263,6 @@
       "fumbles_lost_total": 0.25
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0039863": {
@@ -58345,8 +58306,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039864": {
     "player_name": "Dadrion Taylor-Demerson",
@@ -58478,7 +58438,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0039889": {
     "player_name": "Maason Smith",
@@ -58750,14 +58711,14 @@
     "team": "CIN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 16.6909,
+      "completions": 16.6908,
       "attempts": 27.4009,
-      "passing_yards": 186.5665,
+      "passing_yards": 186.5663,
       "passing_tds": 1.1803,
       "passing_interceptions": 0.5542,
       "passing_2pt_conversions": 0.0968,
       "carries": 2.4648,
-      "rushing_yards": 2.3523,
+      "rushing_yards": 2.3522,
       "rushing_tds": 0.0778,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -58794,14 +58755,14 @@
     "team": "ARI",
     "games_used": 8,
     "projected_stats": {
-      "completions": 7.9503,
-      "attempts": 20.7228,
-      "passing_yards": 83.3512,
+      "completions": 7.9501,
+      "attempts": 20.7227,
+      "passing_yards": 83.3498,
       "passing_tds": 0.3813,
       "passing_interceptions": 0.2806,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.6255,
-      "rushing_yards": 7.1677,
+      "rushing_yards": 7.1676,
       "rushing_tds": 0.0908,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -59661,14 +59622,14 @@
     "team": "PIT",
     "games_used": 8,
     "projected_stats": {
-      "completions": 6.1744,
-      "attempts": 18.9338,
-      "passing_yards": 60.8245,
+      "completions": 6.1742,
+      "attempts": 18.9337,
+      "passing_yards": 60.8229,
       "passing_tds": 0.3118,
       "passing_interceptions": 0.2111,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.2477,
-      "rushing_yards": 1.879,
+      "rushing_yards": 1.8789,
       "rushing_tds": -0.0047,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -60311,9 +60272,9 @@
     "team": "BAL",
     "games_used": 8,
     "projected_stats": {
-      "completions": 12.6744,
+      "completions": 12.6743,
       "attempts": 23.5451,
-      "passing_yards": 124.7962,
+      "passing_yards": 124.7953,
       "passing_tds": 0.6375,
       "passing_interceptions": 0.2589,
       "passing_2pt_conversions": 0.0447,
@@ -60565,7 +60526,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036236": {
@@ -61895,10 +61855,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.7208,
+      "receptions": 0.7209,
       "targets": 2.0705,
-      "receiving_yards": 7.6985,
-      "receiving_tds": 0.0661,
+      "receiving_yards": 7.6994,
+      "receiving_tds": 0.0662,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -62140,7 +62100,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0039051": {
@@ -62405,7 +62364,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0039435": {
@@ -62449,8 +62407,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039445": {
     "player_name": "Hogan Hatten",
@@ -62711,8 +62668,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
-    "injury_status": "OUT"
+    "injury_status": "IR"
   },
   "00-0039744": {
     "player_name": "Tanor Bortolini",
@@ -63245,14 +63201,14 @@
     "team": "WAS",
     "games_used": 8,
     "projected_stats": {
-      "completions": 12.9089,
+      "completions": 12.9088,
       "attempts": 25.0648,
-      "passing_yards": 156.1981,
+      "passing_yards": 156.1975,
       "passing_tds": 1.063,
       "passing_interceptions": 0.489,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.4939,
-      "rushing_yards": 20.0419,
+      "rushing_yards": 20.042,
       "rushing_tds": 0.0431,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -63855,14 +63811,14 @@
     "team": "BUF",
     "games_used": 7,
     "projected_stats": {
-      "completions": 2.197,
-      "attempts": 16.1332,
-      "passing_yards": 27.1605,
+      "completions": 2.1968,
+      "attempts": 16.1331,
+      "passing_yards": 27.1585,
       "passing_tds": 0.1078,
-      "passing_interceptions": 0.0592,
+      "passing_interceptions": 0.0591,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.3302,
-      "rushing_yards": -1.3254,
+      "rushing_yards": -1.3256,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -63995,9 +63951,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.631,
-      "targets": 1.6396,
-      "receiving_yards": 5.186,
+      "receptions": 0.6311,
+      "targets": 1.6397,
+      "receiving_yards": 5.1869,
       "receiving_tds": 0.0761,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -64717,7 +64673,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0037088": {
     "player_name": "Doug Kramer",
@@ -64953,8 +64910,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.5924,
       "targets": 2.5129,
-      "receiving_yards": 12.5564,
-      "receiving_tds": 0.013,
+      "receiving_yards": 12.557,
+      "receiving_tds": 0.0131,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -65169,9 +65126,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.9995,
+      "receptions": 0.9996,
       "targets": 2.5129,
-      "receiving_yards": 12.0918,
+      "receiving_yards": 12.0924,
       "receiving_tds": 0.0396,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -65195,7 +65152,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0038416": {
@@ -65204,14 +65160,14 @@
     "team": "CHI",
     "games_used": 8,
     "projected_stats": {
-      "completions": 7.134,
-      "attempts": 19.7458,
-      "passing_yards": 77.9193,
+      "completions": 7.1338,
+      "attempts": 19.7457,
+      "passing_yards": 77.9178,
       "passing_tds": 0.3509,
       "passing_interceptions": 0.3067,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.2998,
-      "rushing_yards": 2.5608,
+      "rushing_yards": 2.5606,
       "rushing_tds": -0.0003,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -65564,8 +65520,8 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.6856,
-      "targets": 1.3958,
-      "receiving_yards": 6.1685,
+      "targets": 1.3959,
+      "receiving_yards": 6.1694,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -66259,8 +66215,8 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.6856,
-      "targets": 1.3958,
-      "receiving_yards": 6.2704,
+      "targets": 1.3959,
+      "receiving_yards": 6.2712,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -66647,10 +66603,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.0968,
+      "receptions": 1.0969,
       "targets": 2.1811,
-      "receiving_yards": 11.9989,
-      "receiving_tds": 0.1413,
+      "receiving_yards": 11.9995,
+      "receiving_tds": 0.1414,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -67410,7 +67366,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0037001": {
     "player_name": "Quinn Meinerz",
@@ -67542,7 +67499,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037428": {
     "player_name": "Alec Anderson",
@@ -67769,14 +67727,14 @@
     "team": "DET",
     "games_used": 3,
     "projected_stats": {
-      "completions": 7.0399,
-      "attempts": 19.2853,
-      "passing_yards": 75.1934,
+      "completions": 7.0398,
+      "attempts": 19.2852,
+      "passing_yards": 75.1922,
       "passing_tds": 0.3138,
       "passing_interceptions": 0.2527,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.5684,
-      "rushing_yards": 3.4931,
+      "rushing_yards": 3.493,
       "rushing_tds": 0.0206,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -67935,7 +67893,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0038648": {
@@ -68086,9 +68043,9 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.0128,
-      "targets": 2.3226,
-      "receiving_yards": 11.384,
-      "receiving_tds": 0.0661,
+      "targets": 2.3227,
+      "receiving_yards": 11.3846,
+      "receiving_tds": 0.0662,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -68422,9 +68379,9 @@
     "team": "NO",
     "games_used": 8,
     "projected_stats": {
-      "completions": 17.4464,
+      "completions": 17.4463,
       "attempts": 27.4009,
-      "passing_yards": 176.1455,
+      "passing_yards": 176.1452,
       "passing_tds": 0.9501,
       "passing_interceptions": 0.6019,
       "passing_2pt_conversions": 0.0447,
@@ -68988,9 +68945,9 @@
     "team": "NYG",
     "games_used": 8,
     "projected_stats": {
-      "completions": 13.8902,
-      "attempts": 25.6641,
-      "passing_yards": 157.6657,
+      "completions": 13.8901,
+      "attempts": 25.664,
+      "passing_yards": 157.6651,
       "passing_tds": 0.8676,
       "passing_interceptions": 0.5151,
       "passing_2pt_conversions": 0.0447,
@@ -69325,7 +69282,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034612": {
     "player_name": "Demone Harris",
@@ -69550,14 +69508,14 @@
     "team": "DEN",
     "games_used": 4,
     "projected_stats": {
-      "completions": 6.7635,
-      "attempts": 18.6026,
-      "passing_yards": 64.5997,
+      "completions": 6.7633,
+      "attempts": 18.6025,
+      "passing_yards": 64.5982,
       "passing_tds": 0.2662,
       "passing_interceptions": 0.3151,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.6189,
-      "rushing_yards": 9.0295,
+      "rushing_yards": 9.0294,
       "rushing_tds": -0.0198,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -69594,14 +69552,14 @@
     "team": "SEA",
     "games_used": 8,
     "projected_stats": {
-      "completions": 11.5716,
+      "completions": 11.5714,
       "attempts": 22.7288,
-      "passing_yards": 124.2839,
+      "passing_yards": 124.2829,
       "passing_tds": 0.7504,
       "passing_interceptions": 0.2589,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.7861,
-      "rushing_yards": 3.9893,
+      "rushing_yards": 3.9892,
       "rushing_tds": -0.009,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -70334,14 +70292,14 @@
     "team": "CAR",
     "games_used": 8,
     "projected_stats": {
-      "completions": 5.1974,
-      "attempts": 18.5517,
-      "passing_yards": 51.3588,
+      "completions": 5.1972,
+      "attempts": 18.5516,
+      "passing_yards": 51.3571,
       "passing_tds": 0.2076,
       "passing_interceptions": 0.2415,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.0306,
-      "rushing_yards": 5.357,
+      "rushing_yards": 5.3569,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -70508,10 +70466,10 @@
     "team": "CLE",
     "games_used": 6,
     "projected_stats": {
-      "completions": 12.251,
+      "completions": 12.2509,
       "attempts": 23.4658,
-      "passing_yards": 109.7847,
-      "passing_tds": 0.2744,
+      "passing_yards": 109.7837,
+      "passing_tds": 0.2743,
       "passing_interceptions": 0.772,
       "passing_2pt_conversions": 0.0365,
       "carries": 3.1288,
@@ -71241,8 +71199,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039842": {
     "player_name": "Michael Jerrell",
@@ -71382,14 +71339,14 @@
     "team": "ATL",
     "games_used": 8,
     "projected_stats": {
-      "completions": 19.0182,
+      "completions": 19.0181,
       "attempts": 29.0813,
-      "passing_yards": 218.1768,
+      "passing_yards": 218.1769,
       "passing_tds": 1.4278,
       "passing_interceptions": 0.7365,
       "passing_2pt_conversions": 0.2097,
       "carries": 2.9511,
-      "rushing_yards": 9.1043,
+      "rushing_yards": 9.1042,
       "rushing_tds": -0.0047,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -72265,7 +72222,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.5407,
       "targets": 2.0035,
-      "receiving_yards": 17.3541,
+      "receiving_yards": 17.3542,
       "receiving_tds": 0.1162,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -73421,14 +73378,14 @@
     "team": "CIN",
     "games_used": 7,
     "projected_stats": {
-      "completions": 12.1925,
+      "completions": 12.1923,
       "attempts": 23.7014,
-      "passing_yards": 126.6677,
+      "passing_yards": 126.6668,
       "passing_tds": 0.7417,
       "passing_interceptions": 0.7409,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.3302,
-      "rushing_yards": 4.7448,
+      "rushing_yards": 4.7447,
       "rushing_tds": 0.0995,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -73475,9 +73432,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.9018,
-      "targets": 4.172,
-      "receiving_yards": 39.6198,
+      "receptions": 3.9017,
+      "targets": 4.1719,
+      "receiving_yards": 39.6184,
       "receiving_tds": 0.2431,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -73587,8 +73544,7 @@
       "receiving_2pt_conversions": 0.12,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036045": {
     "player_name": "Cam Gill",
@@ -73692,9 +73648,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8535,
+      "receptions": 0.8536,
       "targets": 2.0705,
-      "receiving_yards": 8.3622,
+      "receiving_yards": 8.363,
       "receiving_tds": 0.0794,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -73803,7 +73759,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.14
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037082": {
     "player_name": "Dominique Robinson",
@@ -74028,14 +73985,14 @@
     "team": "LV",
     "games_used": 5,
     "projected_stats": {
-      "completions": 11.6431,
-      "attempts": 22.3765,
-      "passing_yards": 115.5333,
-      "passing_tds": 0.458,
+      "completions": 11.6429,
+      "attempts": 22.3764,
+      "passing_yards": 115.5323,
+      "passing_tds": 0.4579,
       "passing_interceptions": 0.515,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.4353,
-      "rushing_yards": 10.2086,
+      "rushing_yards": 10.2085,
       "rushing_tds": -0.0076,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -74471,9 +74428,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.7064,
-      "targets": 1.7006,
-      "receiving_yards": 8.5543,
+      "receptions": 0.7065,
+      "targets": 1.7007,
+      "receiving_yards": 8.5552,
       "receiving_tds": 0.0238,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -74600,9 +74557,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.104,
-      "targets": 1.7597,
-      "receiving_yards": 10.2039,
+      "receptions": 1.1041,
+      "targets": 1.7598,
+      "receiving_yards": 10.2045,
       "receiving_tds": 0.0361,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -75105,7 +75062,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0034860": {
     "player_name": "Dante Pettis",
@@ -75365,8 +75323,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036644": {
     "player_name": "Cameron McGrone",
@@ -75505,11 +75462,11 @@
     "team": "LAC",
     "games_used": 8,
     "projected_stats": {
-      "completions": 8.0588,
+      "completions": 8.0586,
       "attempts": 21.2655,
-      "passing_yards": 83.7376,
+      "passing_yards": 83.7363,
       "passing_tds": 0.3205,
-      "passing_interceptions": 0.3154,
+      "passing_interceptions": 0.3153,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.1682,
       "rushing_yards": 14.9964,
@@ -75801,7 +75758,6 @@
       "fumbles_lost_total": 0.12
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0039058": {
@@ -75907,10 +75863,10 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.1134,
-      "targets": 1.8864,
-      "receiving_yards": 8.1517,
-      "receiving_tds": 0.0459,
+      "receptions": 1.1135,
+      "targets": 1.8865,
+      "receiving_yards": 8.1526,
+      "receiving_tds": 0.046,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
     },
@@ -76469,9 +76425,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6819,
-      "targets": 1.6396,
-      "receiving_yards": 5.6227,
+      "receptions": 0.682,
+      "targets": 1.6397,
+      "receiving_yards": 5.6236,
       "receiving_tds": 0.098,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -76774,9 +76730,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.9818,
+      "receptions": 0.9819,
       "targets": 2.1811,
-      "receiving_yards": 8.9285,
+      "receiving_yards": 8.9293,
       "receiving_tds": 0.0263,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -76887,7 +76843,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0038643": {
@@ -76906,10 +76861,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6411,
-      "targets": 1.628,
-      "receiving_yards": 5.6722,
-      "receiving_tds": 0.013,
+      "receptions": 0.6412,
+      "targets": 1.6281,
+      "receiving_yards": 5.6732,
+      "receiving_tds": 0.0131,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -77428,10 +77383,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.1632,
+      "receptions": 1.1633,
       "targets": 2.2917,
-      "receiving_yards": 8.5082,
-      "receiving_tds": 0.0484,
+      "receiving_yards": 8.509,
+      "receiving_tds": 0.0485,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -77505,9 +77460,9 @@
     "team": "NE",
     "games_used": 5,
     "projected_stats": {
-      "completions": 10.8638,
-      "attempts": 21.6421,
-      "passing_yards": 105.7415,
+      "completions": 10.8637,
+      "attempts": 21.642,
+      "passing_yards": 105.7404,
       "passing_tds": 0.3682,
       "passing_interceptions": 0.3885,
       "passing_2pt_conversions": 0.0365,
@@ -78301,9 +78256,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.4927,
-      "targets": 1.6396,
-      "receiving_yards": 7.4857,
+      "receptions": 0.4928,
+      "targets": 1.6397,
+      "receiving_yards": 7.4865,
       "receiving_tds": 0.0179,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -78716,7 +78671,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0037815": {
@@ -78779,9 +78733,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.1799,
-      "targets": 1.3688,
-      "receiving_yards": 2.7806,
+      "receptions": 0.18,
+      "targets": 1.3689,
+      "receiving_yards": 2.7819,
       "receiving_tds": 0.0194,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -79213,9 +79167,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -79734,9 +79688,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -79954,8 +79908,8 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.5546,
-      "targets": 1.6396,
-      "receiving_yards": 4.7712,
+      "targets": 1.6397,
+      "receiving_yards": 4.7722,
       "receiving_tds": 0.0179,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -80212,9 +80166,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.7119,
-      "targets": 1.9023,
-      "receiving_yards": 6.4243,
+      "receptions": 0.712,
+      "targets": 1.9024,
+      "receiving_yards": 6.4253,
       "receiving_tds": 0.0529,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -80506,14 +80460,14 @@
     "team": "MIN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 16.6952,
+      "completions": 16.6951,
       "attempts": 27.7786,
-      "passing_yards": 184.2739,
+      "passing_yards": 184.2736,
       "passing_tds": 0.9892,
       "passing_interceptions": 0.7365,
       "passing_2pt_conversions": 0.1532,
       "carries": 2.6255,
-      "rushing_yards": 7.2502,
+      "rushing_yards": 7.2501,
       "rushing_tds": -0.009,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -80541,8 +80495,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0034527": {
     "player_name": "Ryan Neal",
@@ -80900,14 +80853,14 @@
     "team": "SEA",
     "games_used": 1,
     "projected_stats": {
-      "completions": 10.3755,
-      "attempts": 22.773,
-      "passing_yards": 98.1204,
+      "completions": 10.3753,
+      "attempts": 22.7729,
+      "passing_yards": 98.1194,
       "passing_tds": 0.336,
       "passing_interceptions": 0.6649,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.356,
-      "rushing_yards": 6.0233,
+      "rushing_yards": 6.0232,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -81066,7 +81019,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037639": {
     "player_name": "William Kwenkeu",
@@ -81584,8 +81538,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039881": {
     "player_name": "Patrick McMorris",
@@ -81904,9 +81857,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.2957,
-      "targets": 3.8933,
-      "receiving_yards": 36.337,
+      "receptions": 3.2956,
+      "targets": 3.8932,
+      "receiving_yards": 36.3358,
       "receiving_tds": 0.2166,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -81950,7 +81903,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.4408,
       "targets": 2.1077,
-      "receiving_yards": 12.2839,
+      "receiving_yards": 12.2846,
       "receiving_tds": 0.0548,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -82808,14 +82761,14 @@
     "team": "DET",
     "games_used": 7,
     "projected_stats": {
-      "completions": 6.817,
-      "attempts": 19.5461,
-      "passing_yards": 77.967,
+      "completions": 6.8168,
+      "attempts": 19.546,
+      "passing_yards": 77.9656,
       "passing_tds": 0.3509,
       "passing_interceptions": 0.2632,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.0119,
-      "rushing_yards": 3.1079,
+      "rushing_yards": 3.1077,
       "rushing_tds": 0.195,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -83060,7 +83013,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0036195": {
     "player_name": "Charlie Heck",
@@ -83327,14 +83281,14 @@
     "team": "PHI",
     "games_used": 8,
     "projected_stats": {
-      "completions": 15.6618,
+      "completions": 15.6617,
       "attempts": 26.6931,
-      "passing_yards": 160.2579,
+      "passing_yards": 160.2574,
       "passing_tds": 0.6809,
       "passing_interceptions": 0.476,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.569,
-      "rushing_yards": 4.7188,
+      "rushing_yards": 4.7186,
       "rushing_tds": -0.009,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -83381,9 +83335,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.5028,
-      "targets": 1.5148,
-      "receiving_yards": 4.829,
+      "receptions": 0.503,
+      "targets": 1.5149,
+      "receiving_yards": 4.8302,
       "receiving_tds": 0.1831,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -83536,7 +83490,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039313": {
     "player_name": "Swayze Bozeman",
@@ -83641,9 +83596,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.2107,
-      "targets": 1.8864,
-      "receiving_yards": 18.3187,
+      "receptions": 1.2108,
+      "targets": 1.8865,
+      "receiving_yards": 18.3189,
       "receiving_tds": 0.2406,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -83761,14 +83716,14 @@
     "team": "LA",
     "games_used": 4,
     "projected_stats": {
-      "completions": 8.4567,
+      "completions": 8.4565,
       "attempts": 19.6225,
-      "passing_yards": 91.1803,
-      "passing_tds": 0.458,
-      "passing_interceptions": 0.3437,
+      "passing_yards": 91.1791,
+      "passing_tds": 0.4579,
+      "passing_interceptions": 0.3436,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.8229,
-      "rushing_yards": 2.4445,
+      "rushing_yards": 2.4444,
       "rushing_tds": -0.0321,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -83847,14 +83802,14 @@
     "team": "BUF",
     "games_used": 1,
     "projected_stats": {
-      "completions": 8.657,
-      "attempts": 21.8218,
-      "passing_yards": 90.2857,
+      "completions": 8.6568,
+      "attempts": 21.8217,
+      "passing_yards": 90.2846,
       "passing_tds": 0.3138,
       "passing_interceptions": 0.3954,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.0389,
-      "rushing_yards": 2.7385,
+      "rushing_yards": 2.7384,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -84278,14 +84233,14 @@
     "team": "KC",
     "games_used": 4,
     "projected_stats": {
-      "completions": 10.1947,
-      "attempts": 21.0505,
-      "passing_yards": 85.0686,
+      "completions": 10.1946,
+      "attempts": 21.0504,
+      "passing_yards": 85.0673,
       "passing_tds": 0.3682,
       "passing_interceptions": 0.2865,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.3129,
-      "rushing_yards": 10.2453,
+      "rushing_yards": 10.2452,
       "rushing_tds": -0.0239,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -84487,8 +84442,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038108": {
     "player_name": "Bailey Zappe",
@@ -84496,14 +84450,14 @@
     "team": "CLE",
     "games_used": 1,
     "projected_stats": {
-      "completions": 16.888,
+      "completions": 16.8879,
       "attempts": 28.1631,
-      "passing_yards": 174.3713,
+      "passing_yards": 174.3711,
       "passing_tds": 0.9892,
       "passing_interceptions": 1.1215,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.673,
-      "rushing_yards": 5.1418,
+      "rushing_yards": 5.1417,
       "rushing_tds": 0.0206,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -84574,7 +84528,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038404": {
     "player_name": "Titus Leo",
@@ -84841,9 +84796,9 @@
     "team": "PHI",
     "games_used": 7,
     "projected_stats": {
-      "completions": 10.2472,
+      "completions": 10.2471,
       "attempts": 22.6463,
-      "passing_yards": 118.0009,
+      "passing_yards": 117.9999,
       "passing_tds": 0.3683,
       "passing_interceptions": 0.3848,
       "passing_2pt_conversions": 0.0447,
@@ -84939,10 +84894,10 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8258,
-      "targets": 1.8112,
-      "receiving_yards": 10.1028,
-      "receiving_tds": 0.0459,
+      "receptions": 0.8259,
+      "targets": 1.8113,
+      "receiving_yards": 10.1036,
+      "receiving_tds": 0.046,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
     },
@@ -85007,7 +84962,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039617": {
     "player_name": "Jacob Kibodi",
@@ -85407,14 +85363,14 @@
     "team": "TB",
     "games_used": 4,
     "projected_stats": {
-      "completions": 5.0092,
-      "attempts": 17.0726,
-      "passing_yards": 50.2588,
+      "completions": 5.0089,
+      "attempts": 17.0725,
+      "passing_yards": 50.2572,
       "passing_tds": 0.1438,
-      "passing_interceptions": 0.1805,
+      "passing_interceptions": 0.1804,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.0069,
-      "rushing_yards": 4.2642,
+      "rushing_yards": 4.264,
       "rushing_tds": -0.0321,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -85461,8 +85417,8 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.9112,
-      "targets": 1.6396,
-      "receiving_yards": 5.8992,
+      "targets": 1.6397,
+      "receiving_yards": 5.9001,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -85529,7 +85485,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0032398": {
@@ -86151,14 +86106,14 @@
     "team": "MIA",
     "games_used": 4,
     "projected_stats": {
-      "completions": 4.2911,
-      "attempts": 16.5626,
-      "passing_yards": 41.6339,
+      "completions": 4.2909,
+      "attempts": 16.5625,
+      "passing_yards": 41.6321,
       "passing_tds": 0.0989,
       "passing_interceptions": 0.1764,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.0069,
-      "rushing_yards": 3.7174,
+      "rushing_yards": 3.7173,
       "rushing_tds": -0.0321,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -86186,8 +86141,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0037321": {
     "player_name": "Chase Lucas",
@@ -86761,9 +86715,9 @@
     "team": "NYG",
     "games_used": 8,
     "projected_stats": {
-      "completions": 13.7513,
-      "attempts": 25.6641,
-      "passing_yards": 171.8426,
+      "completions": 13.7511,
+      "attempts": 25.664,
+      "passing_yards": 171.8421,
       "passing_tds": 0.6505,
       "passing_interceptions": 0.4847,
       "passing_2pt_conversions": 0.0968,
@@ -86927,8 +86881,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040069": {
     "player_name": "Teddye Buchanan",
@@ -87058,8 +87011,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040078": {
     "player_name": "Brashard Smith",
@@ -87297,9 +87249,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 4.5389,
-      "targets": 4.6719,
-      "receiving_yards": 47.5835,
+      "receptions": 4.5388,
+      "targets": 4.6718,
+      "receiving_yards": 47.5816,
       "receiving_tds": 0.3493,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -87382,13 +87334,13 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.2569,
-      "rushing_yards": 0.9038,
+      "rushing_yards": 0.9037,
       "rushing_tds": 0.0807,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 4.4504,
-      "targets": 4.725,
-      "receiving_yards": 38.3367,
-      "receiving_tds": 0.159,
+      "receptions": 4.4503,
+      "targets": 4.7249,
+      "receiving_yards": 38.3355,
+      "receiving_tds": 0.1591,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -88072,7 +88024,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0040157": {
@@ -88468,8 +88419,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040173": {
     "player_name": "Tyrion Ingram-Dawkins",
@@ -88883,9 +88833,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.7119,
-      "targets": 1.9023,
-      "receiving_yards": 6.4818,
+      "receptions": 0.712,
+      "targets": 1.9024,
+      "receiving_yards": 6.4828,
       "receiving_tds": 0.044,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -89523,8 +89473,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040379": {
     "player_name": "William Wagner",
@@ -89655,7 +89604,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true
   },
   "00-0040476": {
     "player_name": "Ulysses Bentley IV",
@@ -90093,8 +90042,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040582": {
     "player_name": "Arian Smith",
@@ -90202,7 +90150,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.2693,
       "targets": 3.1765,
-      "receiving_yards": 21.3209,
+      "receiving_yards": 21.3253,
       "receiving_tds": 0.0352,
       "receiving_2pt_conversions": 0.1194,
       "fumbles_lost_total": 0.0158
@@ -90597,9 +90545,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 4.0611,
-      "targets": 4.5569,
-      "receiving_yards": 44.8714,
+      "receptions": 4.061,
+      "targets": 4.5568,
+      "receiving_yards": 44.8697,
       "receiving_tds": 0.3449,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.1264
@@ -90851,14 +90799,14 @@
     "team": "SEA",
     "games_used": 3,
     "projected_stats": {
-      "completions": 5.6734,
-      "attempts": 18.3341,
-      "passing_yards": 59.6889,
-      "passing_tds": 0.3012,
+      "completions": 5.6732,
+      "attempts": 18.334,
+      "passing_yards": 59.6875,
+      "passing_tds": 0.3011,
       "passing_interceptions": 0.2432,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.356,
-      "rushing_yards": 4.3301,
+      "rushing_yards": 4.33,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -90886,8 +90834,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.33
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040676": {
     "player_name": "Cam Ward",
@@ -90895,11 +90842,11 @@
     "team": "TEN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 20.7681,
-      "attempts": 30.3274,
-      "passing_yards": 207.5213,
+      "completions": 20.768,
+      "attempts": 30.3275,
+      "passing_yards": 207.5257,
       "passing_tds": 1.0717,
-      "passing_interceptions": 0.7192,
+      "passing_interceptions": 0.7235,
       "passing_2pt_conversions": 0.1532,
       "carries": 2.899,
       "rushing_yards": 14.0108,
@@ -91415,7 +91362,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0040720": {
@@ -91918,9 +91864,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.5967,
+      "receptions": 2.5966,
       "targets": 3.3446,
-      "receiving_yards": 24.4931,
+      "receiving_yards": 24.4929,
       "receiving_tds": 0.1944,
       "receiving_2pt_conversions": 0.0618,
       "fumbles_lost_total": 0.0158
@@ -92006,9 +91952,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8181,
+      "receptions": 0.8182,
       "targets": 2.2386,
-      "receiving_yards": 10.9459,
+      "receiving_yards": 10.9466,
       "receiving_tds": 0.0927,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -92427,7 +92373,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036237": {
@@ -92577,9 +92522,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6975,
-      "targets": 1.7006,
-      "receiving_yards": 6.8686,
+      "receptions": 0.6976,
+      "targets": 1.7007,
+      "receiving_yards": 6.8697,
       "receiving_tds": 0.1123,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -92602,7 +92547,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037842": {
     "player_name": "Derion Kendrick",
@@ -92732,7 +92678,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0038795": {
@@ -92994,7 +92939,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0040010": {
@@ -93410,7 +93354,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.6764,
       "targets": 2.566,
-      "receiving_yards": 17.9761,
+      "receiving_yards": 17.9719,
       "receiving_tds": 0.0883,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -93846,9 +93790,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8756,
+      "receptions": 0.8757,
       "targets": 2.0174,
-      "receiving_yards": 9.2205,
+      "receiving_yards": 9.2213,
       "receiving_tds": 0.0086,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -94056,14 +94000,14 @@
     "team": "NYG",
     "games_used": 8,
     "projected_stats": {
-      "completions": 16.1481,
+      "completions": 16.148,
       "attempts": 26.6931,
-      "passing_yards": 173.1886,
+      "passing_yards": 173.1882,
       "passing_tds": 1.0717,
       "passing_interceptions": 0.4326,
       "passing_2pt_conversions": 0.0968,
       "carries": 4.1452,
-      "rushing_yards": 27.7751,
+      "rushing_yards": 27.7753,
       "rushing_tds": 0.3383,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -94144,9 +94088,9 @@
     "team": "CLE",
     "games_used": 8,
     "projected_stats": {
-      "completions": 14.1464,
-      "attempts": 25.7683,
-      "passing_yards": 131.7262,
+      "completions": 14.1463,
+      "attempts": 25.7682,
+      "passing_yards": 131.7253,
       "passing_tds": 0.8112,
       "passing_interceptions": 0.4022,
       "passing_2pt_conversions": 0.0447,
@@ -94179,8 +94123,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040710": {
     "player_name": "Deone Walker",
@@ -94401,8 +94344,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
-    "injury_status": "OUT"
+    "injury_status": "IR"
   },
   "00-0040748": {
     "player_name": "Omarr Norman-Lott",
@@ -94585,14 +94527,14 @@
     "team": "CIN",
     "games_used": 1,
     "projected_stats": {
-      "completions": 5.6734,
-      "attempts": 18.3341,
-      "passing_yards": 59.6889,
-      "passing_tds": 0.3012,
+      "completions": 5.6732,
+      "attempts": 18.334,
+      "passing_yards": 59.6875,
+      "passing_tds": 0.3011,
       "passing_interceptions": 0.2432,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.0389,
-      "rushing_yards": 2.7385,
+      "rushing_yards": 2.7384,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -94751,7 +94693,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036839": {
@@ -95229,7 +95170,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039871": {
     "player_name": "Troy Fautanu",
@@ -96022,14 +95964,14 @@
     "team": "MIN",
     "games_used": 8,
     "projected_stats": {
-      "completions": 7.8808,
-      "attempts": 20.18,
-      "passing_yards": 73.6901,
+      "completions": 7.8806,
+      "attempts": 20.1799,
+      "passing_yards": 73.6886,
       "passing_tds": 0.1946,
       "passing_interceptions": 0.3501,
       "passing_2pt_conversions": 0.0447,
       "carries": 2.0306,
-      "rushing_yards": 0.9716,
+      "rushing_yards": 0.9714,
       "rushing_tds": -0.0134,
       "rushing_2pt_conversions": 0.0218,
       "receptions": -0.0038,
@@ -96057,8 +95999,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040500": {
     "player_name": "Joe Huber",
@@ -96462,9 +96403,9 @@
     "projected_stats": {
       "completions": 23.2951,
       "attempts": 31.9601,
-      "passing_yards": 232.371,
+      "passing_yards": 232.3712,
       "passing_tds": 1.4408,
-      "passing_interceptions": 0.7279,
+      "passing_interceptions": 0.7278,
       "passing_2pt_conversions": 0.0447,
       "carries": 3.2768,
       "rushing_yards": 18.4614,
@@ -96560,7 +96501,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.7338,
       "targets": 3.672,
-      "receiving_yards": 35.837,
+      "receiving_yards": 35.8404,
       "receiving_tds": 0.2077,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -96602,9 +96543,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.7241,
-      "targets": 1.7006,
-      "receiving_yards": 5.9307,
+      "receptions": 0.7242,
+      "targets": 1.7007,
+      "receiving_yards": 5.9318,
       "receiving_tds": 0.0327,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -96775,9 +96716,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.1399,
-      "targets": 1.8997,
-      "receiving_yards": 14.1952,
+      "receptions": 1.14,
+      "targets": 1.8998,
+      "receiving_yards": 14.1958,
       "receiving_tds": 0.0238,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -96906,9 +96847,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.15,
-      "targets": 1.628,
-      "receiving_yards": 1.6328,
+      "receptions": 0.1502,
+      "targets": 1.6281,
+      "receiving_yards": 1.6342,
       "receiving_tds": 0.0086,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -97063,8 +97004,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039459": {
     "player_name": "Theo Benedet",
@@ -97328,7 +97268,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0040277": {
@@ -97917,9 +97856,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 3.7058,
+      "receptions": 3.7056,
       "targets": 3.459,
-      "receiving_yards": 27.1497,
+      "receiving_yards": 27.1491,
       "receiving_tds": 0.1562,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -97960,9 +97899,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -98201,7 +98140,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040295": {
     "player_name": "Trevian Thomas",
@@ -98438,7 +98378,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.8401,
       "targets": 3.1765,
-      "receiving_yards": 23.8605,
+      "receiving_yards": 23.8602,
       "receiving_tds": 0.3095,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -99031,8 +98971,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040527": {
     "player_name": "Sebastian Castro",
@@ -99425,7 +99364,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038841": {
     "player_name": "Nick Whiteside",
@@ -99750,9 +99690,9 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.6019,
-      "targets": 1.3958,
-      "receiving_yards": 11.412,
-      "receiving_tds": 0.0397,
+      "targets": 1.3959,
+      "receiving_yards": 11.4125,
+      "receiving_tds": 0.0398,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
     },
@@ -99783,14 +99723,14 @@
     "team": "JAX",
     "games_used": 5,
     "projected_stats": {
-      "completions": 12.0796,
-      "attempts": 22.4581,
-      "passing_yards": 136.3123,
+      "completions": 12.0795,
+      "attempts": 22.458,
+      "passing_yards": 136.3115,
       "passing_tds": 0.5763,
       "passing_interceptions": 0.5925,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.3537,
-      "rushing_yards": 6.3408,
+      "rushing_yards": 6.3407,
       "rushing_tds": -0.0321,
       "rushing_2pt_conversions": 0.025,
       "receptions": 0.1438,
@@ -99923,9 +99863,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.671,
-      "targets": 1.4794,
-      "receiving_yards": 5.329,
+      "receptions": 0.6711,
+      "targets": 1.4795,
+      "receiving_yards": 5.3301,
       "receiving_tds": 0.0194,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -99948,7 +99888,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040492": {
     "player_name": "Tyler Batty",
@@ -100096,9 +100037,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.4851,
-      "targets": 1.4573,
-      "receiving_yards": 4.9263,
+      "receptions": 0.4853,
+      "targets": 1.4574,
+      "receiving_yards": 4.9275,
       "receiving_tds": 0.3247,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -100165,7 +100106,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0040206": {
@@ -100174,14 +100114,14 @@
     "team": "IND",
     "games_used": 5,
     "projected_stats": {
-      "completions": 9.5134,
-      "attempts": 20.9077,
-      "passing_yards": 98.6057,
-      "passing_tds": 0.5804,
+      "completions": 9.5132,
+      "attempts": 20.9076,
+      "passing_yards": 98.6046,
+      "passing_tds": 0.5803,
       "passing_interceptions": 0.5272,
       "passing_2pt_conversions": 0.0365,
       "carries": 2.1905,
-      "rushing_yards": 7.0059,
+      "rushing_yards": 7.0057,
       "rushing_tds": 0.2209,
       "rushing_2pt_conversions": 0.025,
       "receptions": -0.0071,
@@ -100525,14 +100465,14 @@
     "team": "SF",
     "games_used": 1,
     "projected_stats": {
-      "completions": 5.6734,
-      "attempts": 18.3341,
-      "passing_yards": 59.6889,
-      "passing_tds": 0.3012,
+      "completions": 5.6732,
+      "attempts": 18.334,
+      "passing_yards": 59.6875,
+      "passing_tds": 0.3011,
       "passing_interceptions": 0.2432,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.356,
-      "rushing_yards": 2.1044,
+      "rushing_yards": 2.1042,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -100622,9 +100562,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.6577,
+      "receptions": 0.6578,
       "targets": 1.6343,
-      "receiving_yards": 6.3996,
+      "receiving_yards": 6.4007,
       "receiving_tds": 0.0194,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -101177,14 +101117,14 @@
     "team": "ARI",
     "games_used": 2,
     "projected_stats": {
-      "completions": 6.0856,
-      "attempts": 18.6511,
-      "passing_yards": 61.2235,
+      "completions": 6.0854,
+      "attempts": 18.651,
+      "passing_yards": 61.2221,
       "passing_tds": 0.3043,
       "passing_interceptions": 0.2464,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.0389,
-      "rushing_yards": 2.7385,
+      "rushing_yards": 2.7384,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -101231,9 +101171,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.4675,
-      "targets": 1.4794,
-      "receiving_yards": 5.3909,
+      "receptions": 0.4676,
+      "targets": 1.4795,
+      "receiving_yards": 5.392,
       "receiving_tds": 0.2362,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -101301,7 +101241,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0040248": {
@@ -102060,8 +101999,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.8845,
-      "targets": 1.9023,
-      "receiving_yards": 12.2246,
+      "targets": 1.9024,
+      "receiving_yards": 12.2252,
       "receiving_tds": 0.1325,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -102128,7 +102067,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040431": {
     "player_name": "Dalen Cambre",
@@ -102265,9 +102205,9 @@
     "team": "CLE",
     "games_used": 8,
     "projected_stats": {
-      "completions": 14.3635,
-      "attempts": 25.9854,
-      "passing_yards": 157.4746,
+      "completions": 14.3634,
+      "attempts": 25.9853,
+      "passing_yards": 157.4697,
       "passing_tds": 0.7417,
       "passing_interceptions": 0.7582,
       "passing_2pt_conversions": 0.0447,
@@ -102344,8 +102284,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036649": {
     "player_name": "Quinton Bohanna",
@@ -102406,9 +102345,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -102450,9 +102389,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.9143,
-      "targets": 1.7006,
-      "receiving_yards": 8.1826,
+      "receptions": 0.9144,
+      "targets": 1.7007,
+      "receiving_yards": 8.1836,
       "receiving_tds": 0.4707,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -103215,7 +103154,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0038891": {
@@ -103529,7 +103467,7 @@
     "projected_stats": {
       "completions": 18.2362,
       "attempts": 27.9252,
-      "passing_yards": 163.1458,
+      "passing_yards": 163.1454,
       "passing_tds": 0.5273,
       "passing_interceptions": 1.0372,
       "passing_2pt_conversions": 0.1181,
@@ -103659,14 +103597,14 @@
     "team": "IND",
     "games_used": 3,
     "projected_stats": {
-      "completions": 18.2799,
+      "completions": 18.2798,
       "attempts": 28.0585,
-      "passing_yards": 188.4078,
+      "passing_yards": 188.4077,
       "passing_tds": 1.0241,
-      "passing_interceptions": 0.7886,
+      "passing_interceptions": 0.7885,
       "passing_2pt_conversions": 0.0369,
-      "carries": 2.2514,
-      "rushing_yards": 2.5292,
+      "carries": 2.2513,
+      "rushing_yards": 2.5291,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -103712,9 +103650,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.4672,
-      "targets": 1.4577,
-      "receiving_yards": 3.6432,
+      "receptions": 0.4673,
+      "targets": 1.4578,
+      "receiving_yards": 3.6442,
       "receiving_tds": 0.2071,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -103955,7 +103893,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0040352": {
@@ -104346,7 +104283,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037755": {
     "player_name": "Jelani Woods",
@@ -104366,7 +104304,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.8093,
       "targets": 2.0705,
-      "receiving_yards": 7.2738,
+      "receiving_yards": 7.2747,
       "receiving_tds": 0.0175,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -104389,8 +104327,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0037826": {
     "player_name": "Drake Jackson",
@@ -104562,8 +104499,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040027": {
     "player_name": "Brandon Johnson",
@@ -104800,8 +104736,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.1295,
       "targets": 2.1855,
-      "receiving_yards": 10.7024,
-      "receiving_tds": 0.0579,
+      "receiving_yards": 10.703,
+      "receiving_tds": 0.058,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
     },
@@ -105016,9 +104952,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.5661,
+      "receptions": 1.5662,
       "targets": 2.0035,
-      "receiving_yards": 11.0808,
+      "receiving_yards": 11.0814,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -105128,8 +105064,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040372": {
     "player_name": "Bralyn Lux",
@@ -105223,14 +105158,14 @@
     "team": "KC",
     "games_used": 1,
     "projected_stats": {
-      "completions": 10.7306,
-      "attempts": 22.773,
-      "passing_yards": 119.0245,
+      "completions": 10.7304,
+      "attempts": 22.7729,
+      "passing_yards": 119.0237,
       "passing_tds": 0.3455,
       "passing_interceptions": 0.3415,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.356,
-      "rushing_yards": 6.1977,
+      "rushing_yards": 6.1976,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -105389,8 +105324,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039710": {
     "player_name": "Jeshaun Jones",
@@ -106108,7 +106042,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.1295,
       "targets": 2.0035,
-      "receiving_yards": 7.5112,
+      "receiving_yards": 7.512,
       "receiving_tds": 0.0798,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -106410,9 +106344,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.9066,
-      "targets": 1.7563,
-      "receiving_yards": 4.7918,
+      "receptions": 0.9067,
+      "targets": 1.7564,
+      "receiving_yards": 4.7929,
       "receiving_tds": 0.3449,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -106532,14 +106466,14 @@
     "team": "LA",
     "games_used": 1,
     "projected_stats": {
-      "completions": 6.9543,
-      "attempts": 19.2853,
-      "passing_yards": 71.1001,
+      "completions": 6.9542,
+      "attempts": 19.2852,
+      "passing_yards": 71.0988,
       "passing_tds": 0.3138,
       "passing_interceptions": 0.2749,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.356,
-      "rushing_yards": 8.1159,
+      "rushing_yards": 8.1158,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -106673,8 +106607,8 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.5073,
-      "targets": 1.4577,
-      "receiving_yards": 7.9005,
+      "targets": 1.4578,
+      "receiving_yards": 7.9013,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -106697,7 +106631,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039837": {
     "player_name": "Bralen Trice",
@@ -106801,9 +106736,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.8402,
+      "receptions": 0.8403,
       "targets": 2.0705,
-      "receiving_yards": 9.1762,
+      "receiving_yards": 9.177,
       "receiving_tds": 0.0396,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -107310,7 +107245,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0040867": {
@@ -107636,10 +107570,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.2074,
+      "receptions": 1.2075,
       "targets": 2.2607,
-      "receiving_yards": 12.2069,
-      "receiving_tds": 0.1236,
+      "receiving_yards": 12.2075,
+      "receiving_tds": 0.1237,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -108254,7 +108188,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.6897,
       "targets": 2.8447,
-      "receiving_yards": 15.6711,
+      "receiving_yards": 15.6714,
       "receiving_tds": 0.0706,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0689
@@ -108410,7 +108344,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0041040": {
@@ -108587,7 +108520,6 @@
       "fumbles_lost_total": 0.25
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0041045": {
@@ -108631,8 +108563,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041046": {
     "player_name": "Domonique Orange",
@@ -109135,9 +109066,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.5173,
-      "targets": 1.7386,
-      "receiving_yards": 7.0305,
+      "receptions": 0.5174,
+      "targets": 1.7387,
+      "receiving_yards": 7.0314,
       "receiving_tds": 0.0263,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -109469,7 +109400,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0041126": {
@@ -109532,9 +109462,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -109557,7 +109487,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041148": {
     "player_name": "Aaron Hall",
@@ -109818,8 +109749,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041326": {
     "player_name": "CJ Donaldson",
@@ -109862,8 +109792,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.29
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041354": {
     "player_name": "Jacob Thomas",
@@ -110147,7 +110076,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.995,
       "targets": 3.0659,
-      "receiving_yards": 24.617,
+      "receiving_yards": 24.6167,
       "receiving_tds": 0.1635,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -110761,7 +110690,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.8136,
       "targets": 2.1855,
-      "receiving_yards": 17.1176,
+      "receiving_yards": 17.1177,
       "receiving_tds": 0.2726,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -111154,9 +111083,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.2251,
+      "receptions": 1.2252,
       "targets": 2.4023,
-      "receiving_yards": 15.8304,
+      "receiving_yards": 15.8307,
       "receiving_tds": 0.2343,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -111312,7 +111241,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0041512": {
@@ -111553,7 +111481,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.9022,
       "targets": 2.1811,
-      "receiving_yards": 7.8622,
+      "receiving_yards": 7.8631,
       "receiving_tds": 0.0086,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -111929,7 +111857,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "DOUBTFUL"
   },
   "00-0041545": {
@@ -112500,8 +112427,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040886": {
     "player_name": "Nicholas Singleton",
@@ -112739,9 +112665,9 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.911,
-      "targets": 1.9421,
-      "receiving_yards": 6.9287,
+      "receptions": 0.9111,
+      "targets": 1.9422,
+      "receiving_yards": 6.9297,
       "receiving_tds": 0.0086,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -113170,9 +113096,9 @@
     "team": "ATL",
     "games_used": 1,
     "projected_stats": {
-      "completions": 11.7547,
+      "completions": 11.7546,
       "attempts": 23.09,
-      "passing_yards": 108.2157,
+      "passing_yards": 108.2148,
       "passing_tds": 0.3265,
       "passing_interceptions": 0.6395,
       "passing_2pt_conversions": 0.0369,
@@ -113205,8 +113131,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 1.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041370": {
     "player_name": "Wydett Williams Jr.",
@@ -113777,7 +113702,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0041546": {
@@ -113866,7 +113790,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "DOUBTFUL"
   },
   "00-0041556": {
@@ -113974,8 +113897,8 @@
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.0482,
-      "targets": 2.1324,
-      "receiving_yards": 12.0343,
+      "targets": 2.1325,
+      "receiving_yards": 12.0349,
       "receiving_tds": 0.0352,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
@@ -114053,12 +113976,12 @@
     "projected_stats": {
       "completions": 16.8372,
       "attempts": 26.7363,
-      "passing_yards": 176.6383,
+      "passing_yards": 176.6381,
       "passing_tds": 1.1572,
       "passing_interceptions": 0.6142,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.8316,
-      "rushing_yards": 6.6162,
+      "rushing_yards": 6.6161,
       "rushing_tds": 0.2774,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -114411,9 +114334,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.9439,
-      "targets": 1.6396,
-      "receiving_yards": 9.4943,
+      "receptions": 0.944,
+      "targets": 1.6397,
+      "receiving_yards": 9.495,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -114716,10 +114639,10 @@
       "rushing_yards": -0.0076,
       "rushing_tds": 0.0011,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.7339,
+      "receptions": 1.734,
       "targets": 2.6235,
-      "receiving_yards": 18.9495,
-      "receiving_tds": 0.1059,
+      "receiving_yards": 18.9496,
+      "receiving_tds": 0.106,
       "receiving_2pt_conversions": 0.0088,
       "fumbles_lost_total": 0.0158
     },
@@ -115102,11 +115025,11 @@
     "team": "TB",
     "games_used": 5,
     "projected_stats": {
-      "completions": 13.3036,
+      "completions": 13.3035,
       "attempts": 23.4372,
-      "passing_yards": 124.656,
+      "passing_yards": 124.6551,
       "passing_tds": 0.6171,
-      "passing_interceptions": 0.7476,
+      "passing_interceptions": 0.7475,
       "passing_2pt_conversions": 0.0365,
       "carries": 3.496,
       "rushing_yards": 22.5177,
@@ -115596,8 +115519,8 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 2.1177,
       "targets": 2.6961,
-      "receiving_yards": 20.0265,
-      "receiving_tds": 0.1565,
+      "receiving_yards": 20.0266,
+      "receiving_tds": 0.1566,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
     },
@@ -115681,9 +115604,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -115813,8 +115736,8 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 0.9112,
-      "targets": 1.7597,
-      "receiving_yards": 11.4666,
+      "targets": 1.7598,
+      "receiving_yards": 11.4671,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.1356
@@ -115881,8 +115804,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040923": {
     "player_name": "Maximus Pulley",
@@ -116112,7 +116034,7 @@
     "projected_stats": {
       "completions": 16.7643,
       "attempts": 28.7972,
-      "passing_yards": 201.864,
+      "passing_yards": 201.8641,
       "passing_tds": 0.7894,
       "passing_interceptions": 0.9756,
       "passing_2pt_conversions": 0.0369,
@@ -116145,8 +116067,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041159": {
     "player_name": "Rodney McGraw",
@@ -116539,8 +116460,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040537": {
     "player_name": "Elliott Davison",
@@ -116863,9 +116783,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -117027,10 +116947,10 @@
     "games_used": 3,
     "projected_stats": {
       "completions": 14.9792,
-      "attempts": 26.1561,
-      "passing_yards": 160.4807,
+      "attempts": 26.156,
+      "passing_yards": 160.4803,
       "passing_tds": 0.7894,
-      "passing_interceptions": 0.6047,
+      "passing_interceptions": 0.6046,
       "passing_2pt_conversions": 0.0369,
       "carries": 3.2025,
       "rushing_yards": 14.7267,
@@ -117080,9 +117000,9 @@
       "rushing_yards": -0.1101,
       "rushing_tds": -0.0002,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.4498,
-      "targets": 1.4573,
-      "receiving_yards": 7.9127,
+      "receptions": 0.4499,
+      "targets": 1.4574,
+      "receiving_yards": 7.9137,
       "receiving_tds": 0.0194,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -117541,8 +117461,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039461": {
     "player_name": "Jamree Kromah",
@@ -117585,8 +117504,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040219": {
     "player_name": "Hayden Conner",
@@ -117736,9 +117654,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.0858,
-      "targets": 1.8834,
-      "receiving_yards": 13.2023,
+      "receptions": 1.0859,
+      "targets": 1.8835,
+      "receiving_yards": 13.2026,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -117850,8 +117768,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
-    "injury_status": "OUT"
+    "injury_status": "IR"
   },
   "00-0039832": {
     "player_name": "Jarrett Kingston",
@@ -118035,9 +117952,9 @@
     "team": "BAL",
     "games_used": 2,
     "projected_stats": {
-      "completions": 13.1371,
+      "completions": 13.137,
       "attempts": 24.5168,
-      "passing_yards": 120.4608,
+      "passing_yards": 120.46,
       "passing_tds": 0.409,
       "passing_interceptions": 0.8456,
       "passing_2pt_conversions": 0.0369,
@@ -118157,8 +118074,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041084": {
     "player_name": "Tanner Koziol",
@@ -118177,8 +118093,8 @@
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.1477,
-      "targets": 1.7597,
-      "receiving_yards": 10.0438,
+      "targets": 1.7598,
+      "receiving_yards": 10.0444,
       "receiving_tds": 0.0179,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -118222,7 +118138,7 @@
       "rushing_2pt_conversions": 0.0,
       "receptions": 1.7063,
       "targets": 2.3643,
-      "receiving_yards": 12.6069,
+      "receiving_yards": 12.6076,
       "receiving_tds": 0.2318,
       "receiving_2pt_conversions": 0.0093,
       "fumbles_lost_total": 0.009
@@ -118395,9 +118311,9 @@
       "rushing_yards": -0.0802,
       "rushing_tds": 0.0006,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 0.2744,
+      "receptions": 0.2745,
       "targets": 1.2758,
-      "receiving_yards": 3.0682,
+      "receiving_yards": 3.0693,
       "receiving_tds": 0.0143,
       "receiving_2pt_conversions": 0.0054,
       "fumbles_lost_total": 0.0155
@@ -118645,14 +118561,14 @@
     "team": "LAC",
     "games_used": 1,
     "projected_stats": {
-      "completions": 7.636,
+      "completions": 7.6359,
       "attempts": 20.5535,
-      "passing_yards": 79.7338,
+      "passing_yards": 79.7326,
       "passing_tds": 0.8402,
       "passing_interceptions": 0.3415,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.0389,
-      "rushing_yards": 2.7385,
+      "rushing_yards": 2.7384,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -118855,8 +118771,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041176": {
     "player_name": "Jaden Bradley",
@@ -119301,9 +119216,9 @@
     "team": "MIA",
     "games_used": 2,
     "projected_stats": {
-      "completions": 16.479,
+      "completions": 16.4789,
       "attempts": 28.6387,
-      "passing_yards": 180.3924,
+      "passing_yards": 180.3922,
       "passing_tds": 0.6055,
       "passing_interceptions": 0.6934,
       "passing_2pt_conversions": 0.0369,
@@ -119476,9 +119391,9 @@
     "team": "NYJ",
     "games_used": 1,
     "projected_stats": {
-      "completions": 12.8232,
-      "attempts": 24.6754,
-      "passing_yards": 154.4818,
+      "completions": 12.8231,
+      "attempts": 24.6753,
+      "passing_yards": 154.4814,
       "passing_tds": 0.6341,
       "passing_interceptions": 0.8044,
       "passing_2pt_conversions": 0.0369,
@@ -119555,8 +119470,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041368": {
     "player_name": "Harrison Wallace III",
@@ -119696,14 +119610,14 @@
     "team": "ARI",
     "games_used": 1,
     "projected_stats": {
-      "completions": 12.8295,
+      "completions": 12.8294,
       "attempts": 24.0412,
-      "passing_yards": 138.4669,
+      "passing_yards": 138.4663,
       "passing_tds": 0.3519,
       "passing_interceptions": 1.0485,
       "passing_2pt_conversions": 0.0369,
       "carries": 2.356,
-      "rushing_yards": 4.8692,
+      "rushing_yards": 4.8691,
       "rushing_tds": 0.0174,
       "rushing_2pt_conversions": 0.0194,
       "receptions": 0.0035,
@@ -119732,7 +119646,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036271": {
@@ -119996,7 +119909,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040146": {
     "player_name": "Wyatt Milum",
@@ -120582,7 +120496,8 @@
       "fg_missed_total": 0.5,
       "pat_made": 2.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034173": {
     "player_name": "Eddy Pineiro",
