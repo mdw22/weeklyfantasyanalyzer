@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:16:50Z",
+  "updatedAt": "2026-12-01T11:54:48Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -190,7 +190,7 @@
       "status": "final",
       "fraction_remaining": 0.0,
       "stats": {
-        "passing_yards": 322.0,
+        "passing_yards": 323.0,
         "passing_tds": 1.0,
         "passing_interceptions": 2.0,
         "rushing_yards": 20.0
@@ -286,14 +286,6 @@
     }
   },
   "teams": {
-    "TB": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "CAR": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
     "LA": {
       "status": "final",
       "fraction_remaining": 0.0
@@ -411,6 +403,14 @@
       "fraction_remaining": 0.0
     },
     "LV": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "TB": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "CAR": {
       "status": "final",
       "fraction_remaining": 0.0
     }
