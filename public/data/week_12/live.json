@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:23:50Z",
+  "updatedAt": "2026-12-01T03:31:16Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -152,7 +152,14 @@
       "stats": {}
     },
     "00-0040129": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q3 2:52",
+      "fraction_remaining": 0.2978,
+      "stats": {
+        "receiving_yards": 59.0,
+        "receiving_tds": 1.0,
+        "receptions": 5.0
+      }
     },
     "00-0037228": {
       "status": "final",
@@ -181,7 +188,15 @@
       }
     },
     "00-0034855": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q3 2:52",
+      "fraction_remaining": 0.2978,
+      "stats": {
+        "passing_yards": 137.0,
+        "passing_tds": 1.0,
+        "passing_interceptions": 1.0,
+        "rushing_yards": 20.0
+      }
     },
     "00-0038996": {
       "status": "final",
@@ -193,7 +208,13 @@
       }
     },
     "00-0039150": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q3 2:52",
+      "fraction_remaining": 0.2978,
+      "stats": {
+        "passing_yards": 285.0,
+        "passing_tds": 2.0
+      }
     },
     "00-0041040": {
       "status": "final",
@@ -268,11 +289,53 @@
     }
   },
   "teams": {
-    "CLE": {
+    "TB": {
+      "status": "in_progress",
+      "clock": "Q3 2:52",
+      "fraction_remaining": 0.2978
+    },
+    "CAR": {
+      "status": "in_progress",
+      "clock": "Q3 2:52",
+      "fraction_remaining": 0.2978
+    },
+    "LA": {
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "LV": {
+    "GB": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "DET": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "CHI": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "DAL": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "PHI": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "BUF": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "KC": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "PIT": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "DEN": {
       "status": "final",
       "fraction_remaining": 0.0
     },
@@ -348,62 +411,22 @@
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "LA": {
+    "CLE": {
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "GB": {
+    "LV": {
       "status": "final",
       "fraction_remaining": 0.0
-    },
-    "DET": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "CHI": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "DAL": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "PHI": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "BUF": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "KC": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "PIT": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "DEN": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "TB": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
-    },
-    "CAR": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
     }
   },
   "injuries": {
     "00-0034844": "QUESTIONABLE",
-    "00-0035676": "IR",
     "00-0039338": "OUT",
+    "00-0037840": "QUESTIONABLE",
     "00-0036912": "QUESTIONABLE",
     "00-0036410": "OUT",
-    "00-0040126": "DOUBTFUL",
+    "00-0040126": "OUT",
     "00-0040715": "QUESTIONABLE",
     "00-0031408": "ACTIVE",
     "00-0036442": "QUESTIONABLE",
@@ -412,13 +435,15 @@
     "00-0039918": "QUESTIONABLE",
     "00-0034351": "QUESTIONABLE",
     "00-0038933": "ACTIVE",
+    "00-0040743": "QUESTIONABLE",
+    "00-0035719": "QUESTIONABLE",
     "00-0041037": "OUT",
     "00-0038935": "QUESTIONABLE",
-    "00-0039880": "QUESTIONABLE",
-    "00-0039391": "QUESTIONABLE",
-    "00-0041040": "QUESTIONABLE",
-    "00-0038797": "OUT",
-    "00-0033537": "QUESTIONABLE",
+    "00-0039880": "OUT",
+    "00-0039391": "DOUBTFUL",
+    "00-0041040": "DOUBTFUL",
+    "00-0038619": "ACTIVE",
+    "00-0033537": "OUT",
     "00-0033885": "ACTIVE",
     "00-0033555": "QUESTIONABLE"
   },
