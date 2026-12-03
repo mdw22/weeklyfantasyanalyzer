@@ -258,7 +258,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0027962": {
     "player_name": "Cameron Jordan",
@@ -9239,7 +9240,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0034115": {
     "player_name": "Jeff Wilson",
@@ -18814,8 +18816,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036159": {
     "player_name": "Joshua Uche",
@@ -22405,7 +22406,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036442": {
     "player_name": "Joe Burrow",
@@ -25300,7 +25302,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0036926": {
     "player_name": "Payton Turner",
@@ -31921,7 +31923,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037746": {
     "player_name": "Brian Robinson",
@@ -32271,7 +32274,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true
   },
   "00-0037808": {
     "player_name": "DeAngelo Malone",
@@ -40645,7 +40648,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039343": {
     "player_name": "Kamari Lassiter",
@@ -46023,7 +46026,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0034514": {
     "player_name": "Levi Wallace",
@@ -48074,7 +48077,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0036683": {
     "player_name": "Devon Key",
@@ -69633,7 +69637,7 @@
       "fumbles_lost_total": 0.25
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0035795": {
     "player_name": "James Pierre",
@@ -77460,7 +77464,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037509": {
     "player_name": "Sincere McCormick",
@@ -77636,7 +77641,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true
   },
   "00-0039532": {
     "player_name": "Julius Wood",
@@ -79550,7 +79555,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0038519": {
     "player_name": "Nikko Remigio",
@@ -94452,7 +94458,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0040756": {
     "player_name": "Shemar Stewart",
@@ -95060,7 +95067,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039419": {
     "player_name": "Michael Jurgens",
@@ -97599,7 +97607,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0040723": {
     "player_name": "Jack Kiser",
@@ -106406,7 +106414,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0037317": {
     "player_name": "Nick Muse",
@@ -111987,7 +111996,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0041547": {
     "player_name": "KC Concepcion",
@@ -117380,7 +117390,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040908": {
     "player_name": "Keyshawn James-Newby",
@@ -118478,7 +118489,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037984": {
     "player_name": "Pepe Williams",
