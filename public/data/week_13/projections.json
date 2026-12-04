@@ -1532,11 +1532,11 @@
     "team": "NYJ",
     "games_used": 8,
     "projected_stats": {
-      "completions": 17.16,
+      "completions": 17.1641,
       "attempts": 27.1137,
-      "passing_yards": 199.2727,
+      "passing_yards": 199.2074,
       "passing_tds": 1.2904,
-      "passing_interceptions": 0.5335,
+      "passing_interceptions": 0.5294,
       "passing_2pt_conversions": 0.0827,
       "carries": 2.4992,
       "rushing_yards": 3.7926,
@@ -9240,7 +9240,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0034115": {
@@ -37839,8 +37838,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039000": {
     "player_name": "Deonte Banks",
@@ -46026,7 +46024,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true
   },
   "00-0034514": {
     "player_name": "Levi Wallace",
@@ -48077,7 +48075,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0036683": {
@@ -51273,8 +51270,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039068": {
     "player_name": "Yaya Diaby",
@@ -77517,9 +77513,9 @@
     "team": "NE",
     "games_used": 6,
     "projected_stats": {
-      "completions": 11.7435,
+      "completions": 11.7396,
       "attempts": 21.7472,
-      "passing_yards": 118.3339,
+      "passing_yards": 118.449,
       "passing_tds": 0.5505,
       "passing_interceptions": 0.4785,
       "passing_2pt_conversions": 0.0262,
@@ -79555,7 +79551,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0038519": {
@@ -92485,8 +92480,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036844": {
     "player_name": "Garret Wallow",
@@ -94458,7 +94452,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0040756": {
@@ -101197,11 +101190,11 @@
     "team": "ARI",
     "games_used": 3,
     "projected_stats": {
-      "completions": 7.855,
+      "completions": 7.8312,
       "attempts": 19.6866,
-      "passing_yards": 83.0671,
+      "passing_yards": 82.859,
       "passing_tds": 0.5206,
-      "passing_interceptions": 0.4272,
+      "passing_interceptions": 0.4301,
       "passing_2pt_conversions": 0.0285,
       "carries": 2.2549,
       "rushing_yards": 5.3997,
@@ -106414,7 +106407,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "OUT"
   },
   "00-0037317": {
@@ -111996,7 +111988,6 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true,
     "injury_status": "QUESTIONABLE"
   },
   "00-0041547": {
@@ -118401,8 +118392,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0035039": {
     "player_name": "Stephen Carlson",
@@ -120939,6 +120929,7 @@
       "pat_made": 3.38
     },
     "model_version": "v3",
+    "active": true,
     "on_bye": true
   },
   "00-0029621": {
@@ -121113,8 +121104,7 @@
       "fg_missed_total": 0.75,
       "pat_made": 2.75
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0033702": {
     "player_name": "Younghoe Koo",
