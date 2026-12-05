@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T21:20:33Z",
+  "syncedAt": "2026-12-05T21:06:00Z",
   "myTeam": {
     "espnTeamId": 12,
     "roster": [
@@ -199,15 +199,15 @@
       "owned": true,
       "espnTeamId": 1
     },
-    "00-0040584": {
-      "owned": true,
-      "espnTeamId": 1
-    },
     "00-0038951": {
       "owned": true,
       "espnTeamId": 1
     },
     "00-0038428": {
+      "owned": true,
+      "espnTeamId": 1
+    },
+    "00-0038618": {
       "owned": true,
       "espnTeamId": 1
     },
@@ -523,14 +523,6 @@
       "owned": true,
       "espnTeamId": 6
     },
-    "00-0038567": {
-      "owned": true,
-      "espnTeamId": 6
-    },
-    "DEF_IND": {
-      "owned": true,
-      "espnTeamId": 6
-    },
     "00-0039923": {
       "owned": true,
       "espnTeamId": 6
@@ -540,6 +532,14 @@
       "espnTeamId": 6
     },
     "00-0041503": {
+      "owned": true,
+      "espnTeamId": 6
+    },
+    "00-0032104": {
+      "owned": true,
+      "espnTeamId": 6
+    },
+    "00-0031492": {
       "owned": true,
       "espnTeamId": 6
     },
@@ -575,10 +575,6 @@
       "owned": true,
       "espnTeamId": 7
     },
-    "00-0040743": {
-      "owned": true,
-      "espnTeamId": 7
-    },
     "00-0038977": {
       "owned": true,
       "espnTeamId": 7
@@ -604,6 +600,10 @@
       "espnTeamId": 7
     },
     "DEF_LV": {
+      "owned": true,
+      "espnTeamId": 7
+    },
+    "00-0035250": {
       "owned": true,
       "espnTeamId": 7
     },
@@ -1059,7 +1059,7 @@
       "owned": true,
       "espnTeamId": 14
     },
-    "DEF_NYG": {
+    "DEF_ARI": {
       "owned": true,
       "espnTeamId": 14
     }
