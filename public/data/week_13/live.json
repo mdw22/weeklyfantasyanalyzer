@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:10:26Z",
+  "updatedAt": "2026-12-06T22:15:30Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -34,8 +34,8 @@
     },
     "00-0037261": {
       "status": "in_progress",
-      "clock": "Q2 14:09",
-      "fraction_remaining": 0.7358,
+      "clock": "Q2 13:19",
+      "fraction_remaining": 0.7219,
       "stats": {
         "receiving_yards": 61.0,
         "receiving_tds": 1.0,
@@ -100,8 +100,8 @@
     },
     "00-0040867": {
       "status": "in_progress",
-      "clock": "Q2 6:09",
-      "fraction_remaining": 0.6025,
+      "clock": "Q2 5:49",
+      "fraction_remaining": 0.5969,
       "stats": {
         "receiving_yards": 3.0,
         "receptions": 1.0
@@ -109,11 +109,13 @@
     },
     "DEF_PHI": {
       "status": "in_progress",
-      "clock": "Q2 6:09",
-      "fraction_remaining": 0.6025,
+      "clock": "Q2 5:49",
+      "fraction_remaining": 0.5969,
       "stats": {
+        "def_interceptions": 1.0,
         "def_fumble_recoveries": 1.0,
         "def_sacks": 2.0,
+        "def_touchdowns": 1.0,
         "def_points_allowed_bonus": 1,
         "def_yards_allowed_bonus": 3
       }
@@ -123,8 +125,8 @@
     },
     "00-0037816": {
       "status": "in_progress",
-      "clock": "Q2 14:09",
-      "fraction_remaining": 0.7358,
+      "clock": "Q2 13:19",
+      "fraction_remaining": 0.7219,
       "stats": {
         "receiving_yards": 29.0,
         "receptions": 1.0
@@ -207,9 +209,13 @@
     },
     "00-0033090": {
       "status": "in_progress",
-      "clock": "Q2 14:09",
-      "fraction_remaining": 0.7358,
-      "stats": {}
+      "clock": "Q2 13:19",
+      "fraction_remaining": 0.7219,
+      "stats": {
+        "receiving_yards": 25.0,
+        "receiving_tds": 1.0,
+        "receptions": 1.0
+      }
     },
     "DEF_TB": {
       "status": "final",
@@ -247,43 +253,43 @@
   "teams": {
     "DEN": {
       "status": "in_progress",
-      "clock": "Q2 6:42",
-      "fraction_remaining": 0.6117
+      "clock": "Q2 3:57",
+      "fraction_remaining": 0.5658
     },
     "MIA": {
       "status": "in_progress",
-      "clock": "Q2 6:42",
-      "fraction_remaining": 0.6117
+      "clock": "Q2 3:57",
+      "fraction_remaining": 0.5658
     },
     "ARI": {
       "status": "in_progress",
-      "clock": "Q2 6:09",
-      "fraction_remaining": 0.6025
+      "clock": "Q2 5:49",
+      "fraction_remaining": 0.5969
     },
     "PHI": {
       "status": "in_progress",
-      "clock": "Q2 6:09",
-      "fraction_remaining": 0.6025
+      "clock": "Q2 5:49",
+      "fraction_remaining": 0.5969
     },
     "MIN": {
       "status": "in_progress",
-      "clock": "Q2 12:12",
-      "fraction_remaining": 0.7033
+      "clock": "Q2 12:05",
+      "fraction_remaining": 0.7014
     },
     "CAR": {
       "status": "in_progress",
-      "clock": "Q2 12:12",
-      "fraction_remaining": 0.7033
+      "clock": "Q2 12:05",
+      "fraction_remaining": 0.7014
     },
     "NE": {
       "status": "in_progress",
-      "clock": "Q2 14:09",
-      "fraction_remaining": 0.7358
+      "clock": "Q2 13:19",
+      "fraction_remaining": 0.7219
     },
     "BUF": {
       "status": "in_progress",
-      "clock": "Q2 14:09",
-      "fraction_remaining": 0.7358
+      "clock": "Q2 13:19",
+      "fraction_remaining": 0.7219
     },
     "ATL": {
       "status": "final",
