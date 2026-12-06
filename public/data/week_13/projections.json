@@ -32267,7 +32267,8 @@
       "fumbles_lost_total": 0.12
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0037804": {
     "player_name": "Zachary Carter",
@@ -33230,7 +33231,8 @@
       "fumbles_lost_total": 0.12
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0038042": {
     "player_name": "Jake Camarda",
@@ -38194,7 +38196,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0039032": {
     "player_name": "Tyjae Spears",
@@ -38589,7 +38592,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0039064": {
     "player_name": "Zay Flowers",
@@ -44904,7 +44908,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0032424": {
     "player_name": "DJ Reader",
@@ -65535,7 +65540,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0038792": {
     "player_name": "Demontrey Jacobs",
@@ -78813,7 +78819,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0037815": {
     "player_name": "Cameron Thomas",
@@ -90731,8 +90738,7 @@
       "fumbles_lost_total": 0.25
     },
     "model_version": "v3",
-    "active": true,
-    "injury_status": "QUESTIONABLE"
+    "active": true
   },
   "00-0040666": {
     "player_name": "Omarion Hampton",
@@ -92104,7 +92110,7 @@
     },
     "model_version": "v3",
     "active": true,
-    "injury_status": "QUESTIONABLE"
+    "injury_status": "OUT"
   },
   "00-0040739": {
     "player_name": "Elijah Arroyo",
@@ -99723,7 +99729,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0040016": {
     "player_name": "Warren Brinson",
@@ -107839,7 +107846,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0040889": {
     "player_name": "Hezekiah Masses",
@@ -111493,7 +111501,8 @@
       "fumbles_lost_total": 0.29
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0041518": {
     "player_name": "Bryce Boettcher",
