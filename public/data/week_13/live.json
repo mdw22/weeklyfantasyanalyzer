@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:19:41Z",
+  "updatedAt": "2026-12-06T21:24:45Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -93,8 +93,8 @@
     },
     "00-0040867": {
       "status": "in_progress",
-      "clock": "Q1 7:21",
-      "fraction_remaining": 0.8725,
+      "clock": "Q1 5:53",
+      "fraction_remaining": 0.8481,
       "stats": {
         "receiving_yards": 3.0,
         "receptions": 1.0
@@ -102,8 +102,8 @@
     },
     "DEF_PHI": {
       "status": "in_progress",
-      "clock": "Q1 7:21",
-      "fraction_remaining": 0.8725,
+      "clock": "Q1 5:53",
+      "fraction_remaining": 0.8481,
       "stats": {
         "def_points_allowed_bonus": 3,
         "def_yards_allowed_bonus": 5
@@ -227,6 +227,26 @@
     }
   },
   "teams": {
+    "DEN": {
+      "status": "in_progress",
+      "clock": "Q1 4:12",
+      "fraction_remaining": 0.82
+    },
+    "MIA": {
+      "status": "in_progress",
+      "clock": "Q1 4:12",
+      "fraction_remaining": 0.82
+    },
+    "ARI": {
+      "status": "in_progress",
+      "clock": "Q1 5:53",
+      "fraction_remaining": 0.8481
+    },
+    "PHI": {
+      "status": "in_progress",
+      "clock": "Q1 5:53",
+      "fraction_remaining": 0.8481
+    },
     "ATL": {
       "status": "final",
       "fraction_remaining": 0.0
@@ -244,48 +264,26 @@
       "fraction_remaining": 0.0
     },
     "CLE": {
-      "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "CIN": {
-      "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333
-    },
-    "NO": {
       "status": "final",
       "fraction_remaining": 0.0
-    },
-    "GB": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "DEN": {
-      "status": "in_progress",
-      "clock": "Q1 8:10",
-      "fraction_remaining": 0.8861
-    },
-    "MIA": {
-      "status": "in_progress",
-      "clock": "Q1 8:10",
-      "fraction_remaining": 0.8861
-    },
-    "ARI": {
-      "status": "in_progress",
-      "clock": "Q1 7:21",
-      "fraction_remaining": 0.8725
-    },
-    "PHI": {
-      "status": "in_progress",
-      "clock": "Q1 7:21",
-      "fraction_remaining": 0.8725
     },
     "TEN": {
       "status": "final",
       "fraction_remaining": 0.0
     },
     "WAS": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "NO": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "GB": {
       "status": "final",
       "fraction_remaining": 0.0
     },
