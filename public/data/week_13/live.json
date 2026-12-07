@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:27:21Z",
+  "updatedAt": "2026-12-07T00:32:25Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -33,9 +33,8 @@
       }
     },
     "00-0037261": {
-      "status": "in_progress",
-      "clock": "Q4 1:56",
-      "fraction_remaining": 0.0322,
+      "status": "final",
+      "fraction_remaining": 0.0,
       "stats": {
         "receiving_yards": 90.0,
         "receiving_tds": 1.0,
@@ -122,9 +121,8 @@
       "status": "not_started"
     },
     "00-0037816": {
-      "status": "in_progress",
-      "clock": "Q4 1:56",
-      "fraction_remaining": 0.0322,
+      "status": "final",
+      "fraction_remaining": 0.0,
       "stats": {
         "receiving_yards": 29.0,
         "receptions": 1.0
@@ -206,9 +204,8 @@
       }
     },
     "00-0033090": {
-      "status": "in_progress",
-      "clock": "Q4 1:56",
-      "fraction_remaining": 0.0322,
+      "status": "final",
+      "fraction_remaining": 0.0,
       "stats": {
         "receiving_yards": 33.0,
         "receiving_tds": 1.0,
@@ -251,23 +248,21 @@
   "teams": {
     "MIN": {
       "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333
+      "clock": "End Q4",
+      "fraction_remaining": 0.0
     },
     "CAR": {
       "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333
+      "clock": "End Q4",
+      "fraction_remaining": 0.0
     },
     "NE": {
-      "status": "in_progress",
-      "clock": "Q4 1:56",
-      "fraction_remaining": 0.0322
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "BUF": {
-      "status": "in_progress",
-      "clock": "Q4 1:56",
-      "fraction_remaining": 0.0322
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "ATL": {
       "status": "final",
