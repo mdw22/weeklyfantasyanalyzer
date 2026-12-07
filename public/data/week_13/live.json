@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:48:13Z",
+  "updatedAt": "2026-12-07T01:53:17Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -88,8 +88,8 @@
     },
     "00-0032726": {
       "status": "in_progress",
-      "clock": "Q1 5:08",
-      "fraction_remaining": 0.8356,
+      "clock": "Q1 1:33",
+      "fraction_remaining": 0.7758,
       "stats": {}
     },
     "00-0040590": {
@@ -246,21 +246,21 @@
     },
     "00-0034383": {
       "status": "in_progress",
-      "clock": "Q1 5:08",
-      "fraction_remaining": 0.8356,
+      "clock": "Q1 1:33",
+      "fraction_remaining": 0.7758,
       "stats": {}
     }
   },
   "teams": {
     "PIT": {
       "status": "in_progress",
-      "clock": "Q1 5:08",
-      "fraction_remaining": 0.8356
+      "clock": "Q1 1:33",
+      "fraction_remaining": 0.7758
     },
     "HOU": {
       "status": "in_progress",
-      "clock": "Q1 5:08",
-      "fraction_remaining": 0.8356
+      "clock": "Q1 1:33",
+      "fraction_remaining": 0.7758
     },
     "ATL": {
       "status": "final",
