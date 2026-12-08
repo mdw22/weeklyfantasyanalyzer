@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:10:44Z",
+  "updatedAt": "2026-12-08T02:46:10Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -124,7 +124,12 @@
       }
     },
     "00-0034869": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q2 0:18",
+      "fraction_remaining": 0.505,
+      "stats": {
+        "passing_yards": 101.0
+      }
     },
     "00-0037816": {
       "status": "final",
@@ -135,7 +140,13 @@
       }
     },
     "00-0038543": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q2 0:18",
+      "fraction_remaining": 0.505,
+      "stats": {
+        "receiving_yards": 8.0,
+        "receptions": 1.0
+      }
     },
     "00-0038134": {
       "status": "final",
@@ -257,11 +268,21 @@
     }
   },
   "teams": {
-    "PIT": {
+    "SEA": {
+      "status": "in_progress",
+      "clock": "Q2 0:18",
+      "fraction_remaining": 0.505
+    },
+    "DAL": {
+      "status": "in_progress",
+      "clock": "Q2 0:18",
+      "fraction_remaining": 0.505
+    },
+    "LA": {
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "HOU": {
+    "KC": {
       "status": "final",
       "fraction_remaining": 0.0
     },
@@ -353,26 +374,19 @@
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "LA": {
+    "PIT": {
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "KC": {
+    "HOU": {
       "status": "final",
       "fraction_remaining": 0.0
-    },
-    "SEA": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
-    },
-    "DAL": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
     }
   },
   "injuries": {
     "00-0039139": "QUESTIONABLE",
     "00-0039338": "OUT",
+    "00-0037840": "QUESTIONABLE",
     "00-0039337": "ACTIVE",
     "00-0036912": "ACTIVE",
     "00-0036410": "OUT",
@@ -386,23 +400,24 @@
     "00-0038124": "ACTIVE",
     "00-0035700": "ACTIVE",
     "00-0036355": "ACTIVE",
-    "00-0039811": "OUT",
     "00-0039918": "QUESTIONABLE",
-    "00-0036139": "OUT",
+    "00-0036139": "QUESTIONABLE",
     "00-0037664": "IR",
     "00-0040667": "ACTIVE",
-    "00-0038994": "ACTIVE",
+    "00-0040730": "ACTIVE",
     "00-0026498": "QUESTIONABLE",
+    "00-0037816": "ACTIVE",
+    "00-0039855": "ACTIVE",
     "00-0038977": "ACTIVE",
     "00-0041037": "ACTIVE",
-    "00-0033303": "OUT",
     "00-0040074": "IR",
     "00-0040727": "ACTIVE",
     "00-0036894": "ACTIVE",
     "00-0041044": "ACTIVE",
     "00-0041511": "OUT",
+    "00-0040198": "QUESTIONABLE",
+    "00-0038621": "QUESTIONABLE",
     "00-0041125": "OUT",
-    "00-0039901": "OUT",
     "00-0033885": "ACTIVE"
   },
   "espnProjections": {}
