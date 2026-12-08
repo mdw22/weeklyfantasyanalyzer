@@ -1,4 +1,291 @@
 {
-  "updatedAt": "2026-12-08T23:53:57Z",
-  "players": {}
+  "updatedAt": "2026-12-08T23:54:23Z",
+  "players": {
+    "00-0036322": {
+      "status": "not_started"
+    },
+    "00-0032764": {
+      "status": "not_started"
+    },
+    "00-0031381": {
+      "status": "not_started"
+    },
+    "00-0036875": {
+      "status": "not_started"
+    },
+    "00-0040663": {
+      "status": "not_started"
+    },
+    "00-0035719": {
+      "status": "not_started"
+    },
+    "00-0033303": {
+      "status": "not_started"
+    },
+    "DEF_PIT": {
+      "status": "not_started"
+    },
+    "00-0040727": {
+      "status": "not_started"
+    },
+    "00-0039901": {
+      "status": "not_started"
+    },
+    "00-0033040": {
+      "status": "not_started"
+    },
+    "00-0033537": {
+      "status": "not_started"
+    },
+    "00-0033110": {
+      "status": "not_started"
+    },
+    "00-0040676": {
+      "status": "not_started"
+    },
+    "00-0038951": {
+      "status": "not_started"
+    },
+    "00-0038428": {
+      "status": "not_started"
+    },
+    "00-0038618": {
+      "status": "not_started"
+    },
+    "00-0039075": {
+      "status": "not_started"
+    },
+    "00-0037840": {
+      "status": "not_started"
+    },
+    "00-0039064": {
+      "status": "not_started"
+    },
+    "00-0040715": {
+      "status": "not_started"
+    },
+    "00-0035261": {
+      "status": "not_started"
+    },
+    "00-0037261": {
+      "status": "not_started"
+    },
+    "00-0033873": {
+      "status": "not_started"
+    },
+    "00-0040236": {
+      "status": "not_started"
+    },
+    "00-0030279": {
+      "status": "not_started"
+    },
+    "00-0039065": {
+      "status": "not_started"
+    },
+    "00-0041052": {
+      "status": "not_started"
+    },
+    "00-0032726": {
+      "status": "not_started"
+    },
+    "00-0040590": {
+      "status": "not_started"
+    },
+    "00-0040867": {
+      "status": "not_started"
+    },
+    "DEF_PHI": {
+      "status": "not_started"
+    },
+    "00-0034869": {
+      "status": "not_started"
+    },
+    "00-0037816": {
+      "status": "not_started"
+    }
+  },
+  "teams": {
+    "NE": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "MIN": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "CIN": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "KC": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "CLE": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "ATL": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "DET": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "TEN": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "MIA": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "CHI": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "NYJ": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "DEN": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "PHI": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "IND": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "WAS": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "HOU": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "CAR": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "NO": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "BAL": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "TB": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "LV": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "LAC": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "SF": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "LA": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "SEA": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "NYG": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "GB": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "BUF": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "JAX": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "PIT": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    }
+  },
+  "injuries": {
+    "00-0039139": "QUESTIONABLE",
+    "00-0036358": "QUESTIONABLE",
+    "00-0039338": "QUESTIONABLE",
+    "00-0036997": "QUESTIONABLE",
+    "00-0037840": "QUESTIONABLE",
+    "00-0036410": "QUESTIONABLE",
+    "00-0040126": "OUT",
+    "00-0034796": "IR",
+    "00-0040715": "QUESTIONABLE",
+    "00-0040719": "QUESTIONABLE",
+    "00-0039910": "QUESTIONABLE",
+    "00-0039851": "OUT",
+    "00-0041512": "OUT",
+    "00-0038606": "QUESTIONABLE",
+    "00-0039918": "QUESTIONABLE",
+    "00-0036139": "QUESTIONABLE",
+    "00-0037664": "IR",
+    "00-0038994": "QUESTIONABLE",
+    "00-0034351": "QUESTIONABLE",
+    "00-0026498": "QUESTIONABLE",
+    "00-0038041": "OUT",
+    "00-0040743": "OUT",
+    "00-0035719": "QUESTIONABLE",
+    "00-0040074": "IR",
+    "00-0038935": "QUESTIONABLE",
+    "00-0041511": "QUESTIONABLE",
+    "00-0038608": "QUESTIONABLE",
+    "00-0039391": "DOUBTFUL",
+    "00-0040198": "QUESTIONABLE",
+    "00-0037741": "QUESTIONABLE",
+    "00-0038621": "QUESTIONABLE",
+    "00-0041040": "OUT",
+    "00-0041125": "QUESTIONABLE",
+    "00-0037801": "OUT"
+  },
+  "espnProjections": {
+    "00-0039139": 29.9,
+    "00-0036358": 0.0,
+    "00-0039338": 15.7,
+    "00-0036997": 0.0,
+    "00-0037840": 12.2,
+    "00-0036410": 13.3,
+    "00-0040715": 8.5,
+    "00-0040719": 13.4,
+    "00-0039910": 17.8,
+    "00-0038606": 14.4,
+    "00-0039918": 18.8,
+    "00-0036139": 7.1,
+    "00-0038994": 9.7,
+    "00-0034351": 7.7,
+    "00-0026498": 12.7,
+    "00-0035719": 12.2,
+    "00-0038935": 7.1,
+    "00-0041511": 8.0,
+    "00-0038608": 4.5,
+    "00-0039391": 0.0,
+    "00-0040198": 13.8,
+    "00-0037741": 6.9,
+    "00-0038621": 8.3,
+    "00-0041125": 0.0
+  }
 }
