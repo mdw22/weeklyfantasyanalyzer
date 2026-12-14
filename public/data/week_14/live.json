@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:27:18Z",
+  "updatedAt": "2026-12-14T04:32:22Z",
   "players": {
     "00-0036322": {
       "status": "final",
@@ -165,8 +165,8 @@
     },
     "00-0037261": {
       "status": "in_progress",
-      "clock": "Q4 3:23",
-      "fraction_remaining": 0.0564,
+      "clock": "Q4 1:50",
+      "fraction_remaining": 0.0306,
       "stats": {
         "rushing_yards": -5.0,
         "receiving_yards": 68.0,
@@ -277,13 +277,13 @@
   "teams": {
     "GB": {
       "status": "in_progress",
-      "clock": "Q4 3:23",
-      "fraction_remaining": 0.0564
+      "clock": "Q4 1:50",
+      "fraction_remaining": 0.0306
     },
     "BUF": {
       "status": "in_progress",
-      "clock": "Q4 3:23",
-      "fraction_remaining": 0.0564
+      "clock": "Q4 1:50",
+      "fraction_remaining": 0.0306
     },
     "CIN": {
       "status": "final",
