@@ -869,7 +869,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0029892": {
     "player_name": "Kyle Juszczyk",
@@ -1129,7 +1130,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0030092": {
     "player_name": "Sam Martin",
@@ -1477,7 +1479,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0030564": {
     "player_name": "DeAndre Hopkins",
@@ -1781,7 +1784,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0031270": {
     "player_name": "Shelby Harris",
@@ -3040,7 +3044,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0031785": {
     "player_name": "Troy Hill",
@@ -3433,7 +3438,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0032104": {
     "player_name": "Ameer Abdullah",
@@ -4475,7 +4480,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032667": {
     "player_name": "Roy Robertson-Harris",
@@ -5300,8 +5306,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0033051": {
     "player_name": "David Onyemata",
@@ -5561,7 +5566,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.25
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033084": {
     "player_name": "Kendall Fuller",
@@ -5691,7 +5697,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033106": {
     "player_name": "Jared Goff",
@@ -5866,7 +5873,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033131": {
     "player_name": "Maliek Collins",
@@ -6392,7 +6400,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0033297": {
     "player_name": "D.J. Jones",
@@ -7004,7 +7012,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0033555": {
     "player_name": "Mack Hollins",
@@ -7917,7 +7926,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033878": {
     "player_name": "Adoree' Jackson",
@@ -8264,7 +8274,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033894": {
     "player_name": "Marcus Williams",
@@ -8655,7 +8666,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033926": {
     "player_name": "Shaquill Griffin",
@@ -8871,7 +8883,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033941": {
     "player_name": "Rayshawn Jenkins",
@@ -8914,8 +8927,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0033943": {
     "player_name": "Josh Reynolds",
@@ -9566,7 +9578,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034208": {
     "player_name": "Mike Boone",
@@ -9783,8 +9796,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0034270": {
     "player_name": "Tyler Conklin",
@@ -10308,7 +10320,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034356": {
     "player_name": "Donte Jackson",
@@ -10872,7 +10885,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034383": {
     "player_name": "Dalton Schultz",
@@ -12049,7 +12063,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034773": {
     "player_name": "Vita Vea",
@@ -12750,7 +12765,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034827": {
     "player_name": "DJ Moore",
@@ -13537,7 +13553,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034968": {
     "player_name": "Darnell Savage",
@@ -14406,7 +14423,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035150": {
     "player_name": "Kris Boyd",
@@ -14798,7 +14816,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035228": {
     "player_name": "Kyler Murray",
@@ -15498,7 +15517,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035276": {
     "player_name": "Blake Cashman",
@@ -15629,8 +15649,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0035280": {
     "player_name": "Jake Bailey",
@@ -15717,7 +15736,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0035292": {
     "player_name": "David Long Jr.",
@@ -17027,7 +17047,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035667": {
     "player_name": "Greg Gaines",
@@ -17728,7 +17749,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035708": {
     "player_name": "Oshane Ximines",
@@ -17814,8 +17836,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0035713": {
     "player_name": "Brian Burns",
@@ -17946,7 +17967,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035719": {
     "player_name": "Deebo Samuel Sr.",
@@ -18164,7 +18186,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035889": {
     "player_name": "Tommy Townsend",
@@ -18383,8 +18406,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036040": {
     "player_name": "Juwan Johnson",
@@ -19910,7 +19932,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036280": {
     "player_name": "Malik Harrison",
@@ -20917,8 +20940,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036347": {
     "player_name": "Blake Brandel",
@@ -21180,7 +21202,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036361": {
     "player_name": "Trevon Diggs",
@@ -21837,7 +21860,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036413": {
     "player_name": "Darrell Taylor",
@@ -22753,7 +22777,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036552": {
     "player_name": "Azeez Ojulari",
@@ -22927,7 +22952,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036563": {
     "player_name": "Deommodore Lenoir",
@@ -23014,7 +23040,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036587": {
     "player_name": "Ar'Darius Washington",
@@ -23494,7 +23521,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036628": {
     "player_name": "John Bates",
@@ -24150,8 +24178,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036825": {
     "player_name": "Feleipe Franks",
@@ -24734,13 +24761,13 @@
       "passing_interceptions": 0.0,
       "passing_2pt_conversions": 0.0,
       "carries": 0.1371,
-      "rushing_yards": 0.4159,
+      "rushing_yards": 0.262,
       "rushing_tds": 0.0858,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.3841,
+      "receptions": 2.2729,
       "targets": 3.0504,
-      "receiving_yards": 24.3341,
-      "receiving_tds": 0.2339,
+      "receiving_yards": 22.8555,
+      "receiving_tds": 0.1655,
       "receiving_2pt_conversions": 0.0028,
       "fumbles_lost_total": 0.0136
     },
@@ -25114,7 +25141,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036915": {
     "player_name": "Jeremiah Owusu-Koramoah",
@@ -25464,7 +25492,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036934": {
     "player_name": "Jaelan Phillips",
@@ -26260,14 +26289,14 @@
     "team": "JAX",
     "games_used": 8,
     "projected_stats": {
-      "completions": 18.8881,
+      "completions": 18.5461,
       "attempts": 28.0951,
-      "passing_yards": 231.9645,
-      "passing_tds": 1.7194,
-      "passing_interceptions": 0.8377,
+      "passing_yards": 230.7534,
+      "passing_tds": 1.6635,
+      "passing_interceptions": 0.8342,
       "passing_2pt_conversions": 0.0152,
       "carries": 3.287,
-      "rushing_yards": 12.0066,
+      "rushing_yards": 12.1951,
       "rushing_tds": 0.1777,
       "rushing_2pt_conversions": 0.0192,
       "receptions": -0.0063,
@@ -26779,7 +26808,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036996": {
     "player_name": "Greg Newsome II",
@@ -26866,7 +26896,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036998": {
     "player_name": "Jevon Holland",
@@ -26997,7 +27028,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037034": {
     "player_name": "Dee Alford",
@@ -27172,7 +27204,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037081": {
     "player_name": "Braxton Jones",
@@ -28621,7 +28654,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037248": {
     "player_name": "James Cook",
@@ -28752,7 +28786,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037251": {
     "player_name": "Alex Wright",
@@ -29146,7 +29181,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037263": {
     "player_name": "Tyler Allgeier",
@@ -29189,7 +29225,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037267": {
     "player_name": "Jerome Ford",
@@ -29319,7 +29356,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037276": {
     "player_name": "Ty Chandler",
@@ -30277,7 +30315,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037491": {
     "player_name": "J.J. Russell",
@@ -30758,7 +30797,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037578": {
     "player_name": "Juanyeh Thomas",
@@ -30932,7 +30972,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037602": {
     "player_name": "Sam Okuayinonu",
@@ -31804,7 +31845,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037745": {
     "player_name": "Velus Jones Jr.",
@@ -32153,7 +32195,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037804": {
     "player_name": "Zachary Carter",
@@ -32196,7 +32239,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037808": {
     "player_name": "DeAngelo Malone",
@@ -32766,7 +32810,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037840": {
     "player_name": "Kyren Williams",
@@ -33114,7 +33159,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038042": {
     "player_name": "Jake Camarda",
@@ -34427,7 +34473,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038412": {
     "player_name": "Moro Ojomo",
@@ -35039,7 +35086,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038554": {
     "player_name": "Ji'Ayir Brown",
@@ -35170,7 +35218,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038557": {
     "player_name": "Dorian Williams",
@@ -35232,10 +35281,10 @@
       "rushing_yards": -0.02,
       "rushing_tds": 0.0046,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.9225,
+      "receptions": 1.867,
       "targets": 2.888,
-      "receiving_yards": 23.3555,
-      "receiving_tds": 0.2724,
+      "receiving_yards": 22.8341,
+      "receiving_tds": 0.2254,
       "receiving_2pt_conversions": 0.0028,
       "fumbles_lost_total": 0.0136
     },
@@ -35301,7 +35350,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0038563": {
     "player_name": "Tre Tucker",
@@ -36045,7 +36095,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038610": {
     "player_name": "Bryce Baringer",
@@ -36394,7 +36445,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0038645": {
     "player_name": "Spencer Anderson",
@@ -36524,7 +36576,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038678": {
     "player_name": "Jordan Mims",
@@ -36741,7 +36794,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038742": {
     "player_name": "Tyrus Wheat",
@@ -36828,7 +36882,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038794": {
     "player_name": "Jaleel McLaughlin",
@@ -36871,7 +36926,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038797": {
     "player_name": "Emanuel Wilson",
@@ -37573,7 +37629,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038985": {
     "player_name": "Keondre Coburn",
@@ -37878,7 +37935,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039013": {
     "player_name": "Nolan Smith",
@@ -38229,7 +38287,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039047": {
     "player_name": "Derick Hall",
@@ -38447,7 +38506,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039064": {
     "player_name": "Zay Flowers",
@@ -39191,7 +39251,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039140": {
     "player_name": "Kelee Ringo",
@@ -39234,7 +39295,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039141": {
     "player_name": "Brian Branch",
@@ -39935,7 +39997,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039169": {
     "player_name": "Devon Witherspoon",
@@ -40503,7 +40566,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039342": {
     "player_name": "Xavier Legette",
@@ -40721,7 +40785,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039352": {
     "player_name": "Marist Liufau",
@@ -40764,7 +40829,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039353": {
     "player_name": "Jarrian Jones",
@@ -41071,7 +41137,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039370": {
     "player_name": "JD Bertrand",
@@ -41158,7 +41225,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039373": {
     "player_name": "Audric Estime",
@@ -42514,7 +42582,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039816": {
     "player_name": "Anthony Gould",
@@ -42865,7 +42934,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039849": {
     "player_name": "Marvin Harrison Jr.",
@@ -43172,7 +43242,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039867": {
     "player_name": "Javon Bullard",
@@ -43959,7 +44030,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0039924": {
     "player_name": "Dallas Turner",
@@ -44651,7 +44723,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032128": {
     "player_name": "Chris Conley",
@@ -44737,7 +44810,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032424": {
     "player_name": "DJ Reader",
@@ -44954,7 +45028,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033376": {
     "player_name": "Patrick Ricard",
@@ -45779,7 +45854,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034473": {
     "player_name": "Dennis Gardeck",
@@ -45909,7 +45985,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034514": {
     "player_name": "Levi Wallace",
@@ -46298,7 +46375,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035003": {
     "player_name": "Jackson Barton",
@@ -46646,7 +46724,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035266": {
     "player_name": "Mike Jordan",
@@ -46950,7 +47029,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035649": {
     "player_name": "Nate Davis",
@@ -47210,8 +47290,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0036235": {
     "player_name": "Shaquille Quarterman",
@@ -47297,7 +47376,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036249": {
     "player_name": "Julian Okwara",
@@ -47688,7 +47768,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036551": {
     "player_name": "Aaron Banks",
@@ -47731,7 +47812,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036618": {
     "player_name": "Sam Cosmi",
@@ -48345,7 +48427,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036878": {
     "player_name": "Janarius Robinson",
@@ -48605,7 +48688,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037005": {
     "player_name": "Tommy Tremble",
@@ -48955,7 +49039,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0037156": {
     "player_name": "Irvin Charles",
@@ -49698,8 +49783,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0037633": {
     "player_name": "Jacob Hummel",
@@ -50355,7 +50439,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038582": {
     "player_name": "Clayton Tune",
@@ -50937,10 +51022,10 @@
       "rushing_yards": -0.02,
       "rushing_tds": 0.0046,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 2.9354,
+      "receptions": 2.6319,
       "targets": 3.2128,
-      "receiving_yards": 33.5823,
-      "receiving_tds": 0.1143,
+      "receiving_yards": 30.095,
+      "receiving_tds": 0.11,
       "receiving_2pt_conversions": 0.0028,
       "fumbles_lost_total": 0.0136
     },
@@ -51006,7 +51091,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038995": {
     "player_name": "Bryan Bresee",
@@ -51137,7 +51223,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039068": {
     "player_name": "Yaya Diaby",
@@ -51224,7 +51311,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039111": {
     "player_name": "Tuli Tuipulotu",
@@ -51399,7 +51487,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039351": {
     "player_name": "Dominick Puni",
@@ -51834,7 +51923,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039622": {
     "player_name": "Isaiah Stalbird",
@@ -52315,7 +52405,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039813": {
     "player_name": "Evan Williams",
@@ -52578,7 +52669,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039840": {
     "player_name": "Austin Booker",
@@ -53015,7 +53107,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0031330": {
     "player_name": "Morgan Moses",
@@ -53535,7 +53628,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033439": {
     "player_name": "Pharaoh Brown",
@@ -55318,7 +55412,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036682": {
     "player_name": "Malik Herring",
@@ -55712,7 +55807,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0037242": {
     "player_name": "Kaiir Elam",
@@ -55798,7 +55894,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037260": {
     "player_name": "DJ Davidson",
@@ -56622,8 +56719,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038579": {
     "player_name": "Aidan O'Connell",
@@ -56754,7 +56850,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038616": {
     "player_name": "Christian Braswell",
@@ -56797,7 +56894,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038623": {
     "player_name": "Dante Stills",
@@ -56840,7 +56938,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038635": {
     "player_name": "Andre Jones Jr.",
@@ -57317,7 +57416,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038997": {
     "player_name": "Josh Downs",
@@ -57668,7 +57768,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039423": {
     "player_name": "Jonah Laulu",
@@ -57930,7 +58031,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0039752": {
     "player_name": "Cedric Johnson",
@@ -58149,7 +58251,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.25
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039863": {
     "player_name": "Caedan Wallace",
@@ -58236,7 +58339,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039879": {
     "player_name": "Javon Solomon",
@@ -58675,7 +58779,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.25
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0027557": {
     "player_name": "Morgan Cox",
@@ -59506,15 +59611,15 @@
     "team": "PIT",
     "games_used": 8,
     "projected_stats": {
-      "completions": 8.8993,
+      "completions": 8.7387,
       "attempts": 20.3294,
-      "passing_yards": 109.2398,
-      "passing_tds": 0.5781,
-      "passing_interceptions": 0.4153,
+      "passing_yards": 107.3551,
+      "passing_tds": 0.5537,
+      "passing_interceptions": 0.4258,
       "passing_2pt_conversions": 0.0152,
       "carries": 2.547,
-      "rushing_yards": 4.9111,
-      "rushing_tds": 0.066,
+      "rushing_yards": 4.9042,
+      "rushing_tds": 0.059,
       "rushing_2pt_conversions": 0.0192,
       "receptions": -0.0063,
       "targets": -0.0032,
@@ -60278,7 +60383,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036132": {
     "player_name": "Ben Bredeson",
@@ -60408,7 +60514,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036236": {
     "player_name": "Nick Harris",
@@ -61062,7 +61169,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037461": {
     "player_name": "Tristin McCollum",
@@ -61323,7 +61431,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038095": {
     "player_name": "Cordell Volson",
@@ -61539,7 +61648,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0038574": {
     "player_name": "Isaiah McGuire",
@@ -61626,7 +61736,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038657": {
     "player_name": "Brandon Joseph",
@@ -62631,7 +62742,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039780": {
     "player_name": "Cam Lampkin",
@@ -63242,7 +63354,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033123": {
     "player_name": "Yannick Ngakoue",
@@ -63371,7 +63484,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0033563": {
     "player_name": "Carlos Watkins",
@@ -63631,7 +63745,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034495": {
     "player_name": "Evan Brown",
@@ -64106,7 +64221,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036171": {
     "player_name": "Aaron Brewer",
@@ -64193,7 +64309,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036339": {
     "player_name": "Kevin Dotson",
@@ -65020,7 +65137,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038416": {
     "player_name": "Tyson Bagent",
@@ -65281,7 +65399,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0038792": {
     "player_name": "Demontrey Jacobs",
@@ -65628,7 +65747,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039400": {
     "player_name": "Zion Logue",
@@ -65844,7 +65964,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039795": {
     "player_name": "Nehemiah Pritchett",
@@ -65887,7 +66008,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039896": {
     "player_name": "Zach Frazier",
@@ -67362,8 +67484,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0037428": {
     "player_name": "Alec Anderson",
@@ -67754,7 +67875,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038648": {
     "player_name": "Jalen Graham",
@@ -67971,7 +68093,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038824": {
     "player_name": "Ryan Miller",
@@ -68362,7 +68485,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039407": {
     "player_name": "Dylan Laube",
@@ -68449,7 +68573,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039450": {
     "player_name": "Isaac Ukwu",
@@ -71057,7 +71182,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039842": {
     "player_name": "Michael Jerrell",
@@ -73270,7 +73396,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035229": {
     "player_name": "T.J. Hockenson",
@@ -73834,8 +73961,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038122": {
     "player_name": "Desmond Ridder",
@@ -74050,7 +74176,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038642": {
     "player_name": "D.J. Ivey",
@@ -74137,8 +74264,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038966": {
     "player_name": "Natrone Brooks",
@@ -75092,7 +75218,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0036335": {
     "player_name": "DJ Wonnum",
@@ -75179,7 +75306,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036644": {
     "player_name": "Cameron McGrone",
@@ -76435,8 +76563,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0037207": {
     "player_name": "Mike Caliendo",
@@ -76697,7 +76824,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038643": {
     "player_name": "Brayden Willis",
@@ -77218,7 +77346,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0037306": {
     "player_name": "John FitzPatrick",
@@ -77873,7 +78002,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034678": {
     "player_name": "Alex Cappa",
@@ -78002,7 +78132,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035698": {
     "player_name": "Chuma Edoga",
@@ -78521,7 +78652,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037815": {
     "player_name": "Cameron Thomas",
@@ -78955,7 +79087,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039887": {
     "player_name": "Layden Robinson",
@@ -79299,7 +79432,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037807": {
     "player_name": "Joshua Ezeudu",
@@ -79561,7 +79695,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0038817": {
     "player_name": "Evan Deckers",
@@ -80125,7 +80260,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039899": {
     "player_name": "Patrick Paul",
@@ -80341,7 +80477,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034527": {
     "player_name": "Ryan Neal",
@@ -80427,7 +80564,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034801": {
     "player_name": "Josh Woods",
@@ -80732,7 +80870,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037094": {
     "player_name": "Jonathan Ford",
@@ -84499,7 +84638,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038674": {
     "player_name": "Divaad Wilson",
@@ -85321,7 +85461,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032398": {
     "player_name": "Chris Moore",
@@ -85493,7 +85634,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033945": {
     "player_name": "Samson Ebukam",
@@ -86846,7 +86988,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040078": {
     "player_name": "Brashard Smith",
@@ -87109,7 +87252,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.25
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040127": {
     "player_name": "Kenneth Grant",
@@ -87328,7 +87472,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040136": {
     "player_name": "Princely Umanmielen",
@@ -87415,7 +87560,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0040138": {
     "player_name": "Jaylin Noel",
@@ -87854,7 +88000,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040157": {
     "player_name": "Barrett Carter",
@@ -87985,7 +88132,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040162": {
     "player_name": "Dylan Sampson",
@@ -88776,7 +88924,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040202": {
     "player_name": "Devin Neal",
@@ -89302,7 +89451,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040379": {
     "player_name": "William Wagner",
@@ -89563,7 +89713,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040506": {
     "player_name": "Myles Price",
@@ -89606,7 +89757,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040574": {
     "player_name": "Elijah Ponder",
@@ -89869,7 +90021,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040582": {
     "player_name": "Arian Smith",
@@ -90220,7 +90373,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040648": {
     "player_name": "Tory Horton",
@@ -91363,7 +91517,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040727": {
     "player_name": "Tre Harris",
@@ -91406,7 +91561,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040729": {
     "player_name": "Jack Bech",
@@ -91933,7 +92089,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0040752": {
     "player_name": "Oluwafemi Oladejo",
@@ -92020,7 +92177,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033284": {
     "player_name": "Taylor Moton",
@@ -92238,7 +92396,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036844": {
     "player_name": "Garret Wallow",
@@ -92325,7 +92484,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037340": {
     "player_name": "Zaire Mitchell-Paden",
@@ -92585,7 +92745,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039332": {
     "player_name": "C.J. Ravenell",
@@ -93241,7 +93402,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040201": {
     "player_name": "Marcus Harris",
@@ -93372,7 +93534,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040249": {
     "player_name": "Fadil Diggs",
@@ -93545,7 +93708,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040460": {
     "player_name": "Marlowe Wax",
@@ -94204,7 +94368,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040756": {
     "player_name": "Shemar Stewart",
@@ -94291,7 +94456,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034792": {
     "player_name": "Cornell Armstrong",
@@ -94463,7 +94629,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036421": {
     "player_name": "Terrell Burgess",
@@ -94810,7 +94977,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039419": {
     "player_name": "Michael Jurgens",
@@ -95812,7 +95980,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040500": {
     "player_name": "Joe Huber",
@@ -96249,7 +96418,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040745": {
     "player_name": "Aireontae Ersery",
@@ -96292,7 +96462,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0031610": {
     "player_name": "Darren Waller",
@@ -96335,7 +96506,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033757": {
     "player_name": "Robert Tonyan",
@@ -96551,7 +96723,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037302": {
     "player_name": "Austin Deculus",
@@ -96769,7 +96942,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039422": {
     "player_name": "Nathan Thomas",
@@ -96900,7 +97074,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040071": {
     "player_name": "Mac McWilliams",
@@ -97075,7 +97250,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040277": {
     "player_name": "Jahdae Walker",
@@ -97773,8 +97949,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040045": {
     "player_name": "Alijah Clark",
@@ -97817,7 +97992,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040106": {
     "player_name": "Reuben Lowery",
@@ -98646,8 +98822,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040246": {
     "player_name": "Julian Ashby",
@@ -98866,7 +99041,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040563": {
     "player_name": "Efton Chism III",
@@ -99129,7 +99305,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0038620": {
     "player_name": "Erick Hallett",
@@ -99172,7 +99349,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038841": {
     "player_name": "Nick Whiteside",
@@ -99344,7 +99522,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040016": {
     "player_name": "Warren Brinson",
@@ -99693,7 +99872,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040492": {
     "player_name": "Tyler Batty",
@@ -100738,7 +100918,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032203": {
     "player_name": "Andrus Peat",
@@ -100955,7 +101136,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.25
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040058": {
     "player_name": "Nick Kallerup",
@@ -101520,7 +101702,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040020": {
     "player_name": "Micah Robinson",
@@ -101651,8 +101834,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040108": {
     "player_name": "Chandler Martin",
@@ -101869,7 +102051,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040431": {
     "player_name": "Dalen Cambre",
@@ -102216,7 +102399,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038953": {
     "player_name": "Dylan Drummond",
@@ -102561,7 +102745,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040522": {
     "player_name": "Xavier Restrepo",
@@ -102692,7 +102877,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038521": {
     "player_name": "Reese Taylor",
@@ -102778,7 +102964,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040004": {
     "player_name": "T.J. Maguranyanga",
@@ -102951,7 +103138,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038891": {
     "player_name": "Shedrick Jackson",
@@ -103124,7 +103312,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040193": {
     "player_name": "Miles Frazier",
@@ -103559,7 +103748,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039405": {
     "player_name": "Jawhar Jordan",
@@ -103602,8 +103791,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039676": {
     "player_name": "Chigozie Anusiem",
@@ -103734,8 +103922,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.14
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040397": {
     "player_name": "Jordan Clark",
@@ -104126,7 +104313,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037826": {
     "player_name": "Drake Jackson",
@@ -104992,7 +105180,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036788": {
     "player_name": "Jack Heflin",
@@ -105035,7 +105224,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037098": {
     "player_name": "Samori Toure",
@@ -106343,7 +106533,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039433": {
     "player_name": "Marcus Harris",
@@ -106603,7 +106794,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040139": {
     "player_name": "Justin Walley",
@@ -106822,7 +107014,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040568": {
     "player_name": "Lan Larison",
@@ -106996,7 +107189,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040866": {
     "player_name": "Olaivavega Ioane",
@@ -107039,7 +107233,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040867": {
     "player_name": "Makai Lemon",
@@ -107258,7 +107453,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040877": {
     "player_name": "Dani Dennis-Sutton",
@@ -107433,7 +107629,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0040889": {
     "player_name": "Hezekiah Masses",
@@ -107564,7 +107761,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040898": {
     "player_name": "Ryan Eckley",
@@ -107783,7 +107981,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041026": {
     "player_name": "David Bailey",
@@ -107870,7 +108069,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "injury_status": "IR"
   },
   "00-0041028": {
     "player_name": "Sonny Styles",
@@ -108177,7 +108377,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041042": {
     "player_name": "Malachi Fields",
@@ -108352,7 +108553,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041046": {
     "player_name": "Domonique Orange",
@@ -108747,7 +108949,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041078": {
     "player_name": "Jaden Dugger",
@@ -108834,7 +109037,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041094": {
     "player_name": "Bauer Sharp",
@@ -108965,7 +109169,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041100": {
     "player_name": "Josh Cameron",
@@ -109184,7 +109389,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041126": {
     "player_name": "Tommy Doman Jr.",
@@ -109928,7 +110134,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041398": {
     "player_name": "Riley Nowakowski",
@@ -110147,7 +110354,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041447": {
     "player_name": "Skyler Gill-Howard",
@@ -110630,7 +110838,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041495": {
     "player_name": "Jake Golday",
@@ -110868,10 +111077,10 @@
       "rushing_yards": -0.02,
       "rushing_tds": 0.0046,
       "rushing_2pt_conversions": 0.0,
-      "receptions": 1.3242,
+      "receptions": 1.2772,
       "targets": 2.3581,
-      "receiving_yards": 17.3467,
-      "receiving_tds": 0.204,
+      "receiving_yards": 17.2826,
+      "receiving_tds": 0.2083,
       "receiving_2pt_conversions": 0.0028,
       "fumbles_lost_total": 0.0136
     },
@@ -111509,7 +111718,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041538": {
     "player_name": "Dillon Thieneman",
@@ -111992,8 +112202,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.17
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039817": {
     "player_name": "Jacob Monk",
@@ -112124,7 +112333,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040873": {
     "player_name": "Julian Neal",
@@ -112211,7 +112421,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040886": {
     "player_name": "Nicholas Singleton",
@@ -112298,7 +112509,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040948": {
     "player_name": "J. Michael Sturdivant",
@@ -112913,7 +113125,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 1.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041370": {
     "player_name": "Wydett Williams Jr.",
@@ -112956,7 +113169,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041381": {
     "player_name": "Rodney Shelley",
@@ -113790,7 +114004,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.5
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0037312": {
     "player_name": "Chance Campbell",
@@ -113877,7 +114092,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039469": {
     "player_name": "Te'Cory Couch",
@@ -114401,7 +114617,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040887": {
     "player_name": "Josh Cuevas",
@@ -114664,7 +114881,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041119": {
     "player_name": "Jackson Kuwatch",
@@ -114795,7 +115013,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041251": {
     "player_name": "Jalon Daniels",
@@ -114969,7 +115188,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041358": {
     "player_name": "Bryson Eason",
@@ -115012,7 +115232,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041415": {
     "player_name": "Dean Connors",
@@ -115274,7 +115495,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040215": {
     "player_name": "Gavin Bartholomew",
@@ -115843,7 +116065,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041159": {
     "player_name": "Rodney McGraw",
@@ -116236,7 +116459,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true
   },
   "00-0040537": {
     "player_name": "Elliott Davison",
@@ -116365,7 +116588,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041075": {
     "player_name": "Justin Jefferson",
@@ -116408,7 +116632,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041080": {
     "player_name": "George Gumbs Jr.",
@@ -116495,7 +116720,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041089": {
     "player_name": "Lorenzo Styles Jr.",
@@ -116625,7 +116851,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041440": {
     "player_name": "Kayden McDonald",
@@ -116712,7 +116939,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041562": {
     "player_name": "Fernando Mendoza",
@@ -117190,7 +117418,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039447": {
     "player_name": "Nate Lynn",
@@ -117319,7 +117548,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040283": {
     "player_name": "Jared Harrison-Hunte",
@@ -117362,7 +117592,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041065": {
     "player_name": "Jeremiah Wright",
@@ -117844,7 +118075,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041084": {
     "player_name": "Tanner Koziol",
@@ -118195,8 +118427,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0038930": {
     "player_name": "Carlos Washington",
@@ -118239,8 +118470,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039652": {
     "player_name": "Jabari Small",
@@ -118414,7 +118644,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040934": {
     "player_name": "Jordan Hudson",
@@ -118544,7 +118775,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041176": {
     "player_name": "Jaden Bradley",
@@ -118587,8 +118819,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041376": {
     "player_name": "Gregory Desrosiers",
@@ -118631,7 +118862,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041383": {
     "player_name": "Jacob Spomer",
@@ -118849,7 +119081,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038389": {
     "player_name": "Israel Abanikanda",
@@ -119066,7 +119299,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040967": {
     "player_name": "Jacob De Jesus",
@@ -119152,7 +119386,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041056": {
     "player_name": "Cade Klubnik",
@@ -119239,7 +119474,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041368": {
     "player_name": "Harrison Wallace III",
@@ -119282,7 +119518,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041399": {
     "player_name": "CJ Daniels",
@@ -119413,7 +119650,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036271": {
     "player_name": "Quez Watkins",
@@ -119587,8 +119825,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039446": {
     "player_name": "Bryan Hudson",
@@ -120247,7 +120484,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041105": {
     "player_name": "Logan Taylor",
@@ -120334,7 +120572,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041123": {
     "player_name": "Behren Morton",
@@ -120509,8 +120748,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039843": {
     "player_name": "Qadir Ismail",
@@ -120727,7 +120965,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036559": {
     "player_name": "Shaun Wade",
@@ -120770,8 +121009,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040658": {
     "player_name": "Kaimon Rucker",
@@ -120814,8 +121052,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040902": {
     "player_name": "Brandon Cleveland",
@@ -120858,8 +121095,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0041171": {
     "player_name": "Jayden Loving",
@@ -120987,8 +121223,7 @@
       "fg_missed_total": 0.12,
       "pat_made": 3.12
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0029621": {
     "player_name": "Greg Zuerlein",
@@ -121161,7 +121396,8 @@
       "fg_missed_total": 0.75,
       "pat_made": 2.75
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0033702": {
     "player_name": "Younghoe Koo",
@@ -121401,7 +121637,8 @@
       "fg_missed_total": 0.38,
       "pat_made": 3.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038097": {
     "player_name": "Cade York",
@@ -121682,7 +121919,8 @@
       "fg_missed_total": 0.0,
       "pat_made": 1.25
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035189": {
     "player_name": "Matthew Wright",

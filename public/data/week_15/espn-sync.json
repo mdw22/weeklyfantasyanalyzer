@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T10:31:43Z",
+  "syncedAt": "2026-12-16T06:19:09Z",
   "myTeam": {
     "espnTeamId": 12,
     "roster": [
@@ -135,10 +135,6 @@
       {
         "slot": "BN6",
         "playerId": "00-0036261"
-      },
-      {
-        "slot": "BN7",
-        "playerId": "00-0037197"
       }
     ]
   },
@@ -600,10 +596,6 @@
       "espnTeamId": 7
     },
     "DEF_NYJ": {
-      "owned": true,
-      "espnTeamId": 7
-    },
-    "00-0037197": {
       "owned": true,
       "espnTeamId": 7
     },
