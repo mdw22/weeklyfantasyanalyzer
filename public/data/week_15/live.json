@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:19:33Z",
+  "updatedAt": "2026-12-16T21:30:34Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -46,6 +46,9 @@
     "DEF_NYJ": {
       "status": "not_started"
     },
+    "00-0041368": {
+      "status": "not_started"
+    },
     "00-0039075": {
       "status": "not_started"
     },
@@ -88,13 +91,13 @@
     "00-0040867": {
       "status": "not_started"
     },
-    "DEF_PHI": {
-      "status": "not_started"
-    },
     "00-0037816": {
       "status": "not_started"
     },
     "00-0039364": {
+      "status": "not_started"
+    },
+    "DEF_GB": {
       "status": "not_started"
     }
   },
@@ -231,20 +234,25 @@
   "injuries": {
     "00-0039139": "QUESTIONABLE",
     "00-0036358": "QUESTIONABLE",
-    "00-0036997": "QUESTIONABLE",
+    "00-0037840": "QUESTIONABLE",
     "00-0040784": "QUESTIONABLE",
     "00-0040126": "OUT",
+    "00-0039361": "QUESTIONABLE",
     "00-0039851": "OUT",
     "00-0031408": "QUESTIONABLE",
+    "00-0035261": "QUESTIONABLE",
+    "00-0040663": "QUESTIONABLE",
+    "00-0036970": "QUESTIONABLE",
     "00-0038606": "QUESTIONABLE",
-    "00-0038996": "OUT",
+    "00-0038996": "IR",
     "00-0036971": "QUESTIONABLE",
-    "00-0033921": "QUESTIONABLE",
+    "00-0037256": "QUESTIONABLE",
     "00-0034351": "QUESTIONABLE",
     "00-0033873": "QUESTIONABLE",
     "00-0038041": "QUESTIONABLE",
     "00-0040743": "OUT",
     "00-0035719": "QUESTIONABLE",
+    "00-0035229": "QUESTIONABLE",
     "00-0037545": "QUESTIONABLE",
     "00-0041037": "QUESTIONABLE",
     "00-0041523": "QUESTIONABLE",
@@ -252,7 +260,7 @@
     "00-0040727": "QUESTIONABLE",
     "00-0038608": "QUESTIONABLE",
     "00-0039391": "DOUBTFUL",
-    "00-0040198": "DOUBTFUL",
+    "00-0040198": "QUESTIONABLE",
     "00-0041040": "QUESTIONABLE",
     "00-0041125": "QUESTIONABLE",
     "00-0031610": "QUESTIONABLE",
@@ -265,16 +273,21 @@
   "espnProjections": {
     "00-0039139": 22.2,
     "00-0036358": 20.4,
-    "00-0036997": 15.5,
+    "00-0037840": 14.3,
     "00-0040784": 14.1,
+    "00-0039361": 0.0,
     "00-0031408": 14.4,
+    "00-0035261": 19.9,
+    "00-0040663": 11.7,
+    "00-0036970": 7.9,
     "00-0038606": 14.7,
     "00-0036971": 16.4,
-    "00-0033921": 8.8,
+    "00-0037256": 3.6,
     "00-0034351": 6.9,
     "00-0033873": 18.2,
     "00-0038041": 4.6,
     "00-0035719": 14.3,
+    "00-0035229": 11.7,
     "00-0037545": 6.3,
     "00-0041037": 11.0,
     "00-0041523": 10.9,
