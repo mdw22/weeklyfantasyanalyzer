@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:22:52Z",
+  "updatedAt": "2026-12-18T01:27:56Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -75,8 +75,8 @@
     },
     "00-0030279": {
       "status": "in_progress",
-      "clock": "Q1 11:48",
-      "fraction_remaining": 0.9467,
+      "clock": "Q1 10:54",
+      "fraction_remaining": 0.9317,
       "stats": {}
     },
     "00-0039065": {
@@ -84,8 +84,8 @@
     },
     "00-0041052": {
       "status": "in_progress",
-      "clock": "Q1 11:48",
-      "fraction_remaining": 0.9467,
+      "clock": "Q1 10:54",
+      "fraction_remaining": 0.9317,
       "stats": {}
     },
     "00-0032726": {
@@ -110,13 +110,13 @@
   "teams": {
     "LAC": {
       "status": "in_progress",
-      "clock": "Q1 11:48",
-      "fraction_remaining": 0.9467
+      "clock": "Q1 10:54",
+      "fraction_remaining": 0.9317
     },
     "SF": {
       "status": "in_progress",
-      "clock": "Q1 11:48",
-      "fraction_remaining": 0.9467
+      "clock": "Q1 10:54",
+      "fraction_remaining": 0.9317
     },
     "PHI": {
       "status": "not_started",
