@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:25:06Z",
+  "updatedAt": "2026-12-18T04:30:09Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -74,9 +74,8 @@
       "status": "not_started"
     },
     "00-0030279": {
-      "status": "in_progress",
-      "clock": "Q4 0:37",
-      "fraction_remaining": 0.0103,
+      "status": "final",
+      "fraction_remaining": 0.0,
       "stats": {
         "receiving_yards": 13.0,
         "receptions": 2.0
@@ -86,9 +85,8 @@
       "status": "not_started"
     },
     "00-0041052": {
-      "status": "in_progress",
-      "clock": "Q4 0:37",
-      "fraction_remaining": 0.0103,
+      "status": "final",
+      "fraction_remaining": 0.0,
       "stats": {
         "rushing_yards": 31.0,
         "rushing_tds": 1.0
@@ -115,14 +113,12 @@
   },
   "teams": {
     "LAC": {
-      "status": "in_progress",
-      "clock": "Q4 0:37",
-      "fraction_remaining": 0.0103
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "SF": {
-      "status": "in_progress",
-      "clock": "Q4 0:37",
-      "fraction_remaining": 0.0103
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "PHI": {
       "status": "not_started",
@@ -254,7 +250,6 @@
     "00-0040719": "QUESTIONABLE",
     "00-0039361": "QUESTIONABLE",
     "00-0039851": "OUT",
-    "00-0031408": "OUT",
     "00-0036442": "QUESTIONABLE",
     "00-0036875": "QUESTIONABLE",
     "00-0040663": "QUESTIONABLE",
