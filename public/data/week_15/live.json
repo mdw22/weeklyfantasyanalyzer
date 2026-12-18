@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:28:40Z",
+  "updatedAt": "2026-12-18T02:33:44Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -75,8 +75,8 @@
     },
     "00-0030279": {
       "status": "in_progress",
-      "clock": "Q2 2:47",
-      "fraction_remaining": 0.5464,
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333,
       "stats": {
         "receiving_yards": 5.0,
         "receptions": 1.0
@@ -87,8 +87,8 @@
     },
     "00-0041052": {
       "status": "in_progress",
-      "clock": "Q2 2:47",
-      "fraction_remaining": 0.5464,
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333,
       "stats": {
         "rushing_yards": 12.0,
         "rushing_tds": 1.0
@@ -116,13 +116,13 @@
   "teams": {
     "LAC": {
       "status": "in_progress",
-      "clock": "Q2 2:47",
-      "fraction_remaining": 0.5464
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333
     },
     "SF": {
       "status": "in_progress",
-      "clock": "Q2 2:47",
-      "fraction_remaining": 0.5464
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333
     },
     "PHI": {
       "status": "not_started",
