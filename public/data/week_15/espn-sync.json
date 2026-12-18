@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T18:12:50Z",
+  "syncedAt": "2026-12-18T17:58:28Z",
   "myTeam": {
     "espnTeamId": 12,
     "roster": [
@@ -531,15 +531,15 @@
       "owned": true,
       "espnTeamId": 6
     },
-    "00-0041503": {
-      "owned": true,
-      "espnTeamId": 6
-    },
     "00-0032104": {
       "owned": true,
       "espnTeamId": 6
     },
     "00-0031492": {
+      "owned": true,
+      "espnTeamId": 6
+    },
+    "00-0037005": {
       "owned": true,
       "espnTeamId": 6
     },
