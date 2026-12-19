@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:45:00Z",
+  "updatedAt": "2026-12-19T22:50:04Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -24,8 +24,8 @@
     },
     "00-0039165": {
       "status": "in_progress",
-      "clock": "Q2 6:41",
-      "fraction_remaining": 0.6114,
+      "clock": "Q2 4:45",
+      "fraction_remaining": 0.5792,
       "stats": {
         "rushing_yards": 24.0
       }
@@ -119,13 +119,13 @@
   "teams": {
     "PHI": {
       "status": "in_progress",
-      "clock": "Q2 6:41",
-      "fraction_remaining": 0.6114
+      "clock": "Q2 4:45",
+      "fraction_remaining": 0.5792
     },
     "SEA": {
       "status": "in_progress",
-      "clock": "Q2 6:41",
-      "fraction_remaining": 0.6114
+      "clock": "Q2 4:45",
+      "fraction_remaining": 0.5792
     },
     "BUF": {
       "status": "not_started",
