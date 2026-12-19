@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:14:39Z",
+  "updatedAt": "2026-12-19T22:19:43Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -24,9 +24,11 @@
     },
     "00-0039165": {
       "status": "in_progress",
-      "clock": "Q1 8:50",
-      "fraction_remaining": 0.8972,
-      "stats": {}
+      "clock": "Q1 4:00",
+      "fraction_remaining": 0.8167,
+      "stats": {
+        "rushing_yards": 4.0
+      }
     },
     "00-0038977": {
       "status": "not_started"
@@ -117,13 +119,13 @@
   "teams": {
     "PHI": {
       "status": "in_progress",
-      "clock": "Q1 8:50",
-      "fraction_remaining": 0.8972
+      "clock": "Q1 4:00",
+      "fraction_remaining": 0.8167
     },
     "SEA": {
       "status": "in_progress",
-      "clock": "Q1 8:50",
-      "fraction_remaining": 0.8972
+      "clock": "Q1 4:00",
+      "fraction_remaining": 0.8167
     },
     "BUF": {
       "status": "not_started",
@@ -250,6 +252,7 @@
     "00-0039851": "OUT",
     "00-0039165": "ACTIVE",
     "00-0038128": "QUESTIONABLE",
+    "00-0040074": "QUESTIONABLE",
     "00-0040727": "OUT",
     "00-0038621": "QUESTIONABLE"
   },
@@ -259,6 +262,7 @@
     "00-0033526": 8.7,
     "00-0041037": 10.7,
     "00-0038128": 13.7,
+    "00-0040074": 7.0,
     "00-0040198": 13.6,
     "00-0038621": 7.3,
     "00-0041040": 9.4,
