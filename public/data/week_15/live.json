@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:30:56Z",
+  "updatedAt": "2026-12-19T23:36:00Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -24,10 +24,10 @@
     },
     "00-0039165": {
       "status": "in_progress",
-      "clock": "Q3 12:54",
-      "fraction_remaining": 0.465,
+      "clock": "Q3 9:02",
+      "fraction_remaining": 0.4006,
       "stats": {
-        "rushing_yards": 36.0,
+        "rushing_yards": 40.0,
         "receiving_yards": 7.0,
         "receptions": 1.0
       }
@@ -121,13 +121,13 @@
   "teams": {
     "PHI": {
       "status": "in_progress",
-      "clock": "Q3 12:54",
-      "fraction_remaining": 0.465
+      "clock": "Q3 9:02",
+      "fraction_remaining": 0.4006
     },
     "SEA": {
       "status": "in_progress",
-      "clock": "Q3 12:54",
-      "fraction_remaining": 0.465
+      "clock": "Q3 9:02",
+      "fraction_remaining": 0.4006
     },
     "BUF": {
       "status": "not_started",
@@ -251,6 +251,7 @@
     }
   },
   "injuries": {
+    "00-0034844": "OUT",
     "00-0039851": "OUT",
     "00-0039165": "ACTIVE",
     "00-0038128": "QUESTIONABLE",
