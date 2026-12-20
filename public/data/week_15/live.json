@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:50:19Z",
+  "updatedAt": "2026-12-20T22:55:22Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -266,13 +266,13 @@
     },
     "LV": {
       "status": "in_progress",
-      "clock": "Q2 0:29",
-      "fraction_remaining": 0.5081
+      "clock": "Half",
+      "fraction_remaining": 0.5
     },
     "DEN": {
       "status": "in_progress",
-      "clock": "Q2 0:29",
-      "fraction_remaining": 0.5081
+      "clock": "Half",
+      "fraction_remaining": 0.5
     },
     "LA": {
       "status": "in_progress",
