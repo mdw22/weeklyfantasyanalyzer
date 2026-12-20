@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:32:15Z",
+  "updatedAt": "2026-12-20T01:37:18Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -72,8 +72,8 @@
     },
     "00-0037261": {
       "status": "in_progress",
-      "clock": "Q1 10:00",
-      "fraction_remaining": 0.9167,
+      "clock": "Q1 9:00",
+      "fraction_remaining": 0.9,
       "stats": {}
     },
     "00-0033873": {
@@ -81,8 +81,8 @@
     },
     "00-0040236": {
       "status": "in_progress",
-      "clock": "Q1 10:00",
-      "fraction_remaining": 0.9167,
+      "clock": "Q1 9:00",
+      "fraction_remaining": 0.9,
       "stats": {
         "rushing_yards": 18.0,
         "rushing_tds": 1.0
@@ -127,6 +127,16 @@
     }
   },
   "teams": {
+    "BUF": {
+      "status": "in_progress",
+      "clock": "Q1 9:00",
+      "fraction_remaining": 0.9
+    },
+    "CHI": {
+      "status": "in_progress",
+      "clock": "Q1 9:00",
+      "fraction_remaining": 0.9
+    },
     "PHI": {
       "status": "final",
       "fraction_remaining": 0.0
@@ -134,16 +144,6 @@
     "SEA": {
       "status": "final",
       "fraction_remaining": 0.0
-    },
-    "BUF": {
-      "status": "in_progress",
-      "clock": "Q1 10:00",
-      "fraction_remaining": 0.9167
-    },
-    "CHI": {
-      "status": "in_progress",
-      "clock": "Q1 10:00",
-      "fraction_remaining": 0.9167
     },
     "LAC": {
       "status": "final",
