@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T23:51:31Z",
+  "updatedAt": "2026-12-20T23:56:34Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
     },
     "00-0037247": {
       "status": "in_progress",
-      "clock": "Q4 10:46",
-      "fraction_remaining": 0.1794,
+      "clock": "Q4 5:56",
+      "fraction_remaining": 0.0989,
       "stats": {
         "receiving_yards": 82.0,
         "receptions": 4.0
@@ -93,8 +93,8 @@
     },
     "DEF_NYJ": {
       "status": "in_progress",
-      "clock": "Q4 7:36",
-      "fraction_remaining": 0.1267,
+      "clock": "Q4 5:10",
+      "fraction_remaining": 0.0861,
       "stats": {
         "def_interceptions": 1.0,
         "def_fumble_recoveries": 1.0,
@@ -106,8 +106,8 @@
     },
     "00-0041368": {
       "status": "in_progress",
-      "clock": "Q4 7:36",
-      "fraction_remaining": 0.1267,
+      "clock": "Q4 5:10",
+      "fraction_remaining": 0.0861,
       "stats": {
         "receiving_yards": 84.0,
         "receiving_tds": 1.0,
@@ -116,14 +116,14 @@
     },
     "00-0039075": {
       "status": "in_progress",
-      "clock": "Q4 10:46",
-      "fraction_remaining": 0.1794,
+      "clock": "Q4 5:56",
+      "fraction_remaining": 0.0989,
       "stats": {}
     },
     "00-0037840": {
       "status": "in_progress",
-      "clock": "Q4 10:46",
-      "fraction_remaining": 0.1794,
+      "clock": "Q4 5:56",
+      "fraction_remaining": 0.0989,
       "stats": {
         "rushing_yards": 34.0,
         "receiving_yards": 15.0,
@@ -210,9 +210,10 @@
     },
     "00-0040590": {
       "status": "in_progress",
-      "clock": "Q4 10:46",
-      "fraction_remaining": 0.1794,
+      "clock": "Q4 5:56",
+      "fraction_remaining": 0.0989,
       "stats": {
+        "rushing_yards": 4.0,
         "receiving_yards": 42.0,
         "receptions": 5.0
       }
@@ -258,33 +259,33 @@
   "teams": {
     "ARI": {
       "status": "in_progress",
-      "clock": "Q4 7:36",
-      "fraction_remaining": 0.1267
+      "clock": "Q4 5:10",
+      "fraction_remaining": 0.0861
     },
     "NYJ": {
       "status": "in_progress",
-      "clock": "Q4 7:36",
-      "fraction_remaining": 0.1267
+      "clock": "Q4 5:10",
+      "fraction_remaining": 0.0861
     },
     "LV": {
       "status": "in_progress",
-      "clock": "Q4 11:56",
-      "fraction_remaining": 0.1989
+      "clock": "Q4 10:38",
+      "fraction_remaining": 0.1772
     },
     "DEN": {
       "status": "in_progress",
-      "clock": "Q4 11:56",
-      "fraction_remaining": 0.1989
+      "clock": "Q4 10:38",
+      "fraction_remaining": 0.1772
     },
     "LA": {
       "status": "in_progress",
-      "clock": "Q4 10:46",
-      "fraction_remaining": 0.1794
+      "clock": "Q4 5:56",
+      "fraction_remaining": 0.0989
     },
     "DAL": {
       "status": "in_progress",
-      "clock": "Q4 10:46",
-      "fraction_remaining": 0.1794
+      "clock": "Q4 5:56",
+      "fraction_remaining": 0.0989
     },
     "GB": {
       "status": "final",
@@ -400,6 +401,7 @@
     "00-0035700": "QUESTIONABLE",
     "00-0039811": "OUT",
     "00-0038041": "OUT",
+    "00-0035229": "ACTIVE",
     "00-0033526": "ACTIVE",
     "00-0037746": "ACTIVE",
     "00-0041037": "ACTIVE",
@@ -417,7 +419,6 @@
     "00-0040729": "OUT"
   },
   "espnProjections": {
-    "00-0035229": 11.7,
     "00-0038621": 7.3
   }
 }
