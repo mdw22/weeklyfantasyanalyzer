@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:45:15Z",
+  "updatedAt": "2026-12-20T22:50:19Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -93,9 +93,10 @@
     },
     "DEF_NYJ": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 12:45",
+      "fraction_remaining": 0.4625,
       "stats": {
+        "def_interceptions": 1.0,
         "def_fumble_recoveries": 1.0,
         "def_blocked_kicks": 1.0,
         "def_sacks": 2.0,
@@ -105,8 +106,8 @@
     },
     "00-0041368": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 12:45",
+      "fraction_remaining": 0.4625,
       "stats": {
         "receiving_yards": 2.0,
         "receptions": 1.0
@@ -255,23 +256,23 @@
   "teams": {
     "ARI": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5
+      "clock": "Q3 12:45",
+      "fraction_remaining": 0.4625
     },
     "NYJ": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5
+      "clock": "Q3 12:45",
+      "fraction_remaining": 0.4625
     },
     "LV": {
       "status": "in_progress",
-      "clock": "Q2 1:18",
-      "fraction_remaining": 0.5217
+      "clock": "Q2 0:29",
+      "fraction_remaining": 0.5081
     },
     "DEN": {
       "status": "in_progress",
-      "clock": "Q2 1:18",
-      "fraction_remaining": 0.5217
+      "clock": "Q2 0:29",
+      "fraction_remaining": 0.5081
     },
     "LA": {
       "status": "in_progress",
