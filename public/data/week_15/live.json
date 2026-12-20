@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T22:55:22Z",
+  "updatedAt": "2026-12-20T23:00:26Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
     },
     "00-0037247": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:49",
+      "fraction_remaining": 0.4469,
       "stats": {
         "receiving_yards": 29.0,
         "receptions": 2.0
@@ -93,8 +93,8 @@
     },
     "DEF_NYJ": {
       "status": "in_progress",
-      "clock": "Q3 12:45",
-      "fraction_remaining": 0.4625,
+      "clock": "Q3 11:32",
+      "fraction_remaining": 0.4422,
       "stats": {
         "def_interceptions": 1.0,
         "def_fumble_recoveries": 1.0,
@@ -106,8 +106,8 @@
     },
     "00-0041368": {
       "status": "in_progress",
-      "clock": "Q3 12:45",
-      "fraction_remaining": 0.4625,
+      "clock": "Q3 11:32",
+      "fraction_remaining": 0.4422,
       "stats": {
         "receiving_yards": 2.0,
         "receptions": 1.0
@@ -115,14 +115,14 @@
     },
     "00-0039075": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:49",
+      "fraction_remaining": 0.4469,
       "stats": {}
     },
     "00-0037840": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:49",
+      "fraction_remaining": 0.4469,
       "stats": {
         "rushing_yards": 18.0,
         "receiving_yards": 8.0,
@@ -208,8 +208,8 @@
     },
     "00-0040590": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:49",
+      "fraction_remaining": 0.4469,
       "stats": {
         "receiving_yards": 42.0,
         "receptions": 5.0
@@ -256,13 +256,13 @@
   "teams": {
     "ARI": {
       "status": "in_progress",
-      "clock": "Q3 12:45",
-      "fraction_remaining": 0.4625
+      "clock": "Q3 11:32",
+      "fraction_remaining": 0.4422
     },
     "NYJ": {
       "status": "in_progress",
-      "clock": "Q3 12:45",
-      "fraction_remaining": 0.4625
+      "clock": "Q3 11:32",
+      "fraction_remaining": 0.4422
     },
     "LV": {
       "status": "in_progress",
@@ -276,13 +276,13 @@
     },
     "LA": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5
+      "clock": "Q3 11:49",
+      "fraction_remaining": 0.4469
     },
     "DAL": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5
+      "clock": "Q3 11:49",
+      "fraction_remaining": 0.4469
     },
     "GB": {
       "status": "final",
