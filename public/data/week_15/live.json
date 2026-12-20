@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:10:33Z",
+  "updatedAt": "2026-12-20T23:11:03Z",
   "players": {
     "00-0039139": {
       "status": "not_started"
@@ -93,8 +93,8 @@
     },
     "DEF_NYJ": {
       "status": "in_progress",
-      "clock": "Q3 6:34",
-      "fraction_remaining": 0.3594,
+      "clock": "Q3 6:28",
+      "fraction_remaining": 0.3578,
       "stats": {
         "def_interceptions": 1.0,
         "def_fumble_recoveries": 1.0,
@@ -106,8 +106,8 @@
     },
     "00-0041368": {
       "status": "in_progress",
-      "clock": "Q3 6:34",
-      "fraction_remaining": 0.3594,
+      "clock": "Q3 6:28",
+      "fraction_remaining": 0.3578,
       "stats": {
         "receiving_yards": 2.0,
         "receptions": 1.0
@@ -256,13 +256,13 @@
   "teams": {
     "ARI": {
       "status": "in_progress",
-      "clock": "Q3 6:34",
-      "fraction_remaining": 0.3594
+      "clock": "Q3 6:28",
+      "fraction_remaining": 0.3578
     },
     "NYJ": {
       "status": "in_progress",
-      "clock": "Q3 6:34",
-      "fraction_remaining": 0.3594
+      "clock": "Q3 6:28",
+      "fraction_remaining": 0.3578
     },
     "LV": {
       "status": "in_progress",
