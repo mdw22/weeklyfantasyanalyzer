@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:19:23Z",
+  "updatedAt": "2026-12-21T21:26:29Z",
   "players": {
     "00-0039139": {
       "status": "final",
@@ -275,11 +275,35 @@
     }
   },
   "teams": {
-    "MIN": {
+    "KC": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "NE": {
+      "status": "not_started",
+      "fraction_remaining": 1.0
+    },
+    "LAC": {
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "DET": {
+    "SF": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "PHI": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "SEA": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "BUF": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "CHI": {
       "status": "final",
       "fraction_remaining": 0.0
     },
@@ -371,48 +395,23 @@
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "LAC": {
+    "MIN": {
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "SF": {
+    "DET": {
       "status": "final",
       "fraction_remaining": 0.0
-    },
-    "PHI": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "SEA": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "BUF": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "CHI": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "KC": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
-    },
-    "NE": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
     }
   },
   "injuries": {
     "00-0038542": "QUESTIONABLE",
-    "00-0036963": "OUT",
+    "00-0036963": "QUESTIONABLE",
     "00-0038597": "QUESTIONABLE",
     "00-0034844": "QUESTIONABLE",
     "00-0037238": "QUESTIONABLE",
     "00-0041438": "QUESTIONABLE",
     "00-0035700": "QUESTIONABLE",
-    "00-0039811": "OUT",
     "00-0038041": "OUT",
     "00-0035229": "ACTIVE",
     "00-0033526": "ACTIVE",
@@ -421,7 +420,7 @@
     "00-0038128": "ACTIVE",
     "00-0040074": "ACTIVE",
     "00-0040727": "OUT",
-    "00-0038608": "OUT",
+    "00-0039874": "QUESTIONABLE",
     "00-0040198": "OUT",
     "00-0041040": "ACTIVE",
     "00-0031136": "OUT",
