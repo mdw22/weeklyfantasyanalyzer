@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T02:28:08Z",
+  "updatedAt": "2026-12-21T02:33:11Z",
   "players": {
     "00-0039139": {
       "status": "in_progress",
-      "clock": "Q2 4:15",
-      "fraction_remaining": 0.5708,
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333,
       "stats": {
         "rushing_yards": 37.0,
         "rushing_tds": 1.0,
@@ -83,8 +83,8 @@
     },
     "DEF_MIN": {
       "status": "in_progress",
-      "clock": "Q2 4:15",
-      "fraction_remaining": 0.5708,
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333,
       "stats": {
         "def_points_allowed_bonus": 3,
         "def_yards_allowed_bonus": 3
@@ -100,8 +100,8 @@
     },
     "00-0039404": {
       "status": "in_progress",
-      "clock": "Q2 4:15",
-      "fraction_remaining": 0.5708,
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333,
       "stats": {
         "pat_made": 1.0
       }
@@ -205,8 +205,8 @@
     },
     "00-0039065": {
       "status": "in_progress",
-      "clock": "Q2 4:15",
-      "fraction_remaining": 0.5708,
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333,
       "stats": {
         "receiving_yards": 7.0,
         "receptions": 2.0
@@ -279,13 +279,13 @@
   "teams": {
     "MIN": {
       "status": "in_progress",
-      "clock": "Q2 4:15",
-      "fraction_remaining": 0.5708
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333
     },
     "DET": {
       "status": "in_progress",
-      "clock": "Q2 4:15",
-      "fraction_remaining": 0.5708
+      "clock": "Q2 2:00",
+      "fraction_remaining": 0.5333
     },
     "GB": {
       "status": "final",
