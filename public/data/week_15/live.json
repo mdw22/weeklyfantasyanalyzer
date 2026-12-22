@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:18:27Z",
+  "updatedAt": "2026-12-22T01:23:31Z",
   "players": {
     "00-0039139": {
       "status": "final",
@@ -21,8 +21,8 @@
     },
     "00-0039067": {
       "status": "in_progress",
-      "clock": "Q1 14:28",
-      "fraction_remaining": 0.9911,
+      "clock": "Q1 11:09",
+      "fraction_remaining": 0.9358,
       "stats": {}
     },
     "00-0035700": {
@@ -57,9 +57,12 @@
     },
     "00-0030506": {
       "status": "in_progress",
-      "clock": "Q1 14:28",
-      "fraction_remaining": 0.9911,
-      "stats": {}
+      "clock": "Q1 11:09",
+      "fraction_remaining": 0.9358,
+      "stats": {
+        "receiving_yards": 6.0,
+        "receptions": 1.0
+      }
     },
     "00-0039165": {
       "status": "final",
@@ -189,9 +192,11 @@
     },
     "00-0033873": {
       "status": "in_progress",
-      "clock": "Q1 14:28",
-      "fraction_remaining": 0.9911,
-      "stats": {}
+      "clock": "Q1 11:09",
+      "fraction_remaining": 0.9358,
+      "stats": {
+        "passing_yards": 6.0
+      }
     },
     "00-0040236": {
       "status": "final",
@@ -286,13 +291,13 @@
   "teams": {
     "KC": {
       "status": "in_progress",
-      "clock": "Q1 14:28",
-      "fraction_remaining": 0.9911
+      "clock": "Q1 11:09",
+      "fraction_remaining": 0.9358
     },
     "NE": {
       "status": "in_progress",
-      "clock": "Q1 14:28",
-      "fraction_remaining": 0.9911
+      "clock": "Q1 11:09",
+      "fraction_remaining": 0.9358
     },
     "LAC": {
       "status": "final",
