@@ -4480,7 +4480,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0032667": {
     "player_name": "Roy Robertson-Harris",
@@ -12108,7 +12109,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0034775": {
     "player_name": "Christian Kirk",
@@ -13116,7 +13117,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0034854": {
     "player_name": "KhaDarel Hodge",
@@ -27207,7 +27208,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0037081": {
     "player_name": "Braxton Jones",
@@ -33163,7 +33165,7 @@
       "fumbles_lost_total": 0.12
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0038042": {
     "player_name": "Jake Camarda",
@@ -34302,7 +34304,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0038393": {
     "player_name": "Dontayvion Wicks",
@@ -35924,7 +35927,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0038600": {
     "player_name": "Owen Pappoe",
@@ -37455,7 +37459,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0038979": {
     "player_name": "Cedric Tillman",
@@ -39077,7 +39082,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039112": {
     "player_name": "Lukas Van Ness",
@@ -39297,7 +39302,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "QUESTIONABLE"
   },
   "00-0039141": {
     "player_name": "Brian Branch",
@@ -41837,7 +41843,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039603": {
     "player_name": "British Brooks",
@@ -42363,7 +42369,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0039749": {
     "player_name": "Tyler Davis",
@@ -46681,7 +46688,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0035266": {
     "player_name": "Mike Jordan",
@@ -46986,7 +46993,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0035649": {
     "player_name": "Nate Davis",
@@ -53368,7 +53375,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0032437": {
     "player_name": "Kamu Grugier-Hill",
@@ -55108,7 +55116,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0036410": {
     "player_name": "Tee Higgins",
@@ -65008,7 +65016,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0038387": {
     "player_name": "Colby Wooden",
@@ -66835,7 +66844,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035637": {
     "player_name": "Rock Ya-Sin",
@@ -75354,7 +75364,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0036905": {
     "player_name": "Larry Borom",
@@ -84774,7 +84785,7 @@
       "fumbles_lost_total": 0.25
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039427": {
     "player_name": "Solomon Byrd",
@@ -85858,7 +85869,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.12
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036867": {
     "player_name": "Chris Rumph II",
@@ -86383,7 +86395,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0038986": {
     "player_name": "Nic Jones",
@@ -100137,7 +100149,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "injury_status": "IR"
+    "active": true
   },
   "00-0040634": {
     "player_name": "Jordan Turner",
@@ -100530,7 +100542,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039483": {
     "player_name": "Isaiah Johnson",
@@ -101750,7 +101763,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0040039": {
     "player_name": "Amar Johnson",
@@ -104445,7 +104459,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040027": {
     "player_name": "Brandon Johnson",
@@ -110666,7 +110681,8 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "active": true,
+    "injury_status": "OUT"
   },
   "00-0041478": {
     "player_name": "Lee Hunter",
@@ -117291,7 +117307,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0041095": {
     "player_name": "Bobby Jamison-Travis",
@@ -117379,7 +117396,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039447": {
     "player_name": "Nate Lynn",
@@ -121016,7 +121033,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0040902": {
     "player_name": "Brandon Cleveland",
