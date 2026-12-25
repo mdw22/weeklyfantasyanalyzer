@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:38:15Z",
+  "updatedAt": "2026-12-25T21:43:19Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -17,7 +17,10 @@
       "status": "not_started"
     },
     "00-0037261": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q1 14:22",
+      "fraction_remaining": 0.9894,
+      "stats": {}
     },
     "00-0033873": {
       "status": "not_started"
@@ -97,7 +100,10 @@
       }
     },
     "00-0038933": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q1 14:22",
+      "fraction_remaining": 0.9894,
+      "stats": {}
     },
     "00-0037838": {
       "status": "not_started"
@@ -153,12 +159,14 @@
       "fraction_remaining": 0.0
     },
     "DEN": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
+      "status": "in_progress",
+      "clock": "Q1 14:22",
+      "fraction_remaining": 0.9894
     },
     "BUF": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
+      "status": "in_progress",
+      "clock": "Q1 14:22",
+      "fraction_remaining": 0.9894
     },
     "SEA": {
       "status": "not_started",
@@ -296,7 +304,7 @@
     "00-0036894": "QUESTIONABLE",
     "00-0039391": "QUESTIONABLE",
     "00-0040238": "QUESTIONABLE",
-    "00-0031610": "QUESTIONABLE",
+    "00-0031610": "DOUBTFUL",
     "00-0040142": "OUT",
     "00-0036309": "QUESTIONABLE",
     "00-0033885": "QUESTIONABLE",
