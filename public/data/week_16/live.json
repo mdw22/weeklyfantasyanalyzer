@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:17:18Z",
+  "updatedAt": "2026-12-25T20:22:22Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -24,8 +24,8 @@
     },
     "00-0040236": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25,
+      "clock": "Q4 13:05",
+      "fraction_remaining": 0.2181,
       "stats": {
         "rushing_yards": 49.0,
         "receiving_yards": 8.0,
@@ -55,8 +55,8 @@
     },
     "DEF_GB": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25,
+      "clock": "Q4 13:05",
+      "fraction_remaining": 0.2181,
       "stats": {
         "def_fumble_recoveries": 1.0,
         "def_sacks": 3.0,
@@ -92,9 +92,12 @@
     },
     "00-0040735": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25,
-      "stats": {}
+      "clock": "Q4 13:05",
+      "fraction_remaining": 0.2181,
+      "stats": {
+        "receiving_yards": 14.0,
+        "receptions": 1.0
+      }
     },
     "00-0038933": {
       "status": "not_started"
@@ -113,8 +116,8 @@
     },
     "DEF_CHI": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25,
+      "clock": "Q4 13:05",
+      "fraction_remaining": 0.2181,
       "stats": {
         "def_interceptions": 2.0,
         "def_points_allowed_bonus": 3,
@@ -126,8 +129,8 @@
     },
     "00-0031203": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25,
+      "clock": "Q4 13:05",
+      "fraction_remaining": 0.2181,
       "stats": {
         "pat_made": 2.0
       }
@@ -147,13 +150,13 @@
   "teams": {
     "CHI": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25
+      "clock": "Q4 13:05",
+      "fraction_remaining": 0.2181
     },
     "GB": {
       "status": "in_progress",
-      "clock": "Q4 15:00",
-      "fraction_remaining": 0.25
+      "clock": "Q4 13:05",
+      "fraction_remaining": 0.2181
     },
     "DEN": {
       "status": "not_started",
