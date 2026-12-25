@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:53:27Z",
+  "updatedAt": "2026-12-25T21:58:31Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -18,8 +18,8 @@
     },
     "00-0037261": {
       "status": "in_progress",
-      "clock": "Q1 8:50",
-      "fraction_remaining": 0.8972,
+      "clock": "Q1 4:30",
+      "fraction_remaining": 0.825,
       "stats": {}
     },
     "00-0033873": {
@@ -101,9 +101,12 @@
     },
     "00-0038933": {
       "status": "in_progress",
-      "clock": "Q1 8:50",
-      "fraction_remaining": 0.8972,
-      "stats": {}
+      "clock": "Q1 4:30",
+      "fraction_remaining": 0.825,
+      "stats": {
+        "receiving_yards": 13.0,
+        "receptions": 1.0
+      }
     },
     "00-0037838": {
       "status": "not_started"
@@ -152,13 +155,13 @@
   "teams": {
     "DEN": {
       "status": "in_progress",
-      "clock": "Q1 8:50",
-      "fraction_remaining": 0.8972
+      "clock": "Q1 4:30",
+      "fraction_remaining": 0.825
     },
     "BUF": {
       "status": "in_progress",
-      "clock": "Q1 8:50",
-      "fraction_remaining": 0.8972
+      "clock": "Q1 4:30",
+      "fraction_remaining": 0.825
     },
     "CHI": {
       "status": "final",
