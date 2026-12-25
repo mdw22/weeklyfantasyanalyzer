@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:32:29Z",
+  "updatedAt": "2026-12-25T20:37:33Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -24,8 +24,8 @@
     },
     "00-0040236": {
       "status": "in_progress",
-      "clock": "Q4 9:32",
-      "fraction_remaining": 0.1589,
+      "clock": "Q4 7:14",
+      "fraction_remaining": 0.1206,
       "stats": {
         "rushing_yards": 49.0,
         "receiving_yards": 8.0,
@@ -55,8 +55,8 @@
     },
     "DEF_GB": {
       "status": "in_progress",
-      "clock": "Q4 9:32",
-      "fraction_remaining": 0.1589,
+      "clock": "Q4 7:14",
+      "fraction_remaining": 0.1206,
       "stats": {
         "def_fumble_recoveries": 1.0,
         "def_sacks": 3.0,
@@ -92,8 +92,8 @@
     },
     "00-0040735": {
       "status": "in_progress",
-      "clock": "Q4 9:32",
-      "fraction_remaining": 0.1589,
+      "clock": "Q4 7:14",
+      "fraction_remaining": 0.1206,
       "stats": {
         "receiving_yards": 22.0,
         "receptions": 3.0
@@ -116,8 +116,8 @@
     },
     "DEF_CHI": {
       "status": "in_progress",
-      "clock": "Q4 9:32",
-      "fraction_remaining": 0.1589,
+      "clock": "Q4 7:14",
+      "fraction_remaining": 0.1206,
       "stats": {
         "def_interceptions": 2.0,
         "def_points_allowed_bonus": 3,
@@ -129,8 +129,8 @@
     },
     "00-0031203": {
       "status": "in_progress",
-      "clock": "Q4 9:32",
-      "fraction_remaining": 0.1589,
+      "clock": "Q4 7:14",
+      "fraction_remaining": 0.1206,
       "stats": {
         "pat_made": 3.0
       }
@@ -150,13 +150,13 @@
   "teams": {
     "CHI": {
       "status": "in_progress",
-      "clock": "Q4 9:32",
-      "fraction_remaining": 0.1589
+      "clock": "Q4 7:14",
+      "fraction_remaining": 0.1206
     },
     "GB": {
       "status": "in_progress",
-      "clock": "Q4 9:32",
-      "fraction_remaining": 0.1589
+      "clock": "Q4 7:14",
+      "fraction_remaining": 0.1206
     },
     "DEN": {
       "status": "not_started",
@@ -280,9 +280,9 @@
     }
   },
   "injuries": {
-    "00-0038542": "QUESTIONABLE",
+    "00-0038542": "OUT",
     "00-0036963": "QUESTIONABLE",
-    "00-0037238": "QUESTIONABLE",
+    "00-0037238": "OUT",
     "00-0041027": "QUESTIONABLE",
     "00-0040719": "QUESTIONABLE",
     "00-0039361": "DOUBTFUL",
@@ -290,7 +290,6 @@
     "00-0041438": "OUT",
     "00-0031408": "QUESTIONABLE",
     "00-0036875": "QUESTIONABLE",
-    "00-0036970": "QUESTIONABLE",
     "00-0039491": "QUESTIONABLE",
     "00-0040743": "OUT",
     "00-0035719": "QUESTIONABLE",
@@ -310,16 +309,13 @@
     "00-0039066": "QUESTIONABLE"
   },
   "espnProjections": {
-    "00-0038542": 18.6,
     "00-0036963": 18.6,
     "00-0038597": 15.1,
-    "00-0037238": 14.7,
     "00-0041027": 9.6,
     "00-0040719": 18.2,
     "00-0039361": 0.0,
     "00-0031408": 12.4,
     "00-0036875": 17.1,
-    "00-0036970": 7.7,
     "00-0039491": 11.3,
     "00-0035719": 12.6,
     "00-0037197": 2.0,
