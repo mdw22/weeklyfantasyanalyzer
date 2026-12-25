@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:11:27Z",
+  "updatedAt": "2026-12-25T19:16:32Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -24,8 +24,8 @@
     },
     "00-0040236": {
       "status": "in_progress",
-      "clock": "Q2 5:00",
-      "fraction_remaining": 0.5833,
+      "clock": "Q2 4:07",
+      "fraction_remaining": 0.5686,
       "stats": {
         "rushing_yards": 36.0
       }
@@ -53,11 +53,11 @@
     },
     "DEF_GB": {
       "status": "in_progress",
-      "clock": "Q2 5:00",
-      "fraction_remaining": 0.5833,
+      "clock": "Q2 4:07",
+      "fraction_remaining": 0.5686,
       "stats": {
         "def_fumble_recoveries": 1.0,
-        "def_sacks": 1.0,
+        "def_sacks": 2.0,
         "def_points_allowed_bonus": 3,
         "def_yards_allowed_bonus": 3
       }
@@ -90,8 +90,8 @@
     },
     "00-0040735": {
       "status": "in_progress",
-      "clock": "Q2 5:00",
-      "fraction_remaining": 0.5833,
+      "clock": "Q2 4:07",
+      "fraction_remaining": 0.5686,
       "stats": {}
     },
     "00-0038933": {
@@ -111,8 +111,8 @@
     },
     "DEF_CHI": {
       "status": "in_progress",
-      "clock": "Q2 5:00",
-      "fraction_remaining": 0.5833,
+      "clock": "Q2 4:07",
+      "fraction_remaining": 0.5686,
       "stats": {
         "def_interceptions": 1.0,
         "def_points_allowed_bonus": 3,
@@ -124,8 +124,8 @@
     },
     "00-0031203": {
       "status": "in_progress",
-      "clock": "Q2 5:00",
-      "fraction_remaining": 0.5833,
+      "clock": "Q2 4:07",
+      "fraction_remaining": 0.5686,
       "stats": {
         "pat_made": 1.0
       }
@@ -145,13 +145,13 @@
   "teams": {
     "CHI": {
       "status": "in_progress",
-      "clock": "Q2 5:00",
-      "fraction_remaining": 0.5833
+      "clock": "Q2 4:07",
+      "fraction_remaining": 0.5686
     },
     "GB": {
       "status": "in_progress",
-      "clock": "Q2 5:00",
-      "fraction_remaining": 0.5833
+      "clock": "Q2 4:07",
+      "fraction_remaining": 0.5686
     },
     "DEN": {
       "status": "not_started",
