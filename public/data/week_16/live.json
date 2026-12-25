@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:41:52Z",
+  "updatedAt": "2026-12-25T19:46:56Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -24,8 +24,8 @@
     },
     "00-0040236": {
       "status": "in_progress",
-      "clock": "Q3 15:00",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:37",
+      "fraction_remaining": 0.4436,
       "stats": {
         "rushing_yards": 36.0
       }
@@ -53,13 +53,13 @@
     },
     "DEF_GB": {
       "status": "in_progress",
-      "clock": "Q3 15:00",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:37",
+      "fraction_remaining": 0.4436,
       "stats": {
         "def_fumble_recoveries": 1.0,
         "def_sacks": 3.0,
         "def_points_allowed_bonus": 3,
-        "def_yards_allowed_bonus": 5
+        "def_yards_allowed_bonus": 3
       }
     },
     "00-0039164": {
@@ -90,8 +90,8 @@
     },
     "00-0040735": {
       "status": "in_progress",
-      "clock": "Q3 15:00",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:37",
+      "fraction_remaining": 0.4436,
       "stats": {}
     },
     "00-0038933": {
@@ -111,10 +111,10 @@
     },
     "DEF_CHI": {
       "status": "in_progress",
-      "clock": "Q3 15:00",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:37",
+      "fraction_remaining": 0.4436,
       "stats": {
-        "def_interceptions": 1.0,
+        "def_interceptions": 2.0,
         "def_points_allowed_bonus": 3,
         "def_yards_allowed_bonus": 3
       }
@@ -124,8 +124,8 @@
     },
     "00-0031203": {
       "status": "in_progress",
-      "clock": "Q3 15:00",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 11:37",
+      "fraction_remaining": 0.4436,
       "stats": {
         "pat_made": 1.0
       }
@@ -145,13 +145,13 @@
   "teams": {
     "CHI": {
       "status": "in_progress",
-      "clock": "Q3 15:00",
-      "fraction_remaining": 0.5
+      "clock": "Q3 11:37",
+      "fraction_remaining": 0.4436
     },
     "GB": {
       "status": "in_progress",
-      "clock": "Q3 15:00",
-      "fraction_remaining": 0.5
+      "clock": "Q3 11:37",
+      "fraction_remaining": 0.4436
     },
     "DEN": {
       "status": "not_started",
