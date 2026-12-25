@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:12:14Z",
+  "updatedAt": "2026-12-25T20:17:18Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -24,10 +24,10 @@
     },
     "00-0040236": {
       "status": "in_progress",
-      "clock": "Q3 1:17",
-      "fraction_remaining": 0.2714,
+      "clock": "Q4 15:00",
+      "fraction_remaining": 0.25,
       "stats": {
-        "rushing_yards": 40.0,
+        "rushing_yards": 49.0,
         "receiving_yards": 8.0,
         "receptions": 1.0
       }
@@ -55,8 +55,8 @@
     },
     "DEF_GB": {
       "status": "in_progress",
-      "clock": "Q3 1:17",
-      "fraction_remaining": 0.2714,
+      "clock": "Q4 15:00",
+      "fraction_remaining": 0.25,
       "stats": {
         "def_fumble_recoveries": 1.0,
         "def_sacks": 3.0,
@@ -92,8 +92,8 @@
     },
     "00-0040735": {
       "status": "in_progress",
-      "clock": "Q3 1:17",
-      "fraction_remaining": 0.2714,
+      "clock": "Q4 15:00",
+      "fraction_remaining": 0.25,
       "stats": {}
     },
     "00-0038933": {
@@ -113,8 +113,8 @@
     },
     "DEF_CHI": {
       "status": "in_progress",
-      "clock": "Q3 1:17",
-      "fraction_remaining": 0.2714,
+      "clock": "Q4 15:00",
+      "fraction_remaining": 0.25,
       "stats": {
         "def_interceptions": 2.0,
         "def_points_allowed_bonus": 3,
@@ -126,8 +126,8 @@
     },
     "00-0031203": {
       "status": "in_progress",
-      "clock": "Q3 1:17",
-      "fraction_remaining": 0.2714,
+      "clock": "Q4 15:00",
+      "fraction_remaining": 0.25,
       "stats": {
         "pat_made": 2.0
       }
@@ -147,13 +147,13 @@
   "teams": {
     "CHI": {
       "status": "in_progress",
-      "clock": "Q3 1:17",
-      "fraction_remaining": 0.2714
+      "clock": "Q4 15:00",
+      "fraction_remaining": 0.25
     },
     "GB": {
       "status": "in_progress",
-      "clock": "Q3 1:17",
-      "fraction_remaining": 0.2714
+      "clock": "Q4 15:00",
+      "fraction_remaining": 0.25
     },
     "DEN": {
       "status": "not_started",
