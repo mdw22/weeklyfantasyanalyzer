@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:07:30Z",
+  "updatedAt": "2026-12-25T03:12:34Z",
   "players": {
     "00-0039075": {
       "status": "not_started"
@@ -36,8 +36,8 @@
     },
     "00-0032726": {
       "status": "in_progress",
-      "clock": "Q3 7:58",
-      "fraction_remaining": 0.3828,
+      "clock": "Q3 6:34",
+      "fraction_remaining": 0.3594,
       "stats": {
         "fg_made_40_49": 1.0,
         "fg_missed_total": 1.0,
@@ -67,8 +67,8 @@
     },
     "00-0036912": {
       "status": "in_progress",
-      "clock": "Q3 7:58",
-      "fraction_remaining": 0.3828,
+      "clock": "Q3 6:34",
+      "fraction_remaining": 0.3594,
       "stats": {
         "receiving_yards": 9.0,
         "receptions": 1.0
@@ -109,8 +109,8 @@
     },
     "00-0039398": {
       "status": "in_progress",
-      "clock": "Q3 7:58",
-      "fraction_remaining": 0.3828,
+      "clock": "Q3 6:34",
+      "fraction_remaining": 0.3594,
       "stats": {}
     },
     "00-0039373": {
@@ -120,13 +120,13 @@
   "teams": {
     "PHI": {
       "status": "in_progress",
-      "clock": "Q3 7:58",
-      "fraction_remaining": 0.3828
+      "clock": "Q3 6:34",
+      "fraction_remaining": 0.3594
     },
     "HOU": {
       "status": "in_progress",
-      "clock": "Q3 7:58",
-      "fraction_remaining": 0.3828
+      "clock": "Q3 6:34",
+      "fraction_remaining": 0.3594
     },
     "CHI": {
       "status": "not_started",
