@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-26T02:37:08Z",
+  "updatedAt": "2026-12-26T02:42:11Z",
   "players": {
     "00-0039075": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033,
+      "clock": "Half",
+      "fraction_remaining": 0.5,
       "stats": {}
     },
     "00-0037840": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033,
+      "clock": "Half",
+      "fraction_remaining": 0.5,
       "stats": {
         "rushing_yards": 7.0,
         "receiving_yards": 11.0,
@@ -67,8 +67,8 @@
     },
     "00-0040590": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033,
+      "clock": "Half",
+      "fraction_remaining": 0.5,
       "stats": {
         "receiving_yards": 56.0,
         "receptions": 4.0
@@ -174,13 +174,13 @@
   "teams": {
     "SEA": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033
+      "clock": "Half",
+      "fraction_remaining": 0.5
     },
     "LA": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033
+      "clock": "Half",
+      "fraction_remaining": 0.5
     },
     "CHI": {
       "status": "final",
