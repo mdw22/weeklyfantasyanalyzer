@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:17:30Z",
+  "updatedAt": "2026-12-26T22:22:33Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -83,11 +83,12 @@
     },
     "00-0039164": {
       "status": "in_progress",
-      "clock": "Q2 9:13",
-      "fraction_remaining": 0.6536,
+      "clock": "Q2 5:44",
+      "fraction_remaining": 0.5956,
       "stats": {
-        "passing_yards": 49.0,
-        "rushing_yards": 23.0
+        "passing_yards": 59.0,
+        "rushing_yards": 39.0,
+        "rushing_tds": 1.0
       }
     },
     "00-0041048": {
@@ -177,13 +178,13 @@
   "teams": {
     "IND": {
       "status": "in_progress",
-      "clock": "Q2 9:13",
-      "fraction_remaining": 0.6536
+      "clock": "Q2 5:44",
+      "fraction_remaining": 0.5956
     },
     "CIN": {
       "status": "in_progress",
-      "clock": "Q2 9:13",
-      "fraction_remaining": 0.6536
+      "clock": "Q2 5:44",
+      "fraction_remaining": 0.5956
     },
     "MIN": {
       "status": "not_started",
