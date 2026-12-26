@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T19:10:54Z",
+  "syncedAt": "2026-12-26T17:55:08Z",
   "myTeam": {
     "espnTeamId": 12,
     "roster": [
@@ -82,11 +82,11 @@
       },
       {
         "slot": "RB1",
-        "playerId": "00-0038542"
+        "playerId": "00-0036997"
       },
       {
         "slot": "RB2",
-        "playerId": "00-0036997"
+        "playerId": "00-0039373"
       },
       {
         "slot": "TE",
@@ -102,7 +102,7 @@
       },
       {
         "slot": "FLEX",
-        "playerId": "00-0039491"
+        "playerId": "00-0037240"
       },
       {
         "slot": "DEF",
@@ -114,7 +114,7 @@
       },
       {
         "slot": "BN1",
-        "playerId": "00-0037240"
+        "playerId": "00-0038542"
       },
       {
         "slot": "BN2",
@@ -126,19 +126,19 @@
       },
       {
         "slot": "BN4",
-        "playerId": "00-0041511"
+        "playerId": "00-0039491"
       },
       {
         "slot": "BN5",
-        "playerId": "DEF_CHI"
+        "playerId": "00-0041511"
       },
       {
         "slot": "BN6",
-        "playerId": "00-0039398"
+        "playerId": "DEF_CHI"
       },
       {
         "slot": "BN7",
-        "playerId": "00-0039373"
+        "playerId": "00-0039398"
       }
     ]
   },
@@ -303,19 +303,11 @@
       "owned": true,
       "espnTeamId": 3
     },
-    "00-0033921": {
-      "owned": true,
-      "espnTeamId": 3
-    },
     "00-0041037": {
       "owned": true,
       "espnTeamId": 3
     },
     "00-0041496": {
-      "owned": true,
-      "espnTeamId": 3
-    },
-    "DEF_KC": {
       "owned": true,
       "espnTeamId": 3
     },
@@ -339,11 +331,19 @@
       "owned": true,
       "espnTeamId": 3
     },
-    "00-0034084": {
+    "00-0038555": {
       "owned": true,
       "espnTeamId": 3
     },
-    "00-0038555": {
+    "00-0037746": {
+      "owned": true,
+      "espnTeamId": 3
+    },
+    "DEF_DET": {
+      "owned": true,
+      "espnTeamId": 3
+    },
+    "00-0035269": {
       "owned": true,
       "espnTeamId": 3
     },
