@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:55:54Z",
+  "updatedAt": "2026-12-27T03:00:58Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -180,13 +180,13 @@
   "teams": {
     "MIN": {
       "status": "in_progress",
-      "clock": "Q3 10:46",
-      "fraction_remaining": 0.4294
+      "clock": "Q3 5:46",
+      "fraction_remaining": 0.3461
     },
     "WAS": {
       "status": "in_progress",
-      "clock": "Q3 10:46",
-      "fraction_remaining": 0.4294
+      "clock": "Q3 5:46",
+      "fraction_remaining": 0.3461
     },
     "IND": {
       "status": "final",
