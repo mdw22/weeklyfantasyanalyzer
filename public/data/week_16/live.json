@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:31:46Z",
+  "updatedAt": "2026-12-27T19:36:50Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -219,8 +219,8 @@
     },
     "00-0039373": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033,
+      "clock": "Half",
+      "fraction_remaining": 0.5,
       "stats": {
         "rushing_yards": 21.0,
         "rushing_tds": 1.0,
@@ -252,13 +252,13 @@
     },
     "NO": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033
+      "clock": "Half",
+      "fraction_remaining": 0.5
     },
     "ARI": {
       "status": "in_progress",
-      "clock": "Q2 0:12",
-      "fraction_remaining": 0.5033
+      "clock": "Half",
+      "fraction_remaining": 0.5
     },
     "NYJ": {
       "status": "in_progress",
