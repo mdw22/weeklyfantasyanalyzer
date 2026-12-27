@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:49:11Z",
+  "updatedAt": "2026-12-27T22:54:15Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -28,8 +28,8 @@
     },
     "00-0035261": {
       "status": "in_progress",
-      "clock": "Q3 10:49",
-      "fraction_remaining": 0.4303,
+      "clock": "Q3 9:13",
+      "fraction_remaining": 0.4036,
       "stats": {
         "rushing_yards": 25.0
       }
@@ -45,7 +45,7 @@
     },
     "00-0033873": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5,
       "stats": {
         "passing_yards": 100.0,
@@ -63,7 +63,7 @@
     },
     "00-0030279": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5,
       "stats": {
         "receiving_yards": 41.0,
@@ -75,7 +75,7 @@
     },
     "00-0041052": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5,
       "stats": {
         "rushing_yards": 1.0
@@ -214,7 +214,7 @@
     },
     "DEF_SF": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5,
       "stats": {
         "def_sacks": 1.0,
@@ -256,22 +256,22 @@
   "teams": {
     "LV": {
       "status": "in_progress",
-      "clock": "Q3 10:49",
-      "fraction_remaining": 0.4303
+      "clock": "Q3 9:13",
+      "fraction_remaining": 0.4036
     },
     "TEN": {
       "status": "in_progress",
-      "clock": "Q3 10:49",
-      "fraction_remaining": 0.4303
+      "clock": "Q3 9:13",
+      "fraction_remaining": 0.4036
     },
     "KC": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5
     },
     "SF": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5
     },
     "ATL": {
