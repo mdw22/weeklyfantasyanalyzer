@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:36:50Z",
+  "updatedAt": "2026-12-27T19:41:53Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -17,7 +17,7 @@
     },
     "00-0039064": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5,
       "stats": {
         "receiving_yards": 27.0,
@@ -101,8 +101,8 @@
     },
     "00-0041048": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 14:10",
+      "fraction_remaining": 0.4861,
       "stats": {
         "receiving_yards": 33.0,
         "receptions": 3.0
@@ -110,7 +110,7 @@
     },
     "00-0040466": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5,
       "stats": {
         "rushing_yards": 3.0
@@ -118,8 +118,8 @@
     },
     "00-0038542": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5,
+      "clock": "Q3 14:10",
+      "fraction_remaining": 0.4861,
       "stats": {}
     },
     "00-0036997": {
@@ -158,7 +158,7 @@
     },
     "00-0041547": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5,
       "stats": {
         "receiving_yards": 11.0,
@@ -232,13 +232,13 @@
   "teams": {
     "ATL": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5
+      "clock": "Q3 14:10",
+      "fraction_remaining": 0.4861
     },
     "TB": {
       "status": "in_progress",
-      "clock": "Half",
-      "fraction_remaining": 0.5
+      "clock": "Q3 14:10",
+      "fraction_remaining": 0.4861
     },
     "MIA": {
       "status": "in_progress",
@@ -282,12 +282,12 @@
     },
     "BAL": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5
     },
     "CLE": {
       "status": "in_progress",
-      "clock": "Half",
+      "clock": "Q3 15:00",
       "fraction_remaining": 0.5
     },
     "LV": {
