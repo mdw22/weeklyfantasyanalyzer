@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:39:30Z",
+  "updatedAt": "2026-12-27T01:14:47Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -178,6 +178,16 @@
     }
   },
   "teams": {
+    "MIN": {
+      "status": "in_progress",
+      "clock": "Q1 13:01",
+      "fraction_remaining": 0.9669
+    },
+    "WAS": {
+      "status": "in_progress",
+      "clock": "Q1 13:01",
+      "fraction_remaining": 0.9669
+    },
     "IND": {
       "status": "final",
       "fraction_remaining": 0.0
@@ -185,14 +195,6 @@
     "CIN": {
       "status": "final",
       "fraction_remaining": 0.0
-    },
-    "MIN": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
-    },
-    "WAS": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
     },
     "PHI": {
       "status": "final",
