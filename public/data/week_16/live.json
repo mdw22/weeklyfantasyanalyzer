@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:02:52Z",
+  "updatedAt": "2026-12-27T21:07:56Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -17,8 +17,8 @@
     },
     "00-0039064": {
       "status": "in_progress",
-      "clock": "Q4 1:00",
-      "fraction_remaining": 0.0167,
+      "clock": "Q4 0:01",
+      "fraction_remaining": 0.0003,
       "stats": {
         "receiving_yards": 50.0,
         "receptions": 4.0
@@ -28,7 +28,10 @@
       "status": "not_started"
     },
     "00-0035261": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q1 14:30",
+      "fraction_remaining": 0.9917,
+      "stats": {}
     },
     "00-0037261": {
       "status": "final",
@@ -100,9 +103,8 @@
       }
     },
     "00-0041048": {
-      "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333,
+      "status": "final",
+      "fraction_remaining": 0.0,
       "stats": {
         "receiving_yards": 51.0,
         "receptions": 5.0
@@ -110,16 +112,15 @@
     },
     "00-0040466": {
       "status": "in_progress",
-      "clock": "Q4 1:00",
-      "fraction_remaining": 0.0167,
+      "clock": "Q4 0:01",
+      "fraction_remaining": 0.0003,
       "stats": {
         "rushing_yards": 3.0
       }
     },
     "00-0038542": {
-      "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333,
+      "status": "final",
+      "fraction_remaining": 0.0,
       "stats": {}
     },
     "00-0036997": {
@@ -158,8 +159,8 @@
     },
     "00-0041547": {
       "status": "in_progress",
-      "clock": "Q4 1:00",
-      "fraction_remaining": 0.0167,
+      "clock": "Q4 0:01",
+      "fraction_remaining": 0.0003,
       "stats": {
         "receiving_yards": 25.0,
         "receptions": 3.0
@@ -167,8 +168,8 @@
     },
     "00-0039491": {
       "status": "in_progress",
-      "clock": "Q4 2:29",
-      "fraction_remaining": 0.0414,
+      "clock": "Q4 1:17",
+      "fraction_remaining": 0.0214,
       "stats": {
         "receiving_yards": 38.0,
         "receiving_tds": 1.0,
@@ -219,8 +220,8 @@
     },
     "00-0039373": {
       "status": "in_progress",
-      "clock": "Q4 2:51",
-      "fraction_remaining": 0.0475,
+      "clock": "Q4 1:27",
+      "fraction_remaining": 0.0242,
       "stats": {
         "rushing_yards": 79.0,
         "rushing_tds": 2.0,
@@ -231,54 +232,52 @@
   },
   "teams": {
     "ATL": {
-      "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "TB": {
-      "status": "in_progress",
-      "clock": "Q4 2:00",
-      "fraction_remaining": 0.0333
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "MIA": {
       "status": "in_progress",
-      "clock": "Q4 0:43",
-      "fraction_remaining": 0.0119
+      "clock": "Q4 0:15",
+      "fraction_remaining": 0.0042
     },
     "LAC": {
       "status": "in_progress",
-      "clock": "Q4 0:43",
-      "fraction_remaining": 0.0119
+      "clock": "Q4 0:15",
+      "fraction_remaining": 0.0042
     },
     "NO": {
       "status": "in_progress",
-      "clock": "Q4 2:51",
-      "fraction_remaining": 0.0475
+      "clock": "Q4 1:27",
+      "fraction_remaining": 0.0242
     },
     "ARI": {
       "status": "in_progress",
-      "clock": "Q4 2:51",
-      "fraction_remaining": 0.0475
+      "clock": "Q4 1:27",
+      "fraction_remaining": 0.0242
     },
     "PIT": {
       "status": "in_progress",
-      "clock": "Q4 2:29",
-      "fraction_remaining": 0.0414
+      "clock": "Q4 1:17",
+      "fraction_remaining": 0.0214
     },
     "CAR": {
       "status": "in_progress",
-      "clock": "Q4 2:29",
-      "fraction_remaining": 0.0414
+      "clock": "Q4 1:17",
+      "fraction_remaining": 0.0214
     },
     "BAL": {
       "status": "in_progress",
-      "clock": "Q4 1:00",
-      "fraction_remaining": 0.0167
+      "clock": "Q4 0:01",
+      "fraction_remaining": 0.0003
     },
     "CLE": {
       "status": "in_progress",
-      "clock": "Q4 1:00",
-      "fraction_remaining": 0.0167
+      "clock": "Q4 0:01",
+      "fraction_remaining": 0.0003
     },
     "NYJ": {
       "status": "final",
@@ -289,12 +288,14 @@
       "fraction_remaining": 0.0
     },
     "LV": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
+      "status": "in_progress",
+      "clock": "Q1 14:30",
+      "fraction_remaining": 0.9917
     },
     "TEN": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
+      "status": "in_progress",
+      "clock": "Q1 14:30",
+      "fraction_remaining": 0.9917
     },
     "KC": {
       "status": "not_started",
