@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:29:41Z",
+  "updatedAt": "2026-12-27T23:34:44Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -28,8 +28,8 @@
     },
     "00-0035261": {
       "status": "in_progress",
-      "clock": "Q4 11:36",
-      "fraction_remaining": 0.1933,
+      "clock": "Q4 11:12",
+      "fraction_remaining": 0.1867,
       "stats": {
         "rushing_yards": 47.0,
         "receiving_yards": 26.0,
@@ -47,8 +47,8 @@
     },
     "00-0033873": {
       "status": "in_progress",
-      "clock": "Q3 0:01",
-      "fraction_remaining": 0.2503,
+      "clock": "Q4 13:24",
+      "fraction_remaining": 0.2233,
       "stats": {
         "passing_yards": 155.0,
         "passing_tds": 1.0,
@@ -67,8 +67,8 @@
     },
     "00-0030279": {
       "status": "in_progress",
-      "clock": "Q3 0:01",
-      "fraction_remaining": 0.2503,
+      "clock": "Q4 13:24",
+      "fraction_remaining": 0.2233,
       "stats": {
         "receiving_yards": 67.0,
         "receptions": 6.0
@@ -79,10 +79,10 @@
     },
     "00-0041052": {
       "status": "in_progress",
-      "clock": "Q3 0:01",
-      "fraction_remaining": 0.2503,
+      "clock": "Q4 13:24",
+      "fraction_remaining": 0.2233,
       "stats": {
-        "rushing_yards": 1.0
+        "rushing_yards": 10.0
       }
     },
     "00-0032726": {
@@ -218,8 +218,8 @@
     },
     "DEF_SF": {
       "status": "in_progress",
-      "clock": "Q3 0:01",
-      "fraction_remaining": 0.2503,
+      "clock": "Q4 13:24",
+      "fraction_remaining": 0.2233,
       "stats": {
         "def_interceptions": 1.0,
         "def_sacks": 1.0,
@@ -261,23 +261,23 @@
   "teams": {
     "LV": {
       "status": "in_progress",
-      "clock": "Q4 11:36",
-      "fraction_remaining": 0.1933
+      "clock": "Q4 11:12",
+      "fraction_remaining": 0.1867
     },
     "TEN": {
       "status": "in_progress",
-      "clock": "Q4 11:36",
-      "fraction_remaining": 0.1933
+      "clock": "Q4 11:12",
+      "fraction_remaining": 0.1867
     },
     "KC": {
       "status": "in_progress",
-      "clock": "Q3 0:01",
-      "fraction_remaining": 0.2503
+      "clock": "Q4 13:24",
+      "fraction_remaining": 0.2233
     },
     "SF": {
       "status": "in_progress",
-      "clock": "Q3 0:01",
-      "fraction_remaining": 0.2503
+      "clock": "Q4 13:24",
+      "fraction_remaining": 0.2233
     },
     "ATL": {
       "status": "final",
