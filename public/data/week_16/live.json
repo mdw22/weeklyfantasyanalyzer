@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:39:04Z",
+  "updatedAt": "2026-12-27T22:44:08Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -28,8 +28,8 @@
     },
     "00-0035261": {
       "status": "in_progress",
-      "clock": "Q3 13:31",
-      "fraction_remaining": 0.4753,
+      "clock": "Q3 11:51",
+      "fraction_remaining": 0.4475,
       "stats": {
         "rushing_yards": 25.0
       }
@@ -256,13 +256,13 @@
   "teams": {
     "LV": {
       "status": "in_progress",
-      "clock": "Q3 13:31",
-      "fraction_remaining": 0.4753
+      "clock": "Q3 11:51",
+      "fraction_remaining": 0.4475
     },
     "TEN": {
       "status": "in_progress",
-      "clock": "Q3 13:31",
-      "fraction_remaining": 0.4753
+      "clock": "Q3 11:51",
+      "fraction_remaining": 0.4475
     },
     "KC": {
       "status": "in_progress",
