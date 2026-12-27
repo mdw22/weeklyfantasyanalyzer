@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:18:03Z",
+  "updatedAt": "2026-12-27T21:23:07Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -17,7 +17,7 @@
     },
     "00-0039064": {
       "status": "in_progress",
-      "clock": "OT 6:58",
+      "clock": "OT 3:25",
       "fraction_remaining": 0.05,
       "stats": {
         "receiving_yards": 50.0,
@@ -29,8 +29,8 @@
     },
     "00-0035261": {
       "status": "in_progress",
-      "clock": "Q1 9:11",
-      "fraction_remaining": 0.9031,
+      "clock": "Q1 6:48",
+      "fraction_remaining": 0.8633,
       "stats": {}
     },
     "00-0037261": {
@@ -112,10 +112,12 @@
     },
     "00-0040466": {
       "status": "in_progress",
-      "clock": "OT 6:58",
+      "clock": "OT 3:25",
       "fraction_remaining": 0.05,
       "stats": {
-        "rushing_yards": 3.0
+        "rushing_yards": 3.0,
+        "receiving_yards": 1.0,
+        "receptions": 1.0
       }
     },
     "00-0038542": {
@@ -159,7 +161,7 @@
     },
     "00-0041547": {
       "status": "in_progress",
-      "clock": "OT 6:58",
+      "clock": "OT 3:25",
       "fraction_remaining": 0.05,
       "stats": {
         "receiving_yards": 25.0,
@@ -231,23 +233,23 @@
   "teams": {
     "BAL": {
       "status": "in_progress",
-      "clock": "OT 6:58",
+      "clock": "OT 3:25",
       "fraction_remaining": 0.05
     },
     "CLE": {
       "status": "in_progress",
-      "clock": "OT 6:58",
+      "clock": "OT 3:25",
       "fraction_remaining": 0.05
     },
     "LV": {
       "status": "in_progress",
-      "clock": "Q1 9:11",
-      "fraction_remaining": 0.9031
+      "clock": "Q1 6:48",
+      "fraction_remaining": 0.8633
     },
     "TEN": {
       "status": "in_progress",
-      "clock": "Q1 9:11",
-      "fraction_remaining": 0.9031
+      "clock": "Q1 6:48",
+      "fraction_remaining": 0.8633
     },
     "ATL": {
       "status": "final",
