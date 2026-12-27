@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:28:56Z",
+  "updatedAt": "2026-12-27T22:34:00Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -45,10 +45,11 @@
     },
     "00-0033873": {
       "status": "in_progress",
-      "clock": "Q2 2:55",
-      "fraction_remaining": 0.5486,
+      "clock": "Q2 1:50",
+      "fraction_remaining": 0.5306,
       "stats": {
-        "passing_yards": 95.0
+        "passing_yards": 99.0,
+        "rushing_yards": 1.0
       }
     },
     "00-0040236": {
@@ -62,8 +63,8 @@
     },
     "00-0030279": {
       "status": "in_progress",
-      "clock": "Q2 2:55",
-      "fraction_remaining": 0.5486,
+      "clock": "Q2 1:50",
+      "fraction_remaining": 0.5306,
       "stats": {
         "receiving_yards": 41.0,
         "receptions": 3.0
@@ -74,8 +75,8 @@
     },
     "00-0041052": {
       "status": "in_progress",
-      "clock": "Q2 2:55",
-      "fraction_remaining": 0.5486,
+      "clock": "Q2 1:50",
+      "fraction_remaining": 0.5306,
       "stats": {
         "rushing_yards": 1.0
       }
@@ -213,8 +214,8 @@
     },
     "DEF_SF": {
       "status": "in_progress",
-      "clock": "Q2 2:55",
-      "fraction_remaining": 0.5486,
+      "clock": "Q2 1:50",
+      "fraction_remaining": 0.5306,
       "stats": {
         "def_sacks": 1.0,
         "def_points_allowed_bonus": 4,
@@ -265,13 +266,13 @@
     },
     "KC": {
       "status": "in_progress",
-      "clock": "Q2 2:55",
-      "fraction_remaining": 0.5486
+      "clock": "Q2 1:50",
+      "fraction_remaining": 0.5306
     },
     "SF": {
       "status": "in_progress",
-      "clock": "Q2 2:55",
-      "fraction_remaining": 0.5486
+      "clock": "Q2 1:50",
+      "fraction_remaining": 0.5306
     },
     "ATL": {
       "status": "final",
@@ -394,7 +395,6 @@
     "00-0039491": "ACTIVE",
     "00-0038933": "QUESTIONABLE",
     "00-0038977": "OUT",
-    "00-0041037": "QUESTIONABLE",
     "00-0036550": "OUT",
     "00-0033303": "OUT",
     "00-0039391": "ACTIVE",
