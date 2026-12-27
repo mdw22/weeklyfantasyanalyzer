@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:12:59Z",
+  "updatedAt": "2026-12-27T21:18:03Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -17,7 +17,7 @@
     },
     "00-0039064": {
       "status": "in_progress",
-      "clock": "OT 9:26",
+      "clock": "OT 6:58",
       "fraction_remaining": 0.05,
       "stats": {
         "receiving_yards": 50.0,
@@ -29,8 +29,8 @@
     },
     "00-0035261": {
       "status": "in_progress",
-      "clock": "Q1 10:08",
-      "fraction_remaining": 0.9189,
+      "clock": "Q1 9:11",
+      "fraction_remaining": 0.9031,
       "stats": {}
     },
     "00-0037261": {
@@ -112,7 +112,7 @@
     },
     "00-0040466": {
       "status": "in_progress",
-      "clock": "OT 9:26",
+      "clock": "OT 6:58",
       "fraction_remaining": 0.05,
       "stats": {
         "rushing_yards": 3.0
@@ -159,7 +159,7 @@
     },
     "00-0041547": {
       "status": "in_progress",
-      "clock": "OT 9:26",
+      "clock": "OT 6:58",
       "fraction_remaining": 0.05,
       "stats": {
         "receiving_yards": 25.0,
@@ -229,6 +229,26 @@
     }
   },
   "teams": {
+    "BAL": {
+      "status": "in_progress",
+      "clock": "OT 6:58",
+      "fraction_remaining": 0.05
+    },
+    "CLE": {
+      "status": "in_progress",
+      "clock": "OT 6:58",
+      "fraction_remaining": 0.05
+    },
+    "LV": {
+      "status": "in_progress",
+      "clock": "Q1 9:11",
+      "fraction_remaining": 0.9031
+    },
+    "TEN": {
+      "status": "in_progress",
+      "clock": "Q1 9:11",
+      "fraction_remaining": 0.9031
+    },
     "ATL": {
       "status": "final",
       "fraction_remaining": 0.0
@@ -253,24 +273,6 @@
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "PIT": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "CAR": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "BAL": {
-      "status": "in_progress",
-      "clock": "OT 9:26",
-      "fraction_remaining": 0.05
-    },
-    "CLE": {
-      "status": "in_progress",
-      "clock": "OT 9:26",
-      "fraction_remaining": 0.05
-    },
     "NYJ": {
       "status": "final",
       "fraction_remaining": 0.0
@@ -279,15 +281,13 @@
       "status": "final",
       "fraction_remaining": 0.0
     },
-    "LV": {
-      "status": "in_progress",
-      "clock": "Q1 10:08",
-      "fraction_remaining": 0.9189
+    "PIT": {
+      "status": "final",
+      "fraction_remaining": 0.0
     },
-    "TEN": {
-      "status": "in_progress",
-      "clock": "Q1 10:08",
-      "fraction_remaining": 0.9189
+    "CAR": {
+      "status": "final",
+      "fraction_remaining": 0.0
     },
     "KC": {
       "status": "not_started",
