@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:10:34Z",
+  "updatedAt": "2026-12-28T00:15:38Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -47,8 +47,8 @@
     },
     "00-0033873": {
       "status": "in_progress",
-      "clock": "Q4 2:35",
-      "fraction_remaining": 0.0431,
+      "clock": "Q4 1:56",
+      "fraction_remaining": 0.0322,
       "stats": {
         "passing_yards": 196.0,
         "passing_tds": 2.0,
@@ -67,8 +67,8 @@
     },
     "00-0030279": {
       "status": "in_progress",
-      "clock": "Q4 2:35",
-      "fraction_remaining": 0.0431,
+      "clock": "Q4 1:56",
+      "fraction_remaining": 0.0322,
       "stats": {
         "receiving_yards": 79.0,
         "receptions": 7.0
@@ -79,8 +79,8 @@
     },
     "00-0041052": {
       "status": "in_progress",
-      "clock": "Q4 2:35",
-      "fraction_remaining": 0.0431,
+      "clock": "Q4 1:56",
+      "fraction_remaining": 0.0322,
       "stats": {
         "rushing_yards": 10.0
       }
@@ -218,8 +218,8 @@
     },
     "DEF_SF": {
       "status": "in_progress",
-      "clock": "Q4 2:35",
-      "fraction_remaining": 0.0431,
+      "clock": "Q4 1:56",
+      "fraction_remaining": 0.0322,
       "stats": {
         "def_interceptions": 1.0,
         "def_sacks": 1.0,
@@ -259,23 +259,15 @@
     }
   },
   "teams": {
-    "LV": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
-    "TEN": {
-      "status": "final",
-      "fraction_remaining": 0.0
-    },
     "KC": {
       "status": "in_progress",
-      "clock": "Q4 2:35",
-      "fraction_remaining": 0.0431
+      "clock": "Q4 1:56",
+      "fraction_remaining": 0.0322
     },
     "SF": {
       "status": "in_progress",
-      "clock": "Q4 2:35",
-      "fraction_remaining": 0.0431
+      "clock": "Q4 1:56",
+      "fraction_remaining": 0.0322
     },
     "ATL": {
       "status": "final",
@@ -322,6 +314,14 @@
       "fraction_remaining": 0.0
     },
     "CLE": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "LV": {
+      "status": "final",
+      "fraction_remaining": 0.0
+    },
+    "TEN": {
       "status": "final",
       "fraction_remaining": 0.0
     },
