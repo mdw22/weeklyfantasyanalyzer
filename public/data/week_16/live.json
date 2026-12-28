@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:56:28Z",
+  "updatedAt": "2026-12-28T02:01:32Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -144,8 +144,8 @@
     },
     "00-0036997": {
       "status": "in_progress",
-      "clock": "Q1 4:03",
-      "fraction_remaining": 0.8175,
+      "clock": "Q1 2:21",
+      "fraction_remaining": 0.7892,
       "stats": {
         "rushing_yards": 9.0
       }
@@ -261,13 +261,13 @@
   "teams": {
     "DAL": {
       "status": "in_progress",
-      "clock": "Q1 4:03",
-      "fraction_remaining": 0.8175
+      "clock": "Q1 2:21",
+      "fraction_remaining": 0.7892
     },
     "JAX": {
       "status": "in_progress",
-      "clock": "Q1 4:03",
-      "fraction_remaining": 0.8175
+      "clock": "Q1 2:21",
+      "fraction_remaining": 0.7892
     },
     "ATL": {
       "status": "final",
