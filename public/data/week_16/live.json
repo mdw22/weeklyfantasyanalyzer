@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:26:59Z",
+  "updatedAt": "2026-12-29T01:17:22Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -24,7 +24,12 @@
       }
     },
     "00-0040715": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q1 14:54",
+      "fraction_remaining": 0.9983,
+      "stats": {
+        "rushing_yards": 1.0
+      }
     },
     "00-0035261": {
       "status": "final",
@@ -72,7 +77,10 @@
       }
     },
     "00-0039065": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q1 14:54",
+      "fraction_remaining": 0.9983,
+      "stats": {}
     },
     "00-0041052": {
       "status": "final",
@@ -160,7 +168,10 @@
       }
     },
     "00-0037240": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q1 14:54",
+      "fraction_remaining": 0.9983,
+      "stats": {}
     },
     "00-0040735": {
       "status": "final",
@@ -180,7 +191,10 @@
       }
     },
     "00-0037838": {
-      "status": "not_started"
+      "status": "in_progress",
+      "clock": "Q1 14:54",
+      "fraction_remaining": 0.9983,
+      "stats": {}
     },
     "00-0041547": {
       "status": "final",
@@ -261,12 +275,14 @@
   },
   "teams": {
     "DET": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
+      "status": "in_progress",
+      "clock": "Q1 14:54",
+      "fraction_remaining": 0.9983
     },
     "NYG": {
-      "status": "not_started",
-      "fraction_remaining": 1.0
+      "status": "in_progress",
+      "clock": "Q1 14:54",
+      "fraction_remaining": 0.9983
     },
     "PHI": {
       "status": "final",
