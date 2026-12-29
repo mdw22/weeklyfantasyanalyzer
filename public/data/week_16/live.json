@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:32:32Z",
+  "updatedAt": "2026-12-29T01:37:36Z",
   "players": {
     "00-0039075": {
       "status": "final",
@@ -25,10 +25,10 @@
     },
     "00-0040715": {
       "status": "in_progress",
-      "clock": "Q1 6:27",
-      "fraction_remaining": 0.8575,
+      "clock": "Q1 4:21",
+      "fraction_remaining": 0.8225,
       "stats": {
-        "rushing_yards": 1.0
+        "rushing_yards": 8.0
       }
     },
     "00-0035261": {
@@ -78,8 +78,8 @@
     },
     "00-0039065": {
       "status": "in_progress",
-      "clock": "Q1 6:27",
-      "fraction_remaining": 0.8575,
+      "clock": "Q1 4:21",
+      "fraction_remaining": 0.8225,
       "stats": {
         "receiving_yards": 15.0,
         "receptions": 2.0
@@ -172,8 +172,8 @@
     },
     "00-0037240": {
       "status": "in_progress",
-      "clock": "Q1 6:27",
-      "fraction_remaining": 0.8575,
+      "clock": "Q1 4:21",
+      "fraction_remaining": 0.8225,
       "stats": {
         "receiving_yards": 9.0,
         "receptions": 1.0
@@ -198,8 +198,8 @@
     },
     "00-0037838": {
       "status": "in_progress",
-      "clock": "Q1 6:27",
-      "fraction_remaining": 0.8575,
+      "clock": "Q1 4:21",
+      "fraction_remaining": 0.8225,
       "stats": {}
     },
     "00-0041547": {
@@ -282,13 +282,13 @@
   "teams": {
     "DET": {
       "status": "in_progress",
-      "clock": "Q1 6:27",
-      "fraction_remaining": 0.8575
+      "clock": "Q1 4:21",
+      "fraction_remaining": 0.8225
     },
     "NYG": {
       "status": "in_progress",
-      "clock": "Q1 6:27",
-      "fraction_remaining": 0.8575
+      "clock": "Q1 4:21",
+      "fraction_remaining": 0.8225
     },
     "PHI": {
       "status": "final",
