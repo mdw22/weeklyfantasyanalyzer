@@ -5917,7 +5917,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0033132": {
     "player_name": "Kevin Byard",
@@ -9754,7 +9754,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0034264": {
     "player_name": "Jalyn Holmes",
@@ -11191,8 +11192,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0034419": {
     "player_name": "Braxton Berrios",
@@ -18407,7 +18407,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0036040": {
     "player_name": "Juwan Johnson",
@@ -20417,7 +20418,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0036309": {
     "player_name": "Darnell Mooney",
@@ -33820,7 +33821,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0038123": {
     "player_name": "Dane Belton",
@@ -33996,7 +33997,7 @@
       "fumbles_lost_total": 0.38
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0038129": {
     "player_name": "Cade Otton",
@@ -40744,7 +40745,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039347": {
     "player_name": "Trevin Wallace",
@@ -41227,8 +41229,7 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0039373": {
     "player_name": "Audric Estime",
@@ -45596,7 +45597,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0034342": {
     "player_name": "Quenton Nelson",
@@ -45858,7 +45859,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0034487": {
     "player_name": "Trent Sherfield",
@@ -46726,7 +46727,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0035291": {
     "player_name": "Trayveon Williams",
@@ -52629,7 +52631,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039840": {
     "player_name": "Austin Booker",
@@ -80140,7 +80142,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039715": {
     "player_name": "Gabriel Murphy",
@@ -87968,7 +87970,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0040157": {
     "player_name": "Barrett Carter",
@@ -99315,7 +99317,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.0
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0038841": {
     "player_name": "Nick Whiteside",
@@ -105279,7 +105282,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0039710": {
     "player_name": "Jeshaun Jones",
@@ -112168,7 +112171,8 @@
       "receiving_2pt_conversions": 0.0,
       "fumbles_lost_total": 0.17
     },
-    "model_version": "v3"
+    "model_version": "v3",
+    "active": true
   },
   "00-0039817": {
     "player_name": "Jacob Monk",
@@ -117562,7 +117566,7 @@
       "fumbles_lost_total": 0.0
     },
     "model_version": "v3",
-    "active": true
+    "injury_status": "IR"
   },
   "00-0041065": {
     "player_name": "Jeremiah Wright",
@@ -123412,8 +123416,7 @@
       "fg_missed_total": 0.4,
       "pat_made": 2.2
     },
-    "model_version": "v3",
-    "active": true
+    "model_version": "v3"
   },
   "00-0040899": {
     "player_name": "Trey Smack",
