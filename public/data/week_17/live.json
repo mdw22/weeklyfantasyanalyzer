@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:44:54Z",
+  "updatedAt": "2026-12-31T23:25:11Z",
   "players": {
     "00-0036358": {
       "status": "not_started"
@@ -233,7 +233,7 @@
   },
   "injuries": {
     "00-0039139": "QUESTIONABLE",
-    "00-0033280": "QUESTIONABLE",
+    "00-0033280": "DOUBTFUL",
     "00-0036358": "QUESTIONABLE",
     "00-0037238": "QUESTIONABLE",
     "00-0037744": "QUESTIONABLE",
