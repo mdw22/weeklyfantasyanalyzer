@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:34:12Z",
+  "updatedAt": "2027-01-01T04:39:15Z",
   "players": {
     "00-0036358": {
       "status": "not_started"
@@ -33,7 +33,7 @@
     },
     "00-0034975": {
       "status": "in_progress",
-      "clock": "OT 7:07",
+      "clock": "OT 4:50",
       "fraction_remaining": 0.05,
       "stats": {
         "rushing_yards": 37.0,
@@ -64,12 +64,12 @@
     },
     "00-0039064": {
       "status": "in_progress",
-      "clock": "OT 7:07",
+      "clock": "OT 4:50",
       "fraction_remaining": 0.05,
       "stats": {
         "rushing_yards": 39.0,
-        "receiving_yards": 103.0,
-        "receptions": 6.0
+        "receiving_yards": 120.0,
+        "receptions": 7.0
       }
     },
     "00-0040715": {
@@ -118,12 +118,12 @@
   "teams": {
     "CIN": {
       "status": "in_progress",
-      "clock": "OT 7:07",
+      "clock": "OT 4:50",
       "fraction_remaining": 0.05
     },
     "BAL": {
       "status": "in_progress",
-      "clock": "OT 7:07",
+      "clock": "OT 4:50",
       "fraction_remaining": 0.05
     },
     "JAX": {
